@@ -1,3 +1,4 @@
+import Scene3D from "@/components/Scene3D";
 import Link from "next/link";
 import Directory from "@/components/Directory";
 import { pageMeta } from "@/components/Seo";
@@ -8,7 +9,8 @@ export const metadata = pageMeta("/explore", "Explore All Pages | Servexa", "Eve
 export default function Explore() {
   return (
     <>
-      <div className="explore-hero border-b border-line">
+      <div className="explore-hero relative isolate overflow-hidden border-b border-line">
+        <Scene3D className="scene-hero" />
         <div className="wrap py-16">
           <nav aria-label="Breadcrumb" className="text-sm text-muted">
             <Link href="/">Home</Link> <span aria-hidden="true">›</span> <span className="font-bold text-ink">Explore All Pages</span>

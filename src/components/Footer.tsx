@@ -77,17 +77,17 @@ export default function Footer() {
   const columns = [
     { title: "Features", items: features.slice(0, 8), all: { href: "/features", count: features.length } },
     { title: "Platform", items: pagesIn("platform", "company") },
-    { title: "Teams & roles", items: [{ label: "All roles", href: "/roles" }, ...pagesIn("roles")] },
-    { title: "Product guide", items: MODULES.slice(0, 8).map((m) => ({ label: m.name, href: `/product/${m.slug}` })), all: { href: "/product", count: MODULES.length } },
+    { title: "Teams & roles", items: [{ label: "All roles", href: "/teams-and-roles" }, ...pagesIn("roles")] },
+    { title: "Product guide", items: MODULES.slice(0, 8).map((m) => ({ label: m.name, href: `/product-guide/${m.slug}` })), all: { href: "/product-guide", count: MODULES.length } },
     ...big.slice(0, 4).map((m) => ({
       title: m.name,
-      items: m.topics.slice(0, 8).map((t) => ({ label: t.title, href: `/product/${m.slug}/${t.slug}` })),
-      all: { href: `/product/${m.slug}`, count: m.topics.length },
+      items: m.topics.slice(0, 8).map((t) => ({ label: t.title, href: `/product-guide/${m.slug}/${t.slug}` })),
+      all: { href: `/product-guide/${m.slug}`, count: m.topics.length },
     })),
   ];
   const moduleColumn = (i: number) => {
     const m = big[i];
-    return m && <Column title={m.name} items={m.topics.slice(0, 8).map((t) => ({ label: t.title, href: `/product/${m.slug}/${t.slug}` }))} all={{ href: `/product/${m.slug}`, count: m.topics.length }} />;
+    return m && <Column title={m.name} items={m.topics.slice(0, 8).map((t) => ({ label: t.title, href: `/product-guide/${m.slug}/${t.slug}` }))} all={{ href: `/product-guide/${m.slug}`, count: m.topics.length }} />;
   };
   const legal = ["privacy", "terms", "cookies"]
     .map((key) => corp.find((p) => p.key === key || p.key === `legal/${key}`))
@@ -104,6 +104,15 @@ export default function Footer() {
           <div className="lg:border-r lg:border-white/10 lg:pr-10">
             <Logo />
             <p className="mt-6 leading-relaxed text-[#c3cde0]">Centralized support for every product: tickets, live chat, SLAs and routing in one tracked workspace.</p>
+            <Link href="/about-servexa/awards" className="recognition-badge mt-6">
+              <span className="recognition-medal" aria-hidden="true">
+                <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="9" r="6" /><path d="m8.5 14-1.5 7 5-3 5 3-1.5-7" /></svg>
+              </span>
+              <span>
+                <span className="block text-[11px] font-extrabold uppercase tracking-[0.14em] text-[#f2c14e]">Recognition</span>
+                <span className="block text-sm font-bold text-white">View Our Recognition</span>
+              </span>
+            </Link>
             <p className="mt-7 text-[13px] font-extrabold uppercase tracking-[0.08em]">Follow Us</p>
             <ul className="mt-4 flex flex-wrap gap-2.5">
               {SOCIALS.map((s, i) => {
@@ -148,7 +157,7 @@ export default function Footer() {
               ))}
             </ul>
             <div className="mt-4 mb-10 grid max-w-sm gap-3.5">
-              <Link href="/contact" className="rounded-full border border-white/20 py-3 text-center text-sm font-extrabold hover:border-[#4c9bf0]">Talk To Sales →</Link>
+              <Link href="/company/contact-sales" className="rounded-full border border-white/20 py-3 text-center text-sm font-extrabold hover:border-[#4c9bf0]">Talk To Sales →</Link>
               <a href={SITE.app.login} className="flex items-center justify-between rounded-full bg-linear-to-r from-[#1268d0] to-[#0a3a75] px-6 py-4 text-sm font-extrabold uppercase tracking-wide">Sign In <span aria-hidden="true">↗</span></a>
             </div>
             {moduleColumn(5)}
@@ -167,6 +176,7 @@ export default function Footer() {
           <ul className="flex flex-wrap items-center gap-x-4 gap-y-2">
             {legal.map((p) => (<li key={p.slug}><Link className={link} href={`/${p.slug}`}>{T(p.label)}</Link></li>))}
             <li><Link className={link} href="/explore">Explore All Pages</Link></li>
+            <li><Link className={link} href="/servexa">Servexa Overview</Link></li>            <li><Link className={link} href="/pricing/fair-price-guarantee">Fair Price Guarantee</Link></li>
             <li><Link className={link} href="/sitemap.xml">Sitemap</Link></li>
             <li><a className={link} href={SITE.app.login}>Sign In</a></li>
           </ul>

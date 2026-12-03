@@ -5,6 +5,8 @@ import { resolve } from "@/lib/links";
 import { Breadcrumbs, JsonLd } from "./Seo";
 import Icon from "./Icon";
 import Extra from "./Extra";
+import Scene3D from "./Scene3D";
+import SplitWords from "./SplitWords";
 import ContactForm from "./ContactForm";
 import HeroMockup from "./HeroMockup";
 import { enrichedMarketing } from "@/lib/enriched";
@@ -50,11 +52,12 @@ export function Hero({ eyebrow, h1, lead, icon, crumbs, items }: { items: string
   const tail = words.splice(words.length > 2 ? -2 : -1).join(" ");
   return (
     <section className="page-hero relative overflow-hidden">
+      <Scene3D className="scene-hero" />
       <div className="wrap grid items-center gap-10 py-12 md:grid-cols-[1fr_auto] md:py-20">
         <div className="reveal">
           <Breadcrumbs items={crumbs} />
           <span className="eyebrow mt-6"><Icon name={icon} className="h-3.5 w-3.5" />{T(eyebrow)}</span>
-          <h1 className="mt-5 max-w-3xl text-balance text-4xl font-extrabold leading-[1.1] tracking-tight md:text-[3.25rem]">{words.join(" ")} <span className="hero-accent">{tail}</span></h1>
+          <h1 className="mt-5 max-w-3xl text-balance text-4xl font-extrabold leading-[1.1] tracking-tight md:text-[3.25rem]"><SplitWords text={words.join(" ")} /> <span className="hero-accent"><SplitWords text={tail} start={words.length} /></span></h1>
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted">{lead}</p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a href={SITE.app.signup} className="btn btn-primary">Start Free <Icon name="arrow" className="h-4 w-4" /></a>
@@ -73,7 +76,7 @@ export function Hero({ eyebrow, h1, lead, icon, crumbs, items }: { items: string
 export default function PageView({ page }: { page: Page }) {
   const crumbs = [
     ...(page.group === "features" ? [{ name: "Features", href: "/features" }] : []),
-    ...(page.group === "roles" ? [{ name: "Teams & roles", href: "/roles" }] : []),
+    ...(page.group === "roles" ? [{ name: "Teams & roles", href: "/teams-and-roles" }] : []),
     { name: page.label, href: `/${page.slug}` },
   ];
   return (
@@ -123,7 +126,7 @@ export function HubView({ hubKey }: { hubKey: "features" | "roles" }) {
   const items = PAGES.filter((p) => p.group === hub.group);
   return (
     <>
-      <Hero items={items.map((p) => p.label)} eyebrow={GROUPS[hub.group].label} h1={hub.h1} lead={hub.lead} icon={hubKey === "features" ? "layers" : "users"} crumbs={[{ name: hubKey === "features" ? "Features" : "Teams & roles", href: `/${hubKey}` }]} />
+      <Hero items={items.map((p) => p.label)} eyebrow={GROUPS[hub.group].label} h1={hub.h1} lead={hub.lead} icon={hubKey === "features" ? "layers" : "users"} crumbs={[{ name: hubKey === "features" ? "Features" : "Teams & roles", href: hubKey === "features" ? "/features" : "/teams-and-roles" }]} />
       <div className="bands">
       <section aria-label={`${GROUPS[hub.group].label} list`}>
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">

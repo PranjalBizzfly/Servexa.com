@@ -11,17 +11,17 @@ import { enrichedModule } from "@/lib/enriched";
 export const dynamicParams = false;
 export const generateStaticParams = () => MODULES.map((m) => ({ module: m.slug }));
 
-export async function generateMetadata({ params }: PageProps<"/product/[module]">): Promise<Metadata> {
+export async function generateMetadata({ params }: PageProps<"/product-guide/[module]">): Promise<Metadata> {
   const m = getModule((await params).module);
   if (!m) return {};
   return pageMeta(
-    `/product/${m.slug}`,
+    `/product-guide/${m.slug}`,
     `${m.name} | Servexa Product Guide`,
     trim(`${m.name} in Servexa: ${m.topics.length} topics. ${firstSentence(m.topics[0].text, 100)}`, 155)
   );
 }
 
-export default async function ModulePage({ params }: PageProps<"/product/[module]">) {
+export default async function ModulePage({ params }: PageProps<"/product-guide/[module]">) {
   const m = getModule((await params).module);
   if (!m) notFound();
   return (
@@ -32,14 +32,14 @@ export default async function ModulePage({ params }: PageProps<"/product/[module
         h1={m.name}
         lead={`${m.topics.length} topics covering ${m.name} in Servexa. ${firstSentence(m.topics[0].text, 200)}`}
         icon="layers"
-        crumbs={[{ name: "Product guide", href: "/product" }, { name: m.name, href: `/product/${m.slug}` }]}
+        crumbs={[{ name: "Product guide", href: "/product-guide" }, { name: m.name, href: `/product-guide/${m.slug}` }]}
       />
       <div className="bands">
       <section aria-labelledby="topics">
         <h2 id="topics">What&apos;s In {T(m.name)}</h2>
         <div className="grid gap-4 md:grid-cols-2">
           {m.topics.map((t) => (
-            <Link key={t.slug} href={`/product/${m.slug}/${t.slug}`} className="card p-6">
+            <Link key={t.slug} href={`/product-guide/${m.slug}/${t.slug}`} className="card p-6">
               <h3 className="font-semibold text-navy">{T(t.title)}</h3>
               <p className="mt-2 text-sm text-muted">{t.text}</p>
             </Link>

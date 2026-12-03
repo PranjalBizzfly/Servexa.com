@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { PAGES, HUBS } from "@/content/pages";
+import { PAGES, HUBS, hubPath } from "@/content/pages";
 import PageView, { HubView } from "@/components/PageView";
 import { pageMeta } from "@/components/Seo";
 import CorporateView, { corpLead } from "@/components/CorporateView";
@@ -10,13 +10,14 @@ import { trim } from "@/lib/guide";
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return [...PAGES.map((p) => ({ slug: p.slug.split("/") })), ...Object.keys(HUBS).map((k) => ({ slug: [k] })), ...CORP.map((p) => ({ slug: p.slug.split("/") }))];
+  return [...PAGES.map((p) => ({ slug: p.slug.split("/") })), ...Object.keys(HUBS).map((k) => ({ slug: [hubPath(k)] })), ...CORP.filter((p) => p.key !== "about/awards").map((p) => ({ slug: p.slug.split("/") }))];
 }
 
 export async function generateMetadata({ params }: PageProps<"/[...slug]">): Promise<Metadata> {
   const { slug } = await params;
   const key = slug.join("/");
-  if (key in HUBS) return pageMeta(`/${key}`, HUBS[key].title, HUBS[key].description);
+  const hub = Object.keys(HUBS).find((k) => hubPath(k) === key);
+  if (hub) return pageMeta(`/${key}`, HUBS[hub].title, HUBS[hub].description);
   const page = PAGES.find((p) => p.slug === key);
   const corp = corpBySlug(key);
   if (corp) {
@@ -30,7 +31,8 @@ export async function generateMetadata({ params }: PageProps<"/[...slug]">): Pro
 export default async function Page({ params }: PageProps<"/[...slug]">) {
   const { slug } = await params;
   const key = slug.join("/");
-  if (key === "features" || key === "roles") return <HubView hubKey={key} />;
+  const hub = Object.keys(HUBS).find((k) => hubPath(k) === key);
+  if (hub === "features" || hub === "roles") return <HubView hubKey={hub} />;
   const page = PAGES.find((p) => p.slug === key);
   const corp = corpBySlug(key);
   if (corp) return <CorporateView page={corp} />;

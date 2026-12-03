@@ -623,7 +623,15 @@ const RAW_PAGES: Omit<Page, "key">[] = [
 ];
 
 // URLs follow the page name. `key` is the stable id used by content lookups.
-export const PAGES: Page[] = RAW_PAGES.map((p) => ({ ...p, key: p.slug, slug: (RENAMES as Record<string, string>)[p.slug] ?? p.slug }));
+const SECTION_PATH: Record<Group, string> = { platform: "platform", features: "features", roles: "teams-and-roles", company: "company" };
+const urlFor = (group: Group, key: string) => {
+  const name = (RENAMES as Record<string, string>)[key] ?? key;
+  return `${SECTION_PATH[group]}/${name.split("/").pop()}`;
+};
+export const PAGES: Page[] = RAW_PAGES.map((p) => ({ ...p, key: p.slug, slug: urlFor(p.group, p.slug) }));
+
+/** URL path (without leading slash) of a hub page. */
+export const hubPath = (key: string) => SECTION_PATH[key as Group];
 
 export const pageHref = (p: Page) => `/${p.slug}`;
 export const bySlug = (slug: string) => PAGES.find((p) => p.key === slug || p.key.endsWith(`/${slug}`));

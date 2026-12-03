@@ -96,7 +96,7 @@ export default function HomeSections() {
         <Head eyebrow="Product guide" title="Learn how each module works" text="What each screen shows and what each control does, module by module." />
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {[...MODULES].sort((a, b) => b.topics.length - a.topics.length).slice(0, 9).map((m) => (
-            <Link key={m.slug} href={`/product/${m.slug}`} className="card p-6">
+            <Link key={m.slug} href={`/product-guide/${m.slug}`} className="card p-6">
               <h3 className="font-bold">{T(m.name)}</h3>
               <p className="mt-2 line-clamp-2 text-sm text-muted">{m.topics[0].text}</p>
               <p className="mt-3 text-xs font-bold text-accent2">{m.topics.length} topics</p>
@@ -104,7 +104,7 @@ export default function HomeSections() {
           ))}
         </div>
         <div className="text-center">
-          <Link href="/product" className="btn btn-primary">View All Modules <Icon name="arrow" className="h-4 w-4" /></Link>
+          <Link href="/product-guide" className="btn btn-primary">View All Modules <Icon name="arrow" className="h-4 w-4" /></Link>
         </div>
       </section>
 

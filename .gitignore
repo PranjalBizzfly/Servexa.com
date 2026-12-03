@@ -43,3 +43,6 @@ research/
 
 # contact form messages (personal data)
 /data/
+
+.vercel
+.env*

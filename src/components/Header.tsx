@@ -18,7 +18,7 @@ export default function Header() {
 
   // Highlight the menu holding this page, if any.
   const group = PAGES.find((p) => `/${p.slug}` === pathname)?.group;
-  const current = pathname === "/" ? "Home" : pathname.startsWith("/pricing") ? "Pricing" : pathname.startsWith("/product/") || pathname === "/product" ? "Product guide" : NAV_GROUPS.find((g) => g.group === group || g.hub === pathname)?.title ?? null;
+  const current = pathname === "/" ? "Home" : pathname.startsWith("/pricing") ? "Pricing" : pathname.startsWith("/product-guide/") || pathname === "/product-guide" ? "Product guide" : NAV_GROUPS.find((g) => g.group === group || g.hub === pathname)?.title ?? null;
 
   useEffect(() => {
     if (!open) return;
@@ -50,9 +50,9 @@ export default function Header() {
 
         <NavSearch />
         <ThemeToggle />
-        <Link href="/contact-sales" className="nav-link !hidden 2xl:!inline-flex">Contact</Link>
+        <Link href="/company/contact-sales" className="nav-link !hidden 2xl:!inline-flex">Contact</Link>
         <a href={SITE.app.login} className="nav-pill !hidden px-5 sm:!inline-flex">Sign In</a>
-        <Link href="/contact-sales" className="nav-cta !hidden md:!inline-flex">
+        <Link href="/company/contact-sales" className="nav-cta !hidden md:!inline-flex">
           Talk To Sales <span className="nav-cta-arrow"><Icon name="arrow" className="h-4 w-4" /></span>
         </Link>
 
@@ -66,9 +66,9 @@ export default function Header() {
         <div className="hidden max-h-[70vh] overflow-y-auto border-t border-line bg-white shadow-xl xl:block">
           <div className="mx-auto grid max-w-7xl grid-cols-4 gap-1 px-5 py-6">
             {MODULES.map((m) => (
-              <Link key={m.slug} href={`/product/${m.slug}`} onClick={() => setMega(null)} className="rounded-lg px-3 py-2 text-sm hover:bg-ice"><span className="font-semibold">{T(m.name)}</span></Link>
+              <Link key={m.slug} href={`/product-guide/${m.slug}`} onClick={() => setMega(null)} className="rounded-lg px-3 py-2 text-sm hover:bg-ice"><span className="font-semibold">{T(m.name)}</span></Link>
             ))}
-            <Link href="/product" onClick={() => setMega(null)} className="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-navy">Product Guide <Icon name="arrow" className="h-4 w-4" /></Link>
+            <Link href="/product-guide" onClick={() => setMega(null)} className="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-navy">Product Guide <Icon name="arrow" className="h-4 w-4" /></Link>
           </div>
         </div>
       )}
@@ -85,6 +85,7 @@ export default function Header() {
                 </span>
               </Link>
             ))}
+            {mega === "Company" && <Link href="/about-servexa/awards" onClick={() => setMega(null)} className="flex items-center gap-2 p-3 text-sm font-semibold">Awards And Recognition</Link>}
             {NAV_GROUPS.find((g) => g.title === mega)!.hub && (
               <Link href={NAV_GROUPS.find((g) => g.title === mega)!.hub!} onClick={() => setMega(null)} className="flex items-center gap-2 p-3 text-sm font-semibold text-navy">
                 View All <Icon name="arrow" className="h-4 w-4" />
@@ -106,14 +107,15 @@ export default function Header() {
                 {PAGES.filter((p) => p.group === g.group).map((p) => (
                   <li key={p.slug}><Link className="block py-1.5 text-sm text-muted" href={`/${p.slug}`} onClick={() => setOpen(false)}>{T(p.label)}</Link></li>
                 ))}
+                {g.title === "Company" && <li><Link className="block py-1.5 text-sm text-muted" href="/about-servexa/awards" onClick={() => setOpen(false)}>Awards And Recognition</Link></li>}
               </ul>
             </details>
           ))}
           <details className="border-b border-line">
             <summary className="cursor-pointer py-2 font-semibold">Product Guide</summary>
             <ul className="pb-2 pl-2">
-              <li><Link className="block py-1.5 text-sm font-semibold text-navy" href="/product" onClick={() => setOpen(false)}>Product Guide</Link></li>
-              {MODULES.map((m) => (<li key={m.slug}><Link className="block py-1.5 text-sm text-muted" href={`/product/${m.slug}`} onClick={() => setOpen(false)}>{T(m.name)}</Link></li>))}
+              <li><Link className="block py-1.5 text-sm font-semibold text-navy" href="/product-guide" onClick={() => setOpen(false)}>Product Guide</Link></li>
+              {MODULES.map((m) => (<li key={m.slug}><Link className="block py-1.5 text-sm text-muted" href={`/product-guide/${m.slug}`} onClick={() => setOpen(false)}>{T(m.name)}</Link></li>))}
             </ul>
           </details>
           {[["/pricing", "Pricing"], ["/pricing/free-plan", "Free Plan"]].map(([href, label]) => (
@@ -121,7 +123,7 @@ export default function Header() {
           ))}
           <div className="my-3 flex gap-2">
             <a href={SITE.app.login} className="btn btn-ghost flex-1 !py-2">Login</a>
-            <Link href="/contact-sales" className="btn btn-primary flex-1 whitespace-nowrap !py-2" onClick={() => setOpen(false)}>Contact Sales</Link>
+            <Link href="/company/contact-sales" className="btn btn-primary flex-1 whitespace-nowrap !py-2" onClick={() => setOpen(false)}>Contact Sales</Link>
           </div>
         </nav>
         </div>

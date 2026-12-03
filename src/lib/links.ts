@@ -1,11 +1,11 @@
-import { PAGES, HUBS, SITE, type Group } from "@/content/pages";
+import { PAGES, HUBS, SITE, hubPath, type Group } from "@/content/pages";
 
 export type Link = { href: string; label: string; blurb?: string };
 
 /** Resolve a short related-slug ("sla-management", "features", "manager") to a link. */
 export function resolve(s: string): Link | null {
-  if (s === "product") return { href: "/product", label: "Product guide", blurb: "Browse every Servexa module and control, explained in the product's own words." };
-  if (s in HUBS) return { href: `/${s}`, label: s === "features" ? "All features" : "Teams & roles", blurb: HUBS[s].description };
+  if (s === "product") return { href: "/product-guide", label: "Product guide", blurb: "Browse every Servexa module and control, explained in the product's own words." };
+  if (s in HUBS) return { href: `/${hubPath(s)}`, label: s === "features" ? "All features" : "Teams & roles", blurb: HUBS[s].description };
   const p = PAGES.find((x) => x.key === s || x.key.endsWith(`/${s}`));
   return p ? { href: `/${p.slug}`, label: p.label, blurb: p.description } : null;
 }
@@ -13,7 +13,7 @@ export function resolve(s: string): Link | null {
 export const NAV_GROUPS: { title: string; hub?: string; group: Group }[] = [
   { title: "Platform", group: "platform" },
   { title: "Features", group: "features", hub: "/features" },
-  { title: "Teams & roles", group: "roles", hub: "/roles" },
+  { title: "Teams & roles", group: "roles", hub: "/teams-and-roles" },
   { title: "Company", group: "company" },
 ];
 

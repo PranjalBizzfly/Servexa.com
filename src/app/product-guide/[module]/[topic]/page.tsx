@@ -19,14 +19,14 @@ function find(mod: string, topic: string) {
   return m && i >= 0 ? { m, i, t: m.topics[i] } : null;
 }
 
-export async function generateMetadata({ params }: PageProps<"/product/[module]/[topic]">): Promise<Metadata> {
+export async function generateMetadata({ params }: PageProps<"/product-guide/[module]/[topic]">): Promise<Metadata> {
   const p = await params;
   const f = find(p.module, p.topic);
   if (!f) return {};
-  return pageMeta(`/product/${f.m.slug}/${f.t.slug}`, topicTitle(f.t, f.m), trim(f.t.text, 155));
+  return pageMeta(`/product-guide/${f.m.slug}/${f.t.slug}`, topicTitle(f.t, f.m), trim(f.t.text, 155));
 }
 
-export default async function TopicPage({ params }: PageProps<"/product/[module]/[topic]">) {
+export default async function TopicPage({ params }: PageProps<"/product-guide/[module]/[topic]">) {
   const p = await params;
   const f = find(p.module, p.topic);
   if (!f) notFound();
@@ -35,7 +35,7 @@ export default async function TopicPage({ params }: PageProps<"/product/[module]
   // neighbours first (a sliding window), so sibling pages show different context
   const near = [...others.slice(Math.max(0, i - 2), i + 2)].slice(0, 4);
   const prev = m.topics[i - 1], next = m.topics[i + 1];
-  const path = `/product/${m.slug}/${t.slug}`;
+  const path = `/product-guide/${m.slug}/${t.slug}`;
   return (
     <>
       <Hero
@@ -44,14 +44,14 @@ export default async function TopicPage({ params }: PageProps<"/product/[module]
         h1={`${t.title} in ${m.name}`}
         lead={t.text}
         icon="info"
-        crumbs={[{ name: "Product guide", href: "/product" }, { name: m.name, href: `/product/${m.slug}` }, { name: t.title, href: path }]}
+        crumbs={[{ name: "Product guide", href: "/product-guide" }, { name: m.name, href: `/product-guide/${m.slug}` }, { name: t.title, href: path }]}
       />
       <div className="bands">
         <section aria-labelledby="what">
           <h2 id="what">What {T(t.title)} Does</h2>
           <p className="mt-4 text-lg leading-relaxed">{t.text}</p>
           <p className="mt-4 text-muted">
-            This is part of the <Link className="font-semibold text-accent2 underline" href={`/product/${m.slug}`}>{m.name}</Link> module of Servexa, the centralized support management platform that connects multiple software products with their support teams.
+            This is part of the <Link className="font-semibold text-accent2 underline" href={`/product-guide/${m.slug}`}>{m.name}</Link> module of Servexa, the centralized support management platform that connects multiple software products with their support teams.
           </p>
         </section>
 
@@ -63,7 +63,7 @@ export default async function TopicPage({ params }: PageProps<"/product/[module]
             <p>{firstSentence(t.text, 160)} These neighbouring parts of the same screen work alongside it.</p>
             <div className="grid gap-4 md:grid-cols-2">
               {near.map((x) => (
-                <Link key={x.slug} href={`/product/${m.slug}/${x.slug}`} className="card p-6">
+                <Link key={x.slug} href={`/product-guide/${m.slug}/${x.slug}`} className="card p-6">
                   <h3 className="font-semibold text-navy">{T(x.title)}</h3>
                   <p className="mt-2 text-sm text-muted">{x.text}</p>
                 </Link>
@@ -73,8 +73,8 @@ export default async function TopicPage({ params }: PageProps<"/product/[module]
         )}
 
         <nav aria-label="Previous and next topic" className="flex flex-wrap justify-between gap-4">
-          {prev ? <Link className="btn btn-ghost" href={`/product/${m.slug}/${prev.slug}`}><Icon name="arrow" className="h-4 w-4 rotate-180" /> {T(prev.title)}</Link> : <span />}
-          {next ? <Link className="btn btn-ghost" href={`/product/${m.slug}/${next.slug}`}>{T(next.title)} <Icon name="arrow" className="h-4 w-4" /></Link> : <span />}
+          {prev ? <Link className="btn btn-ghost" href={`/product-guide/${m.slug}/${prev.slug}`}><Icon name="arrow" className="h-4 w-4 rotate-180" /> {T(prev.title)}</Link> : <span />}
+          {next ? <Link className="btn btn-ghost" href={`/product-guide/${m.slug}/${next.slug}`}>{T(next.title)} <Icon name="arrow" className="h-4 w-4" /></Link> : <span />}
         </nav>
         <Extra entry={{ faq: enrichedTopic(m.slug, t.slug)?.faq }} />
         <Related slugs={["product", ...(MODULE_CORE[m.slug] ?? ["platform"])]} />

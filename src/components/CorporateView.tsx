@@ -30,6 +30,9 @@ export default function CorporateView({ page }: { page: CorpPage }) {
           <h2 id="today">{page.today ? "What Is Available Today" : "Current Status"}</h2>
           <p>{status}</p>
         </section>
+        {page.key === "pricing" && (
+          <p><Link href="/pricing/fair-price-guarantee" className="btn btn-ghost">Fair Price Guarantee</Link></p>
+        )}
         {(page.key.startsWith("contact/") || page.key === "support/contact") && <ContactForm />}
         <section aria-labelledby="covers">
           <h2 id="covers">{page.today ? "What This Page Covers" : "Understanding The Topics"}</h2>

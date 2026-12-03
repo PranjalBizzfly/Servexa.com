@@ -6,7 +6,7 @@ import { SECTIONS, PAGE_COUNT } from "@/lib/directory";
 import Icon from "./Icon";
 
 const ITEMS = SECTIONS.flatMap((s) => s.links.map((l) => ({ ...l, section: s.title })));
-const START = ["/how-it-works", "/features", "/roles", "/product", "/about-servexa", "/contact-sales"]
+const START = ["/platform/how-it-works", "/features", "/teams-and-roles", "/product-guide", "/company/about-servexa", "/company/contact-sales"]
   .map((href) => ITEMS.find((i) => i.href === href))
   .filter((i) => i !== undefined);
 

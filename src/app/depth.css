@@ -1,0 +1,55 @@
+/* ---- Scroll-driven 3D depth for the home page and inner pages ----
+   Browsers without scroll timelines keep the flat layout. Off for reduced motion. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    /* each section swings up out of the page as it arrives, and rests flat while being read */
+    .ref-home .landing-section > *,
+    #main .bands > section > * {
+      animation: depth-in linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 260px;
+      transform-origin: 50% 0;
+    }
+    /* the home hero recedes into the distance as you leave it */
+    .ref-home .landing-hero > * {
+      animation: depth-out linear both;
+      animation-timeline: view();
+      animation-range: exit 0% exit 100%;
+    }
+  }
+
+  /* perspective grid floor under every hero */
+  .page-hero::before, .home-stage::after {
+    content: ""; position: absolute; left: -25%; right: -25%; top: auto; bottom: 0; height: 46%; pointer-events: none;
+    background: linear-gradient(rgba(76,155,255,.35) 1px, transparent 1px) 0 0 / 100% 48px, linear-gradient(90deg, rgba(76,155,255,.35) 1px, transparent 1px) 0 0 / 64px 100%;
+    -webkit-mask-image: linear-gradient(transparent, #000); mask-image: linear-gradient(transparent, #000);
+    transform: perspective(420px) rotateX(58deg); transform-origin: 50% 100%;
+    animation: floor-run 3s linear infinite;
+  }
+  .home-stage { overflow: clip; }
+  .home-stage::after { z-index: 0; height: 260px; opacity: .5; }
+}
+
+/* raised, layered surfaces */
+#main .bands > section { box-shadow: 0 1px 0 rgba(255,255,255,.06) inset, 0 6px 0 -2px color-mix(in srgb, var(--accent) 22%, var(--line)), 0 40px 60px -36px rgba(0,0,0,.6); }
+html[data-theme="dark"] #main h1 { text-shadow: 0 1px 0 #31415f, 0 2px 0 #26334c, 0 3px 0 #1b253a, 0 14px 24px rgba(0,0,0,.55); }
+html[data-theme="dark"] #main .ref-home h1 { text-shadow: 0 14px 28px rgba(0,0,0,.6); }
+html[data-theme="dark"] #main h1 [class*="grad"] { text-shadow: none; }
+
+@keyframes depth-in { from { opacity: .15; transform: perspective(1000px) translateY(40px) translateZ(-120px) rotateX(-16deg); } to { opacity: 1; transform: none; } }
+@keyframes depth-out { to { opacity: .35; transform: perspective(1000px) translateZ(-220px) rotateX(-10deg); } }
+@keyframes floor-run { to { background-position: 0 48px, 0 0; } }
+
+/* ---- Every home section ---- */
+/* panels have visible thickness and sit above the page */
+.ref-home [data-depth] { box-shadow: 1px 1px 0 #23467c, 2px 2px 0 #23467c, 3px 3px 0 #1e3c6b, 4px 4px 0 #1e3c6b, 5px 5px 0 #18325a, 6px 6px 0 #2f6fd0, 0 34px 50px -22px rgba(0,0,0,.65) !important; transition: transform .2s ease-out; }
+html[data-theme="light"] .ref-home [data-depth] { box-shadow: 1px 1px 0 #cfdcf0, 2px 2px 0 #cfdcf0, 3px 3px 0 #c0d1ec, 4px 4px 0 #c0d1ec, 5px 5px 0 #b0c5e8, 6px 6px 0 #8fb0e4, 0 34px 50px -26px rgba(15,23,42,.45) !important; }
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    /* alternate sections turn in from the left and the right */
+    .ref-home .landing-section:nth-of-type(odd) > *, #main .bands > section:nth-of-type(odd) > * { animation-name: depth-left; }
+    .ref-home .landing-section:nth-of-type(even) > *, #main .bands > section:nth-of-type(even) > * { animation-name: depth-right; }
+  }
+}
+@keyframes depth-left { from { opacity: .15; transform: perspective(1200px) translate3d(-30px, 40px, -160px) rotateY(14deg) rotateX(-12deg); } to { opacity: 1; transform: none; } }
+@keyframes depth-right { from { opacity: .15; transform: perspective(1200px) translate3d(30px, 40px, -160px) rotateY(-14deg) rotateX(-12deg); } to { opacity: 1; transform: none; } }

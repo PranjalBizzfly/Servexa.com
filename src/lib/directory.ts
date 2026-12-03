@@ -12,9 +12,11 @@ export const SECTIONS: Section[] = [
     links: [
       { href: "/", label: "Home" },
       { href: "/features", label: "All features" },
-      { href: "/roles", label: "Teams & roles" },
-      { href: "/product", label: "Product guide" },
+      { href: "/teams-and-roles", label: "Teams & roles" },
+      { href: "/product-guide", label: "Product guide" },
       { href: "/explore", label: "Explore All Pages" },
+      { href: "/servexa", label: "Servexa overview" },
+      { href: "/pricing/fair-price-guarantee", label: "Fair Price Guarantee" },
     ],
   },
   ...(Object.keys(GROUPS) as Group[]).map((g) => ({
@@ -31,8 +33,8 @@ export const SECTIONS: Section[] = [
     id: `guide-${m.slug}`,
     title: m.name,
     links: [
-      { href: `/product/${m.slug}`, label: `${m.name} overview` },
-      ...m.topics.map((t) => ({ href: `/product/${m.slug}/${t.slug}`, label: t.title })),
+      { href: `/product-guide/${m.slug}`, label: `${m.name} overview` },
+      ...m.topics.map((t) => ({ href: `/product-guide/${m.slug}/${t.slug}`, label: t.title })),
     ],
   })),
 ].filter((s) => s.links.length > 0);

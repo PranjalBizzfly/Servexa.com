@@ -1,0 +1,170 @@
+/* Landing page, popup, awards and fair price. Colours come from the site's theme variables. */
+.launch-hero { position: relative; overflow: hidden; border-bottom: 1px solid var(--line); background-color: var(--tint); background-image: radial-gradient(520px circle at 85% 20%, color-mix(in srgb, var(--accent) 22%, transparent), transparent 65%), radial-gradient(420px circle at 5% 90%, color-mix(in srgb, var(--accent) 14%, transparent), transparent 65%), linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px); background-size: auto, auto, 56px 56px, 56px 56px; }
+.spotlight { background-image: radial-gradient(600px circle at 70% 0, color-mix(in srgb, var(--accent) 30%, transparent), transparent 70%), linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px); background-size: auto, 56px 56px, 56px 56px; }
+.typed { animation: typed .01s both; }
+@keyframes typed { from { opacity: 0; } }
+.orb { position: absolute; width: 180px; height: 180px; border-radius: 50%; background: #6cb2ff; opacity: .35; filter: blur(40px); animation: drift 9s ease-in-out infinite alternate; }
+@keyframes drift { to { transform: translate(30px, 20px); } }
+
+.orbit { position: relative; width: min(100%, 440px); aspect-ratio: 1; margin-inline: auto; }
+.orbit-scene { position: absolute; inset: 7%; transform: translate(var(--px, 0), var(--py, 0)); transition: transform .2s; }
+.ring { position: absolute; border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent); border-radius: 50%; animation: spin linear infinite; }
+.ring span { position: absolute; top: -14px; left: calc(50% - 40px); width: 80px; padding: 4px 0; text-align: center; font-size: 12px; font-weight: 700; border-radius: 999px; border: 1px solid var(--line); background: var(--tint); animation: spin linear infinite reverse; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.orbit-core { position: absolute; inset: 0; margin: auto; padding: 12px; border-radius: 24px; background: #fff; box-shadow: 0 0 60px color-mix(in srgb, var(--accent) 60%, transparent); }
+
+.hero-cards { position: relative; }
+.float-card { position: absolute; display: flex; flex-direction: column; gap: 2px; padding: 12px 16px; border-radius: 16px; border: 1px solid var(--line); background: color-mix(in srgb, var(--ice) 85%, transparent); backdrop-filter: blur(8px); box-shadow: 0 18px 40px -18px rgba(0, 0, 0, .5); font-size: 13px; pointer-events: none; }
+.float-card span { color: var(--muted); font-size: 12px; }
+
+.ticker { overflow: hidden; }
+.ticker ul { display: flex; width: max-content; animation: ticker 32s linear infinite; }
+.ticker li { padding-inline: 28px; font-weight: 700; color: var(--muted); }
+@keyframes ticker { to { transform: translateX(-50%); } }
+
+.launch-dialog { width: calc(100% - 24px); max-height: calc(100dvh - 24px); margin: auto; overflow-y: auto; border-radius: 24px; border: 1px solid var(--line); background: var(--ice); color: var(--ink); box-shadow: 0 30px 80px -20px rgba(0, 0, 0, .6); opacity: 0; transform: translateY(20px) scale(.95); transition: opacity .25s, transform .25s, overlay .25s allow-discrete, display .25s allow-discrete; }
+.launch-dialog[open] { opacity: 1; transform: none; }
+@starting-style { .launch-dialog[open] { opacity: 0; transform: translateY(20px) scale(.95); } }
+.launch-dialog::backdrop { background: rgba(3, 8, 18, .65); backdrop-filter: blur(4px); }
+/* The popup is a dark card in both themes. */
+.popup { background: #0e1318; color: #f3f6fb; border-color: rgba(125, 185, 255, .35); }
+.popup-art { flex-direction: column; justify-content: space-between; gap: 24px; min-height: 586px; padding: 20px; border-right: 1px solid rgba(255, 255, 255, .08); background: radial-gradient(380px circle at 30% 18%, rgba(125, 170, 240, .4), transparent 70%), radial-gradient(360px circle at 90% 90%, rgba(76, 100, 200, .35), transparent 70%), #121a26; }
+.popup-pill { padding: 9px 15px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, .1); background: #10151d; color: #fff; font-size: 13px; }
+.popup-window { margin-inline: 18px; overflow: hidden; border-radius: 14px; border: 1px solid rgba(255, 255, 255, .12); background: #151b23; box-shadow: 0 30px 60px -20px rgba(0, 0, 0, .7); }
+
+.medal { position: relative; overflow: hidden; display: grid; place-items: center; width: 200px; height: 200px; border-radius: 50%; color: #5c3b00; font-size: 72px; background: radial-gradient(circle at 35% 30%, #fff3c4, #f2c14e 55%, #b7800f); box-shadow: 0 0 60px rgba(242, 193, 78, .45), inset 0 0 0 10px rgba(255, 255, 255, .3); }
+.medal-small { display: inline-grid; width: 64px; height: 64px; font-size: 16px; font-weight: 800; box-shadow: none; }
+.medal::after, .shimmer::after { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 35%, rgba(255, 255, 255, .55) 50%, transparent 65%); transform: translateX(-100%); animation: sweep 3.5s ease-in-out infinite; pointer-events: none; }
+.shimmer { position: relative; overflow: hidden; }
+.shimmer::after { opacity: .3; }
+@keyframes sweep { 60%, 100% { transform: translateX(100%); } }
+
+.tilt-in { animation: tilt-in .9s ease-out both; }
+@keyframes tilt-in { from { opacity: 0; transform: perspective(900px) rotateY(-18deg) translateY(24px); } }
+.bar-fill { transform-origin: left; animation: fill 1.2s .3s ease-out both; }
+@keyframes fill { from { transform: scaleX(0); } }
+
+/* ---- Landing page: premium 3D ---- */
+/* no overflow:hidden here, it would stop the pinned scroll panel from sticking */
+.landing3d { overflow-x: clip; }
+.landing3d .launch-hero { isolation: isolate; }
+.landing3d .launch-hero::before { content: ""; position: absolute; inset: -30%; z-index: -1; pointer-events: none; background: conic-gradient(from 0deg, transparent, color-mix(in srgb, var(--accent) 28%, transparent), transparent 30%, rgba(129, 110, 255, .22), transparent 65%); filter: blur(60px); animation: spin 22s linear infinite; }
+.landing3d .launch-hero::after { content: ""; position: absolute; left: -25%; right: -25%; bottom: 0; height: 42%; z-index: -1; pointer-events: none; background: linear-gradient(rgba(76, 155, 255, .4) 1px, transparent 1px) 0 0 / 100% 48px, linear-gradient(90deg, rgba(76, 155, 255, .4) 1px, transparent 1px) 0 0 / 64px 100%; mask-image: linear-gradient(transparent, #000); transform: perspective(420px) rotateX(60deg); transform-origin: 50% 100%; animation: floor 3s linear infinite; }
+@keyframes floor { to { background-position: 0 48px, 0 0; } }
+.landing3d h1 .text-accent { text-shadow: 0 0 28px color-mix(in srgb, var(--accent) 65%, transparent); }
+
+.hero-cards { perspective: 1100px; min-height: 460px; }
+.stage3d { position: relative; min-height: 460px; transform-style: preserve-3d; transform: rotateX(var(--tx, 6deg)) rotateY(var(--ty, -12deg)); transition: transform .35s ease-out; }
+.layer-back { position: absolute; inset: 0; display: grid; place-items: center; transform: translateZ(-90px); opacity: .75; }
+.layer-back > .orbit { width: min(100%, 460px); }
+.hero-screen { position: absolute; left: 12%; right: 12%; top: 24%; overflow: hidden; border-radius: 20px; border: 1px solid color-mix(in srgb, var(--accent) 40%, var(--line)); background: color-mix(in srgb, var(--ice) 88%, transparent); backdrop-filter: blur(14px); box-shadow: 0 50px 80px -30px rgba(0, 0, 0, .65), 0 0 60px -20px var(--accent); transform: translateZ(40px); }
+.hero-cards .float-card { z-index: 2; translate: 0 0 110px; }
+
+.landing3d .card { border-radius: 22px; background-image: linear-gradient(155deg, color-mix(in srgb, var(--accent) 11%, transparent), transparent 55%); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .08), 0 30px 50px -30px rgba(0, 0, 0, .6); }
+.landing3d section h2 { background: linear-gradient(100deg, var(--ink) 35%, var(--accent)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.landing3d .btn-primary { box-shadow: 0 5px 0 #0a3a75, 0 18px 30px -10px rgba(22, 119, 232, .8); }
+.landing3d .btn-primary:active { transform: translateY(4px); box-shadow: 0 1px 0 #0a3a75; }
+
+/* every other section gets a tinted, softly lit full-width backdrop */
+.landing3d section.wrap { position: relative; isolation: isolate; }
+.landing3d section.wrap:nth-of-type(even)::before { content: ""; position: absolute; top: 0; bottom: 0; left: calc(50% - 50vw); right: calc(50% - 50vw); z-index: -1; border-block: 1px solid var(--line); background: radial-gradient(600px circle at 20% 0, color-mix(in srgb, var(--accent) 14%, transparent), transparent 70%), var(--tint); }
+.landing3d .eyebrow::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 10px var(--accent); }
+.landing3d .ticker { background: var(--tint); mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); }
+.landing3d .ticker li::before { content: "✦"; margin-right: 12px; color: var(--accent); }
+.landing3d .ticker:hover ul { animation-play-state: paused; }
+.landing3d a.card:hover { border-color: var(--accent); box-shadow: 0 34px 55px -28px color-mix(in srgb, var(--accent) 70%, transparent); }
+.faq-item { border-radius: 18px; border: 1px solid var(--line); background: color-mix(in srgb, var(--accent) 4%, transparent); transition: border-color .2s, box-shadow .2s; }
+.faq-item[open] { border-color: var(--accent); box-shadow: 0 20px 40px -28px var(--accent); }
+.faq-item summary { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 18px 20px; cursor: pointer; list-style: none; font-weight: 700; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-plus { font-size: 22px; color: var(--accent); transition: transform .2s; }
+.faq-item[open] .faq-plus { transform: rotate(45deg); }
+
+/* ---- Depth in every section: thick slabs that sit above the page ---- */
+.landing3d section.wrap .card, .landing3d .faq-item, .landing3d section.wrap .rounded-3xl.border, .landing3d footer nav {
+  box-shadow: 1px 1px 0 var(--line), 2px 2px 0 var(--line), 3px 3px 0 var(--line), 4px 4px 0 var(--line), 5px 5px 0 color-mix(in srgb, var(--accent) 45%, var(--line)), 0 34px 50px -22px rgba(0, 0, 0, .6);
+}
+/* card contents float above their card when it tilts */
+.landing3d section.wrap .card { transform-style: preserve-3d; }
+.landing3d section.wrap .card:hover > * { translate: 0 0 28px; transition: translate .25s; }
+.landing3d .icon-chip { box-shadow: 0 4px 0 color-mix(in srgb, var(--accent) 45%, var(--line)), 0 10px 18px -6px rgba(0, 0, 0, .5); }
+.landing3d section.wrap .chip { box-shadow: 0 4px 0 var(--line); transition: translate .15s, box-shadow .15s; }
+.landing3d section.wrap .chip:hover { translate: 0 -2px; box-shadow: 0 6px 0 var(--line); }
+.landing3d section.wrap .chip[aria-pressed="true"] { translate: 0 3px; box-shadow: 0 1px 0 var(--accent); }
+.landing3d section.wrap h2 { filter: drop-shadow(0 4px 0 color-mix(in srgb, var(--accent) 22%, transparent)) drop-shadow(0 12px 16px rgba(0, 0, 0, .3)); }
+.landing3d .ticker { box-shadow: 0 8px 0 -3px var(--line), 0 26px 34px -22px rgba(0, 0, 0, .6); }
+
+@media (prefers-reduced-motion: no-preference) and (min-width: 768px) {
+  /* grids stand in perspective: left cards face right, right cards face left, and flatten on hover */
+  .landing3d section.wrap .grid:has(> .card) { perspective: 1400px; }
+  .landing3d section.wrap .grid > .card:not(.sticky) { rotate: y 0deg; transition: rotate .35s, translate .35s; }
+  .landing3d section.wrap .grid > .card:not(.sticky):first-child { rotate: y 9deg; }
+  .landing3d section.wrap .grid > .card:not(.sticky):last-child { rotate: y -9deg; }
+  .landing3d section.wrap .grid > .card:not(.sticky):hover { rotate: y 0deg; translate: 0 -8px; }
+  .landing3d .faq-item:hover { translate: 0 -3px; }
+}
+
+/* ---- A distinct 3D motion for every section ----
+   Sections in order: 1 demo, 2 engine, 3 features, 4 integrations, 5 steps, 6 compare, 7 audience, 8 FAQ. */
+@media (prefers-reduced-motion: no-preference) {
+  /* ticker rocks like a drum */
+  .landing3d .ticker { animation: drum 7s ease-in-out infinite alternate; }
+  /* demo panels breathe toward each other */
+  .landing3d section.wrap:nth-of-type(1) .grid > .card { animation: sway-l 7s ease-in-out infinite alternate; }
+  .landing3d section.wrap:nth-of-type(1) .grid > .card + .card { animation-name: sway-r; }
+  /* engine screen floats in space; each stage and feature tab flips in */
+  .landing3d section.wrap:nth-of-type(2) .sticky { animation: hover3d 6s ease-in-out infinite alternate; }
+  .landing3d section.wrap:nth-of-type(2) .page-enter > *, .landing3d section.wrap:nth-of-type(5) .page-enter > * { animation: flip-x .55s ease-out both; }
+  .landing3d section.wrap:nth-of-type(3) .page-enter { animation: flip-y .7s cubic-bezier(.2,.7,.2,1) both; }
+  /* integration icons spin like coins */
+  .landing3d section.wrap:nth-of-type(4) .icon-chip { animation: coin 4s ease-in-out infinite; }
+  .landing3d section.wrap:nth-of-type(5) .page-enter { animation: flip-x .6s ease-out both; }
+  /* before and after tilts gently */
+  .landing3d section.wrap:nth-of-type(6) .rounded-3xl { animation: hover3d 8s ease-in-out infinite alternate; }
+  /* audience cards bob in a wave */
+  .landing3d section.wrap:nth-of-type(7) .grid > .card { animation: bob 5s ease-in-out infinite; }
+  .landing3d section.wrap:nth-of-type(7) .grid > .card:nth-child(2) { animation-delay: .4s; }
+  .landing3d section.wrap:nth-of-type(7) .grid > .card:nth-child(3) { animation-delay: .8s; }
+  .landing3d section.wrap:nth-of-type(7) .grid > .card:nth-child(4) { animation-delay: 1.2s; }
+  .landing3d .faq-item[open] p { animation: flip-x .45s ease-out both; }
+  .landing3d footer nav { animation: bob 6s ease-in-out infinite; }
+
+  @supports (animation-timeline: view()) {
+    /* integration cards and FAQ rows turn into place as you scroll to them */
+    .landing3d section.wrap:nth-of-type(4) .grid > .card { animation: flip-y linear both; animation-timeline: view(); animation-range: entry 0% entry 90%; }
+    .landing3d .faq-item { animation: flip-x linear both; animation-timeline: view(); animation-range: entry 0% entry 100%; }
+  }
+}
+@keyframes drum { from { transform: perspective(700px) rotateX(-14deg); } to { transform: perspective(700px) rotateX(14deg); } }
+@keyframes sway-l { from { transform: perspective(1200px) rotateY(2deg); } to { transform: perspective(1200px) rotateY(8deg) translateY(-6px); } }
+@keyframes sway-r { from { transform: perspective(1200px) rotateY(-2deg); } to { transform: perspective(1200px) rotateY(-8deg) translateY(-6px); } }
+@keyframes hover3d { from { transform: perspective(1100px) rotateY(-7deg) rotateX(3deg); } to { transform: perspective(1100px) rotateY(7deg) rotateX(-3deg) translateY(-8px); } }
+@keyframes flip-x { from { opacity: 0; transform: perspective(900px) rotateX(-75deg); } }
+@keyframes flip-y { from { opacity: 0; transform: perspective(1100px) rotateY(70deg) translateZ(-80px); } }
+@keyframes coin { 0%, 60% { transform: perspective(300px) rotateY(0); } 100% { transform: perspective(300px) rotateY(360deg); } }
+@keyframes bob { 50% { transform: perspective(900px) translateY(-10px) rotateX(5deg); } }
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    /* each section heading and block swings up out of the page; flat once it is being read */
+    .landing3d section.wrap > * { animation: swing linear both; animation-timeline: view(); animation-range: entry 0% entry 240px; transform-origin: 50% 0; }
+  }
+}
+@keyframes swing { from { opacity: .2; transform: perspective(1100px) translateY(50px) rotateX(-18deg) scale(.95); } }
+
+@media (max-width: 640px) {
+  .stage3d { transform: none; }
+  .hero-screen { left: 2%; right: 2%; }
+  .stack-table thead { display: none; }
+  .stack-table, .stack-table tbody, .stack-table tr, .stack-table td { display: block; }
+  .stack-table tr { padding-block: 8px; }
+  .stack-table td { display: flex; justify-content: space-between; gap: 12px; padding: 4px 12px; text-align: right; }
+  .stack-table td::before { content: attr(data-label); color: var(--muted); font-weight: 400; text-align: left; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .typed, .orb, .ring, .ring span, .ticker ul, .medal::after, .shimmer::after, .tilt-in, .bar-fill { animation: none !important; }
+  .ticker ul { width: auto; flex-wrap: wrap; justify-content: center; }
+  .orbit-scene, .launch-dialog, .stage3d { transform: none; transition: none; }
+  .landing3d .launch-hero::before, .landing3d .launch-hero::after { animation: none; }
+}
