@@ -1,0 +1,903 @@
+{
+"feedback/complaints": {
+"intro": "A complaint is a formal statement that something went wrong and that the person raising it expects a considered response.",
+"topics": [
+"A service complaint concerns how help was delivered: a missed commitment, an unclear answer or repeated handovers. Describe what you expected, what actually happened and the effect on your work. Keeping the account factual and ordered makes it easier for a reviewer to check records and respond to each point.",
+"Operational issues include recurring outages, billing mistakes, access problems and processes that break at the same step. Note when the problem began, how often it recurs and which workarounds you tried. A pattern supported by dates and reference numbers usually carries more weight than a general statement that things keep failing.",
+"Customer experience complaints cover tone, accessibility, confusing journeys and a sense of not being heard. These are harder to measure, so concrete examples help. Quote the wording you received, name the step that caused difficulty and say what a better experience would have looked like from your position.",
+"A formal channel differs from an ordinary support request because it is recorded, acknowledged and reviewed under a defined process. Before using one, look for published information on who handles complaints, what details are required, how progress is reported and what options remain if you disagree with the outcome."
+],
+"sections": [
+{"h2": "Preparing a clear complaint", "body": ["Start with a short summary of the problem, then give a timeline. Attach only material that supports the account, such as messages, screenshots or invoices, and remove passwords or unrelated personal data before sharing anything.", "State the outcome you want. An explanation, a correction, a refund review or a process change are different requests, and naming one gives the reviewer something specific to answer."]},
+{"h2": "While you wait", "body": ["Keep a copy of what you sent and note any reference you receive. Add new facts to the same record instead of opening several parallel threads, which can split the history and slow review.", "If the reply misses a point, say which one and why, calmly and with evidence."]}
+],
+"faq": [
+{"q": "Is a complaint different from feedback?", "a": "Usually, yes. Feedback offers an opinion or idea, while a complaint reports a problem and asks for a response or remedy."},
+{"q": "What if I only have partial records?", "a": "Share what you have and say what is missing. An honest gap is more useful than a reconstructed detail presented as certain."}
+]
+},
+"speak-up": {
+"intro": "Speaking up means raising a concern about conduct that may be unethical, unsafe or unlawful so that someone with responsibility can look into it.",
+"topics": [
+"Ethical concerns arise when behaviour seems to conflict with honesty, fairness or stated standards, even if no rule is obviously broken. Examples include misleading people or favouring personal interest. Describing the specific action, rather than a person's character, helps a reviewer judge what happened and what may need attention.",
+"Misconduct refers to behaviour that breaches expected standards, such as falsifying records, misusing property or ignoring required procedures. Distinguish what you saw yourself from what others told you. Dates, places and documents you are entitled to access can help an investigator test the account without relying on assumption.",
+"Workplace issues range from ordinary disagreements to serious concerns about safety or treatment. Some belong with a manager or human resources, while others need an independent route. Reading the organisation's own procedure shows which path applies, who receives the concern and whether you can bypass a person involved in it.",
+"Fraud involves deception for gain or to cause loss, for example invented expenses, altered invoices or diverted payments. Do not investigate on your own or confront anyone, since that can put you at risk and disturb evidence. Record what you noticed and take it to an appropriate, authorised recipient."
+],
+"sections": [
+{"h2": "Choosing where to raise a concern", "body": ["Look for the official reporting procedure of the organisation where the issue occurred, taken from its own internal materials or verified publications. Independent regulators, professional bodies or legal advisers may also be appropriate, particularly when internal routes are conflicted.", "A website enquiry or sales form is generally not a suitable place for sensitive allegations."]},
+{"h2": "Looking after yourself", "body": ["Consider what protections apply where you work and seek independent advice if you fear retaliation. Keep private notes in a safe place, without removing material you have no right to take.", "If someone is in immediate danger, contact local emergency services first."]}
+],
+"faq": [
+{"q": "Do I need proof before speaking up?", "a": "Generally a reasonable, honest belief matters more than complete proof. Say clearly what you observed and what you only suspect."},
+{"q": "Can a concern be raised about a supplier or partner?", "a": "Many procedures cover third parties. Check the scope of the relevant policy to see whether it does."}
+]
+},
+"speak-up/anonymous-report": {
+"intro": "An anonymous report is a concern raised without telling the recipient who you are.",
+"topics": [
+"Anonymous submissions can encourage people to speak when they fear consequences. The trade-off is that investigators may be unable to ask follow-up questions. Write a self-contained account with what happened, where, when and who was involved, and check that the wording or attachments do not reveal your identity by accident.",
+"Confidentiality and anonymity are different. A confidential report means your identity is known to limited people and protected from wider disclosure. An anonymous one withholds it altogether. Before choosing, read how the receiving body treats names, who can see the file and when disclosure might still be required.",
+"A sound procedure explains how to submit, whether you receive a case code, how to return for questions and how matters are assessed. Check whether the channel is run internally or by an independent provider, and whether it records technical details such as network addresses that could affect anonymity.",
+"Eligibility rules vary. Some channels accept reports only from employees, while others include contractors, suppliers or members of the public. Certain subjects may be directed elsewhere, and some places limit anonymous reporting. Read the scope statement on the official channel so the concern is not rejected on a technicality."
+],
+"sections": [
+{"h2": "Protecting your identity", "body": ["Think about which details only you would know. Remove file metadata where you can, avoid using a work device or account if the procedure advises it, and describe events without referring to yourself in revealing ways.", "No method guarantees complete anonymity, so weigh that risk honestly."]},
+{"h2": "Making follow-up possible", "body": ["If the official channel offers a reply box or case code, store the code privately and check back. Answering questions can turn an unclear tip into something that can be examined.", "Use only a recognised reporting route for the organisation concerned."]}
+],
+"faq": [
+{"q": "Will an anonymous report be taken less seriously?", "a": "It depends on the process and the detail given. Specific, checkable information is easier to act on, named or not."},
+{"q": "Can I identify myself later?", "a": "Many procedures allow it. Confirm how that would be recorded before deciding."}
+]
+},
+"speak-up/ethics": {
+"intro": "An ethics concern is a worry that a decision or action is being shaped by dishonesty, improper advantage or divided loyalty.",
+"topics": [
+"Bribery is offering, giving, requesting or accepting something of value to influence a decision improperly. It may be disguised as gifts, hospitality, commissions or donations. Note the timing around contracts or approvals, who was involved and what was exchanged, without assuming that every courtesy is corrupt.",
+"A conflict of interest exists when a personal relationship, investment or outside role could affect professional judgement. Having a conflict is not automatically wrongdoing; hiding or ignoring it often is. Check whether it was declared and whether the person stepped back from decisions where their interest was at stake.",
+"Fraud in an ethics context can include misrepresenting results, inflating claims or creating false suppliers. Preserve what you legitimately received and write down the sequence while memory is fresh. Leave forensic checks to qualified people, because informal digging can breach access rules or alert those involved.",
+"Policy violations are actions that break an organisation's written rules, such as skipping approvals or accepting prohibited gifts. Find the current version of the relevant policy and identify the clause that seems affected. If no policy covers the behaviour, explain why it still appears harmful or unfair."
+],
+"sections": [
+{"h2": "Testing your concern", "body": ["Ask whether the action would look acceptable if everyone affected could see it. Consider innocent explanations, but do not talk yourself out of a serious worry simply because the person is senior or well liked.", "You are not required to decide whether anything unlawful occurred."]},
+{"h2": "Taking it further", "body": ["Use the official ethics or compliance route of the organisation concerned, or an independent authority where that is more suitable. Present events in order and label inference clearly.", "Limit discussion with colleagues, which protects both the review and anyone wrongly suspected."]}
+],
+"faq": [
+{"q": "Are small gifts always a problem?", "a": "Not necessarily. Policies often set conditions for acceptable hospitality, so compare the gift, its timing and its purpose with those conditions."},
+{"q": "Should I raise it with the person first?", "a": "Only if it is safe and appropriate. For suspected bribery or fraud, going to an authorised recipient is usually wiser."}
+]
+},
+"speak-up/workplace": {
+"intro": "Workplace concerns involve how people are treated at work and whether that treatment is safe, respectful and fair.",
+"topics": [
+"Harassment is unwanted conduct that intimidates, humiliates or creates a hostile environment. It can be verbal, physical, visual or digital, and may happen outside office hours. A log with dates, words used, witnesses and your response can show a pattern that a single incident might not reveal.",
+"Discrimination means less favourable treatment linked to a personal characteristic, whether through a direct decision or a rule that disadvantages a group. Compare how others in similar situations were treated. Protected characteristics differ between places, so official guidance or independent advice can clarify what applies to you.",
+"Inappropriate behaviour covers conduct that may fall short of formal harassment yet still harms others, such as demeaning jokes, boundary crossing or public belittling. Raising it early can prevent escalation. Some situations suit an informal conversation or mediation, provided the affected person feels safe and agrees to that approach.",
+"Misconduct at work includes bullying, threats, unsafe practices and abuse of authority. Serious allegations often follow a formal procedure with an investigation and a chance for each side to respond. Ask what interim measures exist, such as changed reporting lines, to reduce contact while the matter is examined."
+],
+"sections": [
+{"h2": "Getting support", "body": ["A trusted colleague, employee representative, union, employee assistance service or independent adviser can help you think through options. You may be allowed to bring someone to meetings; check the procedure.", "Your wellbeing matters during the process, which can be stressful."]},
+{"h2": "Raising the concern", "body": ["Follow the employer's grievance or reporting procedure, choosing a recipient who is not involved. External bodies may be available if internal action fails or is unsuitable, and time limits can apply.", "Danger or violence calls for emergency services before any workplace process."]}
+],
+"faq": [
+{"q": "What if I witnessed it but was not the target?", "a": "Witness accounts can matter. Consider speaking with the affected person and follow the procedure for third party reports."},
+{"q": "Should I save messages?", "a": "Keep messages you legitimately received, stored securely and unaltered, and avoid forwarding them widely."}
+]
+},
+"speak-up/whistleblower": {
+"intro": "Whistleblowing is the disclosure of wrongdoing that affects others, often made by someone with inside knowledge.",
+"topics": [
+"A reporting procedure sets out who may disclose, what subjects qualify, where reports go and how they are handled. Read it before acting where circumstances allow. The route chosen can affect what protection applies, so note whether internal reporting is expected before approaching an outside authority.",
+"Confidentiality limits who learns your identity and the contents of your disclosure. It is rarely absolute, since investigations or legal duties may require some information to be shared. Ask how records are stored, who has access, and whether you would be told before your name is passed on.",
+"Protections are intended to shield qualifying reporters from retaliation such as dismissal, demotion or exclusion. Their conditions differ widely between places and types of concern. Independent legal advice or a whistleblowing support organisation can explain whether your situation is likely to qualify before you rely on it.",
+"Channels may include a designated officer, an independent hotline, a board committee or a public regulator. Each has different powers. An internal contact can often correct problems directly, while a regulator may act where the organisation cannot or will not. Verify contact details from authoritative sources only."
+],
+"sections": [
+{"h2": "Before disclosing", "body": ["Separate direct knowledge from rumour and write a dated chronology. Do not access restricted systems or copy material beyond your authority, as doing so may weaken your position.", "Consider who could be affected if details are wrong."]},
+{"h2": "After disclosing", "body": ["Record when and to whom you reported. Ask what acknowledgement and updates to expect, understanding that investigators may not share every finding.", "If you experience adverse treatment, document it separately and seek advice promptly."]}
+],
+"faq": [
+{"q": "How is whistleblowing different from a grievance?", "a": "A grievance usually concerns your own treatment, while whistleblowing typically concerns wrongdoing with wider public or organisational impact."},
+{"q": "Can I go to the media?", "a": "Public disclosure often carries stricter conditions for protection. Take independent advice before considering it."}
+]
+},
+"contact/media": {
+"intro": "Media enquiries are requests from people preparing news, features or broadcasts who need accurate information from an organisation.",
+"topics": [
+"Journalists usually need a verifiable fact, a comment or an interview within an editorial schedule. A useful request names the publication, outlines the story angle and states the deadline with its time zone. Specific questions are easier to answer accurately than an open invitation to talk about everything.",
+"Publishers, including trade outlets and newsletters, may ask for background, images or permission to reproduce material. Say where the content will appear, in what format and whether the piece is editorial or paid. Clarifying usage early avoids disputes over rights, captions and attribution after publication.",
+"Communications professionals such as agencies or event organisers should explain whom they represent and what they are asking for. A speaking request differs from a joint announcement or a research enquiry. Include the audience, proposed timing and any approvals needed, so the request can be routed to someone appropriate.",
+"An enquiry channel for media should be clearly labelled as such and separate from customer support or sales. Look for a named press contact or office on verified official materials. Where none is published, avoid treating informal remarks from unrelated staff as an authorised statement."
+],
+"sections": [
+{"h2": "Writing an effective request", "body": ["Introduce yourself and your outlet, summarise the story in two or three sentences, then list questions in order of importance. Mention whether you need a written reply, a call or a recording.", "Attach prior coverage only if it explains the context."]},
+{"h2": "Checking what you receive", "body": ["Confirm whether information is on the record, background or embargoed before relying on it, and agree those terms in advance. They cannot safely be added afterwards by assumption.", "Check names, titles and figures against a primary source."]}
+],
+"faq": [
+{"q": "What should be done if no reply arrives?", "a": "Report accurately that a response had not been received, and avoid implying refusal without evidence."},
+{"q": "Can a sales conversation be quoted?", "a": "Do not assume so. Ask for explicit permission and an authorised spokesperson."}
+]
+},
+"contact/partners": {
+"intro": "A partnership enquiry opens a discussion about whether two organisations could work together to mutual benefit.",
+"topics": [
+"A partnership proposal should say what you want to do jointly, who would benefit and why the two parties fit. Common shapes include referral, resale, integration and co-marketing. Naming the shape you have in mind helps the reader judge feasibility without guessing your intention from broad enthusiasm.",
+"Collaboration works when responsibilities are understood. Consider what each side would contribute, such as technical work, audience access or delivery capacity, and what it would need in return. A small trial with a defined scope can test the working relationship before either party commits significant effort.",
+"Business information gives context: legal name, location, main activities, customers served and relevant experience. Share enough to show credibility, but hold back confidential plans, customer lists and source material until both sides have agreed how such information will be protected and used.",
+"Next steps typically include an introductory conversation, an exchange of requirements, an assessment of fit and, if both wish, written terms. Ask who makes the decision and what they need to see. An enquiry or friendly meeting does not by itself create a partnership."
+],
+"sections": [
+{"h2": "Questions to settle early", "body": ["Ask how success would be judged, who owns the customer relationship, how support would be split and how either side could leave. Unclear answers here tend to cause friction later.", "Check also for conflicts with agreements you already hold."]},
+{"h2": "Making the first message useful", "body": ["Keep it short and specific. Explain the customer problem a collaboration would address, give one realistic example and propose a modest next action.", "Avoid promising audiences or revenue that you cannot support with evidence."]}
+],
+"faq": [
+{"q": "Should a non-disclosure agreement come first?", "a": "Not always. It becomes sensible when the discussion needs sensitive technical or commercial detail."},
+{"q": "Does sending a proposal guarantee consideration?", "a": "No general rule guarantees it. Ask whether proposals are being reviewed before investing heavily."}
+]
+},
+"contact/locations": {
+"intro": "Office contact information helps people choose the right place, time and method before visiting or writing to an organisation.",
+"topics": [
+"An office address may be a working site, a registered address or a mail handling service, and these are not interchangeable. Check what the listing says the address is for. Do not travel or send original documents unless official information confirms that the site accepts them.",
+"Maps help with routes, entrances and transport, but a pin can be outdated or placed on the wrong part of a building. Compare it with the written address, including floor or suite. For accessibility needs, ask in advance about step-free entry, parking and visitor procedures.",
+"Business hours should be read with their time zone and any holiday exceptions. Opening hours for a reception are not necessarily the hours when a particular team can be reached. When timing matters, arrange an appointment and keep the confirmation, including the name of your host.",
+"Location contacts may include a reception number, a postal contact or a regional office. Match the contact to the purpose, since a local site may not handle contracts, product support or press. Using verified details also reduces the risk of reaching an impersonator."
+],
+"sections": [
+{"h2": "Before you visit", "body": ["Confirm that visitors are expected, what identification is needed and whether recording or devices are restricted. Unannounced visits are often turned away for security reasons.", "Plan an alternative if the meeting can be held remotely."]},
+{"h2": "Verifying details", "body": ["Take addresses and numbers from official sources and treat unexpected changes with caution, especially when they arrive with a payment request. Confirm through a route you already trust.", "Directory sites can lag behind real changes."]}
+],
+"faq": [
+{"q": "Is a registered address a place to visit?", "a": "Not necessarily. It may exist for official correspondence only, so confirm before going."},
+{"q": "What if no office address is listed?", "a": "Do not assume one exists. Use the published enquiry route to ask."}
+]
+},
+"legal": {
+"intro": "Legal documents set out the rules, notices and limits that apply to using a website, product or service.",
+"topics": [
+"Agreements record what parties promise each other, such as terms of use, subscription contracts or processing agreements. Identify who the parties are, when acceptance happens and which document prevails if two conflict. Save the version in force when you accepted, because later editions may read differently.",
+"Notices inform rather than negotiate. A privacy notice, copyright statement or cookie notice explains a practice or a claim of rights. Check what the notice covers, which services it applies to and when it was last revised, then follow references to related documents for the fuller picture.",
+"Policies describe how an organisation intends to handle a subject, for example acceptable use or security reporting. Some are incorporated into a contract and become binding on users, while others are internal guidance. Look for wording in the agreement that shows which policies form part of it.",
+"Disclaimers try to limit reliance or responsibility, such as saying content is general information. Their effect depends on wording, context and applicable law, which may not permit every exclusion. Read them alongside the promises made elsewhere, and seek advice when significant money or risk is involved."
+],
+"sections": [
+{"h2": "How to read a legal document", "body": ["Begin with the definitions and scope, then find obligations, payment, termination, liability and dispute sections. Defined terms can carry meanings narrower or wider than everyday speech.", "Note anything the other side may change on its own, and how you would learn of it."]},
+{"h2": "When to get help", "body": ["A qualified adviser can interpret how wording applies to your circumstances. General explanations like this one cannot do that.", "Write down your questions beforehand, with the clauses that prompted them, so the review stays focused."]}
+],
+"faq": [
+{"q": "Are all pages on a legal section binding?", "a": "Not necessarily. Whether a document binds you depends on how it was presented, accepted and referenced."},
+{"q": "Which version applies?", "a": "Usually the agreement will say. Keep dated copies and check the change clause."}
+]
+},
+"legal/terms": {
+"intro": "Terms and conditions usually describe the rules for using a website or service and the relationship between provider and user.",
+"topics": [
+"Website access sections commonly address who may visit, acceptable behaviour, prohibited activities such as scraping or interference, and whether access can be suspended. A reader should look for age or business-use requirements and note whether simply browsing is said to indicate acceptance or whether an active step is needed.",
+"Product usage clauses often explain the licence to use software, limits on users or volume, restrictions on copying or reverse engineering and ownership of content you upload. Compare these limits with how your team actually plans to work, including contractors, test environments and any automated access.",
+"Service usage provisions typically cover what is delivered, support expectations, availability, maintenance and customer responsibilities. Look for the difference between firm commitments and descriptions of effort. Service levels may sit in a separate document, with their own measurement method, exclusions and remedies that deserve a careful reading.",
+"The contractual relationship section tends to address formation, duration, renewal, fees, termination, liability and disputes. Check how notice must be given and what happens to your data afterwards. Automatic renewal, unilateral changes and the order of precedence between documents are frequent sources of later surprise."
+],
+"sections": [
+{"h2": "Reading with your risks in mind", "body": ["List what would hurt most if it went wrong: losing access, losing data, an unexpected charge or an unmet commitment. Then find the clause that governs each one.", "Gaps are worth asking about before acceptance."]},
+{"h2": "Comparing versions", "body": ["Terms are often revised. Keep the copy you accepted, look for a revision date and read any summary of changes against the full text, since a summary may omit detail.", "Negotiated agreements may override standard wording."]}
+],
+"faq": [
+{"q": "Is this page itself a set of terms?", "a": "No. It explains what such documents usually contain and creates no rights or obligations."},
+{"q": "Can terms be negotiated?", "a": "Sometimes, particularly for larger business purchases. Ask before accepting, not after."}
+]
+},
+"legal/privacy": {
+"intro": "A privacy policy explains how an organisation handles information about people.",
+"topics": [
+"Data collection statements usually identify what is gathered directly from you, what is recorded automatically and what comes from other sources. Look for specific categories and purposes, not only broad phrases. It should be possible to tell which items are required to use a service and which are optional.",
+"Processing and storage sections describe why information is used, the stated basis for doing so, where it is held, how long it is kept and how it is protected. Pay attention to retention periods or the criteria for them, and to whether deleted accounts leave copies in backups.",
+"Sharing provisions normally cover service providers, group companies, business transfers, authorities and advertising partners. Check whether recipients act only on instructions or use the data for their own purposes. Transfers to other countries and the safeguards relied upon are also worth finding and reading closely.",
+"Privacy rights often include asking for access, correction, deletion, restriction, objection or a portable copy, subject to conditions that depend on location. A useful policy says how to make a request, what identity checks apply and where to complain if the answer seems inadequate."
+],
+"sections": [
+{"h2": "Reading efficiently", "body": ["Search first for sharing, retention, advertising and your rights. Then check the scope, because one policy may cover a website while another governs data processed inside a product for a business customer.", "In that second case your employer or provider may be responsible for requests."]},
+{"h2": "Warning signs", "body": ["Be cautious of vague purposes, unlimited retention or a missing way to ask questions. A recent revision date is helpful but does not prove accuracy.", "Ask for clarification before sharing sensitive information."]}
+],
+"faq": [
+{"q": "Is this a privacy policy?", "a": "No. It is general explanation and does not describe any particular organisation's handling of data."},
+{"q": "Does accepting a policy mean consenting to everything?", "a": "Not necessarily. Consent is only one possible basis, and some uses may need a separate choice."}
+]
+},
+"legal/cookies": {
+"intro": "A cookie policy describes the small files and similar tools a website may use on a visitor's device.",
+"topics": [
+"Cookie usage descriptions usually group files by purpose, such as essential functions, preferences, measurement and advertising. A thorough list gives names, providers and lifetimes. Session cookies expire when browsing ends, while persistent ones remain longer, and that difference affects how long a visit can be recognised.",
+"Tracking technologies include more than cookies: pixels, local storage, software development kits and device fingerprinting can serve related purposes. Check whether the policy mentions them and identifies third parties that receive information. Third-party tools may combine activity from several sites, which a visitor might not expect.",
+"Preferences controls let a visitor choose categories and revisit the decision. Browser settings can block or delete cookies, although this may sign you out or reset language choices. Look for a settings link that is easy to find and an explanation of what each switch actually changes.",
+"Consent practices cover when permission is requested before non-essential files are set, how refusal is offered and how withdrawal works. Rules differ by place. A fair design presents accepting and declining with comparable effort and does not treat continued scrolling as a clear, informed choice."
+],
+"sections": [
+{"h2": "Checking what a site does", "body": ["Browser developer tools can show which cookies appear before and after a choice. Compare that with the published list.", "A mismatch is a reasonable thing to raise with the site operator."]},
+{"h2": "Managing your own settings", "body": ["Review stored site data from time to time, limit third-party cookies if that suits you and remember that choices are often held per browser and device.", "Clearing data may also erase the record of a refusal, prompting the question again."]}
+],
+"faq": [
+{"q": "Are all cookies used for tracking?", "a": "No. Some only keep a session or basket working, while others follow behaviour for measurement or advertising."},
+{"q": "Does private browsing remove the need for choices?", "a": "No. It mainly limits what is retained locally after the window closes."}
+]
+},
+"legal/accessibility": {
+"intro": "An accessibility statement explains how usable a website or product is for people with differing abilities.",
+"topics": [
+"Accessibility commitments in such a statement often name a technical standard, the level targeted and the scope assessed. A target is not the same as conformance. Look for how and when testing was done, whether disabled users were involved and whether the statement distinguishes aims from verified results.",
+"Available features may include keyboard navigation, visible focus, text alternatives, captions, adjustable text, sufficient contrast and screen reader support. Try the tasks that matter to you with your own tools. A feature listed in general terms may not work on every page, form or embedded component.",
+"Known limitations should identify the affected area, the barrier and any workaround. An honest list helps people plan. Documents, third-party widgets and older content are common trouble spots. Where a workaround depends on another person's help, consider whether it preserves privacy and independence for your task.",
+"Reporting problems is easier when the statement gives a contact method that is itself accessible and an indication of what happens next. When describing a barrier, include the page, the task, your browser or device and any assistive technology, without disclosing health details you prefer to keep private."
+],
+"sections": [
+{"h2": "Judging a statement", "body": ["Prefer specific findings over assurances. A dated assessment with named gaps says more than a badge or a single sentence claiming full accessibility.", "Automated checks catch only part of the picture."]},
+{"h2": "Asking before you commit", "body": ["Buyers can request an accessibility conformance report, a demonstration using only a keyboard and information on how defects are prioritised.", "Involve the people who will use the product, since their experience reveals issues that specifications miss."]}
+],
+"faq": [
+{"q": "Does an accessibility overlay solve barriers?", "a": "It should not be assumed to. Underlying structure and interaction problems may remain, so test real tasks."},
+{"q": "What should I do if a page blocks an essential task?", "a": "Ask the operator for an alternative route and record the barrier clearly."}
+]
+},
+"legal/notices": {
+"intro": "Legal notices gather statements about ownership, identity and other disclosures connected with a website or product.",
+"topics": [
+"Copyright notices identify claimed ownership of text, images, software and design. Protection often exists without any symbol, so a missing notice is not permission to reuse. Check for a stated licence or written consent, and note that different items on one page may belong to different owners.",
+"Intellectual property sections may refer to trademarks, patents, designs and trade names. They usually explain what use is restricted and sometimes how to request permission. Mentioning a name to describe something differs from using it in a way that suggests endorsement, and the distinction can matter.",
+"Legal disclosures can include the operating entity's name, registered office, registration numbers and responsible persons. Requirements differ by place and business type. These details help you confirm who you are dealing with, so compare them with an official register before signing or paying for anything significant.",
+"Notices may also cover infringement complaints, attribution, software acknowledgements and the date of changes. Read what information a complaint should contain and where it must be sent. Sending incomplete or mistaken allegations can cause problems, so verify ownership and gather evidence before making one."
+],
+"sections": [
+{"h2": "Reusing material", "body": ["Before copying anything, find the owner, read the licence and check conditions such as attribution, non-commercial limits or a ban on changes.", "Keep a record of the permission and the source."]},
+{"h2": "Reading disclosures critically", "body": ["Consistency matters. The entity named on invoices, contracts and notices should make sense together, and unexplained differences deserve a question.", "A notice informs readers but does not by itself settle a dispute over rights."]}
+],
+"faq": [
+{"q": "May I use a screenshot of a product?", "a": "It depends on the rights holder's terms and the use. Check permissions rather than assuming."},
+{"q": "Does a trademark symbol show registration?", "a": "Different symbols can signal different claims. Verify status in an official register."}
+]
+},
+"legal/disclaimer": {
+"intro": "A disclaimer tells readers how far they should rely on information and what responsibility a publisher seeks to limit.",
+"topics": [
+"Website information disclaimers often say content is general, may change and is not professional advice. Consider the publication date and your own circumstances before acting. Important figures, compatibility claims or procedures should be confirmed through current official documentation or a written answer from the responsible party.",
+"Third-party content includes outside links, embedded media, user comments and data supplied by others. A disclaimer may say the publisher does not control or endorse it. Treat linked sites as separate services with their own terms and privacy practices, and judge their reliability independently.",
+"Limitations describe what is not promised, for instance uninterrupted access, completeness or fitness for a particular purpose. Read the exact scope. A broad statement on a public page may sit alongside narrower or stronger commitments in a signed agreement, so check which document governs your relationship.",
+"Liability wording attempts to restrict or exclude responsibility for loss. Its enforceability depends on the circumstances and applicable law, and some liability commonly cannot be excluded. Note any monetary caps, excluded kinds of loss and exceptions, and obtain professional advice where the potential consequences are serious."
+],
+"sections": [
+{"h2": "What a disclaimer cannot tell you", "body": ["It signals caution but does not show whether the content is accurate. Look for sources, authorship and revision history to assess that.", "Verify anything you would find costly to get wrong."]},
+{"h2": "Reading proportionately", "body": ["For casual browsing a quick look may be enough. For a purchase, migration or compliance decision, read the disclaimer with the contract and ask for written clarification.", "Keep the replies with your decision records."]}
+],
+"faq": [
+{"q": "Does this explanation limit anyone's liability?", "a": "No. It describes what disclaimers usually cover and is not itself a binding statement."},
+{"q": "Can a disclaimer override a clear promise?", "a": "Not automatically. The outcome depends on wording and law, so seek advice."}
+]
+},
+"legal/licenses": {
+"intro": "Licence information explains the permissions and conditions attached to software and the components inside it.",
+"topics": [
+"Software licensing may be based on users, devices, usage, features or a subscription period. Check what counts toward a limit, whether test and backup copies are included and what ends when payment stops. A licence to use software is usually different from owning it or its source code.",
+"Third-party notices list outside components included in a product, with their authors and licence texts. They help recipients meet attribution duties and assess risk. Look for component names and versions, since a notice without versions makes it harder to check for updates or known security weaknesses.",
+"Open source licences allow use and modification under stated conditions. Permissive licences generally ask for attribution, while reciprocal ones may require sharing source for certain distributions or network use. Read the actual licence text, because obligations depend on how a component is combined, changed and delivered.",
+"Documentation can have its own licence, separate from the software it describes. Copying manuals into internal materials, translating them or publishing excerpts may need permission. Check the notice on the document, keep attribution intact and confirm whether older versions are covered by the same conditions."
+],
+"sections": [
+{"h2": "Keeping an inventory", "body": ["Record each component or product, its version, licence, owner and renewal date where relevant. Automated scanning helps but needs human review for unclear cases.", "An up-to-date list makes audits and upgrades less disruptive."]},
+{"h2": "Resolving uncertainty", "body": ["If a licence is missing or contradictory, do not assume the broadest permission. Ask the rights holder or a qualified adviser before shipping or redistributing.", "Keep their written answer."]}
+],
+"faq": [
+{"q": "Is open source the same as free of obligations?", "a": "No. Even permissive licences usually carry conditions such as preserving notices."},
+{"q": "Who must comply with a component licence?", "a": "It depends on who distributes or operates the software. Review the terms for your role."}
+]
+},
+"legal/dpa": {
+"intro": "A data processing agreement sets out how one party handles personal data on behalf of another.",
+"topics": [
+"Processing responsibilities are usually divided between the party deciding why data is used and the party acting on its instructions. Look for the subject matter, duration, purpose, data categories and affected people. These descriptions should match the real service, because a generic schedule may leave important activity unaddressed.",
+"Protection requirements often cover security measures, staff confidentiality, incident notification, assistance with individuals' requests and deletion or return of data. Ask for measures specific enough to assess. Check how quickly incidents are to be reported under the draft and what information the notification is expected to contain.",
+"Contract terms may address subprocessors, international transfers, audits, liability and the relationship with the main agreement. Note how new subprocessors are announced and whether objection is possible. Order of precedence matters when the processing document and the commercial contract allocate risk or responsibility in different ways.",
+"Parties should be identified by correct legal names, with their roles stated. Group companies, resellers and affiliates can complicate who instructs whom. Confirm that signatories have authority and that every customer entity relying on the arrangement is covered, either directly or through a clearly described mechanism."
+],
+"sections": [
+{"h2": "Reviewing a draft", "body": ["Map the actual data flow first, then compare each step with the schedules. Privacy, security and legal reviewers will notice different gaps.", "Record open questions and the answers received."]},
+{"h2": "Keeping it current", "body": ["New features, vendors or storage locations can change the processing. Revisit the agreement when the service changes and keep the signed version with related notices.", "Check what survives termination."]}
+],
+"faq": [
+{"q": "Is a processing agreement the same as a privacy policy?", "a": "No. The agreement allocates duties between organisations, while a policy informs individuals."},
+{"q": "Is this a sample agreement?", "a": "No. It describes common subjects and supplies no contractual wording."}
+]
+},
+"ecosystem/community": {
+"intro": "An online community is a shared space where users, and sometimes staff, exchange questions and experience.",
+"topics": [
+"Discussion forums organise conversations into topics that remain searchable over time. Before posting, search for an existing thread and read the rules. A descriptive title, the version you use and the steps already tried help others respond usefully, and they help later readers who meet the same problem.",
+"Knowledge sharing turns individual experience into something others can reuse, such as tips, templates or worked examples. Check the date and context of advice before applying it. Remove customer names, access keys and internal addresses from anything you post, because public content can be copied and indexed.",
+"Questions and answers formats let readers compare replies and mark one that solved the problem. A popular answer is not guaranteed to be correct or current. Test changes safely, watch for conditions that differ from yours and return to report the outcome so the thread stays informative.",
+"Groups gather people around a role, region, industry or interest. Look at who can join, whether content is visible to outsiders, who moderates and how disputes are handled. A smaller focused group can be useful, provided its activity is recent and members are treated respectfully."
+],
+"sections": [
+{"h2": "Judging a community", "body": ["Look for current discussions, answered questions, clear moderation and visible labels showing who speaks for a provider. Volunteer suggestions are not the same as official support.", "Urgent or account-specific problems usually belong in a private support route."]},
+{"h2": "Taking part well", "body": ["Be specific, courteous and honest about what you do not know. Credit others, correct your own mistakes and avoid unsolicited promotion.", "Report suspicious links to moderators instead of clicking them."]}
+],
+"faq": [
+{"q": "Is it safe to post error logs?", "a": "Only after checking them for secrets and personal data. Share the smallest relevant extract."},
+{"q": "Can forum advice replace documentation?", "a": "It can complement it. Confirm important changes against current official instructions."}
+]
+},
+"ecosystem/academy": {
+"intro": "A product academy is a structured learning space that helps people build skills in using a tool or doing a job.",
+"topics": [
+"Courses arrange lessons into a sequence with a stated audience and outcome. Check prerequisites, expected effort and when the material was last updated. Role-based paths can be more useful than a long general tour, since an administrator and a daily user need different knowledge.",
+"Training programmes combine courses with practice, mentoring or live sessions over a period. Ask what learners should be able to do afterwards and how that links to real tasks. Time set aside by managers often matters as much as the quality of the material itself.",
+"Assessments check understanding through questions, exercises or practical tasks. Practical work tends to show capability better than recall alone. Find out the passing criteria, whether retakes are allowed and what any certificate actually attests, since completion records and verified competence are not the same thing.",
+"Learner progress tracking records lessons completed, scores and remaining steps. It can help people resume and teams spot gaps. Ask who can see individual results, how long they are retained and whether they feed performance decisions, so learners understand how their information may be used."
+],
+"sections": [
+{"h2": "Planning learning", "body": ["Start with the tasks that cause errors or delay, then choose material that addresses them. Short sessions followed by practice usually fit busy teams.", "Name someone who can answer questions between lessons."]},
+{"h2": "Checking value", "body": ["Compare how work goes before and after training, using examples such as rework or repeated questions. Ask learners which parts they applied.", "Refresh training when screens or processes change."]}
+],
+"faq": [
+{"q": "Do certificates prove someone can do the job?", "a": "They show what was assessed. Observe real work for a fuller view."},
+{"q": "Should everyone take the same course?", "a": "Usually not. Match content to role and prior experience."}
+]
+},
+"ecosystem/billing": {
+"intro": "Billing covers how charges for a service are calculated, recorded, paid and renewed.",
+"topics": [
+"Subscriptions charge on a recurring cycle, often by plan, seat or usage. Before committing, check what is counted, how upgrades and reductions are handled partway through a cycle and what happens during any trial. Know who in your organisation is allowed to change the plan.",
+"Invoices should identify the supplier and customer, the period, each charge, taxes, currency and payment due date. Compare them with the order or plan agreed. Query unfamiliar lines promptly, and make sure purchase order references and billing addresses are correct so approval is not delayed.",
+"Payments may be made by card, bank transfer or other methods, each with different timing and fees. Confirm bank details through a trusted route, especially after any change request. Check how failed payments are retried and whether access could be limited while one is unresolved.",
+"Renewals can be automatic or require fresh agreement. Find the renewal date, the notice needed to cancel and any price change provisions. Set a reminder early enough to review usage and alternatives, and keep written confirmation of cancellation or revised terms with your records."
+],
+"sections": [
+{"h2": "Keeping control of spend", "body": ["Assign an owner for each subscription, review unused seats and compare actual usage with the plan from time to time.", "A single register of renewals reduces surprise charges."]},
+{"h2": "Handling a disputed charge", "body": ["Gather the invoice, order and relevant messages, then explain the difference precisely. Check the contract for deadlines on raising disputes.", "Record the resolution, including any credit expected on a later invoice."]}
+],
+"faq": [
+{"q": "What is proration?", "a": "It is adjusting a charge for part of a billing period. The method varies, so ask how it is calculated."},
+{"q": "Does removing a user lower the bill immediately?", "a": "Not necessarily. Some arrangements apply reductions only at renewal."}
+]
+},
+"ecosystem/partners": {
+"intro": "A partner portal is a shared workspace that gives partner organisations the information and tools they need to work with a provider.",
+"topics": [
+"Partner onboarding commonly includes agreement acceptance, account setup, role assignment and introductory training. Ask which steps must finish before selling or integrating, who reviews them and what evidence is needed. A visible checklist helps both sides see what is outstanding and prevents access being granted too early.",
+"Profiles record a partner's name, regions, services, skills and contacts. Accurate entries help with matching and communication. Check which fields are public, who may edit them and how claims such as certifications are verified. Remove departed staff promptly so access and contact lists remain trustworthy.",
+"Collaboration programmes set out how parties work together, for example joint campaigns, referrals or technical integration. Look for objectives, obligations, eligibility, how leads are registered and how conflicts are resolved. Benefits should be tied to written criteria, with notice of how those criteria can change.",
+"Partner resources may include product material, training, brand guidelines and technical documents. Confirm that content is current, which items can be shared with customers and which are confidential. Version labels and an owner for each resource reduce the chance of outdated claims reaching a prospect."
+],
+"sections": [
+{"h2": "Assessing a portal", "body": ["Try the tasks a partner would perform often, such as registering an opportunity or finding approved material. Check permissions for different roles.", "Ask how records can be exported if the relationship ends."]},
+{"h2": "Setting expectations", "body": ["A login does not define the relationship; the agreement does. Read how tiers, targets, support and termination work.", "Agree named contacts and a regular review so issues surface early."]}
+],
+"faq": [
+{"q": "Who should have access?", "a": "Only people with a current business need, with permissions matched to their role."},
+{"q": "Are portal materials free to reuse?", "a": "Check the stated conditions. Brand assets and documents often carry limits."}
+]
+},
+"ecosystem/vendors": {
+"intro": "A vendor portal is a place where suppliers and buyers exchange the information needed to approve and manage a supply relationship.",
+"topics": [
+"Vendor registration gathers basic identity details, contacts, services offered and locations. Suppliers should confirm the portal is genuine before entering banking or tax information. Buyers benefit from checking for duplicate records, since one supplier entered twice can cause payment errors and incomplete risk reviews.",
+"Document collection may cover company registration, insurance, tax forms, security information and policies. A useful request states why each item is needed, accepted formats and expiry dates. Sensitive files should be uploaded through a protected route with access limited to the people who review them.",
+"Qualification assesses whether a supplier can meet requirements for quality, capacity, financial standing, security and conduct. Criteria should be proportionate to the risk of the purchase. Ask how answers are verified and whether a conditional result is possible while a minor gap is being corrected.",
+"Approvals record who accepted a supplier, for which categories and for how long. Separating requester, reviewer and payment roles reduces fraud risk. Suppliers should ask whether approval permits orders immediately or merely adds them to a list from which buyers may later choose."
+],
+"sections": [
+{"h2": "For suppliers", "body": ["Prepare current documents in advance, name one coordinator and note renewal dates. Answer security questions accurately rather than optimistically.", "Registration alone is no assurance of orders."]},
+{"h2": "For buyers", "body": ["Define who maintains records, when suppliers are reassessed and how changes to bank details are independently confirmed.", "Retire access when a relationship ends."]}
+],
+"faq": [
+{"q": "Why might an application stall?", "a": "Common causes include expired documents, mismatched legal names or unanswered questions."},
+{"q": "Is approval permanent?", "a": "Usually it is reviewed periodically or when circumstances change. Check the stated conditions."}
+]
+},
+"ecosystem/affiliates": {
+"intro": "An affiliate portal tracks referrals made by independent promoters and the rewards linked to them.",
+"topics": [
+"Referral links carry an identifier showing which affiliate sent a visitor. Use them exactly as issued and test that the identifier survives redirects. Promotions should disclose the financial relationship clearly, near the recommendation, so readers understand that the person sharing the link may benefit.",
+"Conversion tracking records whether a referred visitor completed a qualifying action. Ask how that action is defined, how long attribution lasts, which referral wins when several apply and how blocked cookies or device changes are treated. These rules can explain differences between your analytics and portal figures.",
+"Commissions may be a fixed amount or a share of a sale, one-off or recurring. Read when they are earned, how refunds and cancellations affect them and which transactions are excluded. An estimate shown on a dashboard may remain pending until validation has taken place.",
+"Payouts depend on thresholds, schedules, currency, payment method and identity or tax information. Check fees and conversion costs. Keep statements and compare them with your records. If an account is closed, written terms should show what happens to balances that have not yet been paid."
+],
+"sections": [
+{"h2": "Before joining a scheme", "body": ["Read the promotional rules, including paid search, brand names, email and coupon use. Breaches can affect earnings.", "Choose products you can describe honestly."]},
+{"h2": "Reviewing performance", "body": ["Look at qualified conversions and reversals, not clicks alone. Question unexplained drops with dates and examples.", "Avoid relying on one scheme for income, since terms can change."]}
+],
+"faq": [
+{"q": "Why is a referral missing?", "a": "Possible reasons include an expired attribution window, a removed identifier or another referral taking priority."},
+{"q": "Must I disclose affiliate links?", "a": "Disclosure is widely expected and often required. Check the rules for your audience."}
+]
+},
+"ecosystem/resellers": {
+"intro": "Resellers sell another organisation's product to their own customers, often adding services around it.",
+"topics": [
+"Reseller registration usually asks for business details, territories, markets served and sales capability. Review the agreement before submitting commercial information. Find out whether acceptance grants a non-exclusive right to sell, what training is expected and whether minimum activity is needed to keep the status.",
+"Sales opportunities are often registered to record who is working with a prospect. Ask what makes a registration valid, how long it lasts and how overlaps with direct sales or other resellers are decided. Obtain permission before sharing a prospect's contact or project details.",
+"Pricing arrangements may involve discounts from list price, margins, wholesale rates or referral fees. Clarify who invoices the end customer, who carries payment risk and how renewals are priced. Currency movements, taxes and credits can change the real margin, so model them before quoting.",
+"Performance reviews may look at revenue, renewals, customer feedback, certification or pipeline accuracy. Agree how each measure is calculated and where the data comes from. Targets work better with a stated review cycle and a clear account of what happens when they are missed."
+],
+"sections": [
+{"h2": "Dividing responsibilities", "body": ["Write down who delivers setup, training, first-line support and escalation. Customers should not have to guess whom to contact.", "Confirm how customer data access is granted and removed."]},
+{"h2": "Planning for change", "body": ["Check notice periods, ownership of renewals and the handling of open quotes if the arrangement ends.", "Continuity for existing customers deserves its own written plan."]}
+],
+"faq": [
+{"q": "How does reselling differ from referral?", "a": "A reseller generally sells to the customer, while a referrer introduces them and another party completes the sale."},
+{"q": "Can resellers set their own prices?", "a": "It depends on the agreement and applicable competition rules. Seek advice."}
+]
+},
+"ecosystem/marketplace": {
+"intro": "A software marketplace is a catalogue where people find applications and add-ons that work with a platform.",
+"topics": [
+"Third-party applications are built by organisations other than the platform owner. Identify the publisher, support contact, privacy terms and update history. A listing is not necessarily an endorsement, so assess the supplier with the same care you would apply to a product bought directly.",
+"Integrations move data or trigger actions between systems. Review which records are read or written, how often they synchronise and what happens when a request fails. Start with the narrowest permissions that support the task and test with non-sensitive data before connecting live accounts.",
+"Extensions add features inside an existing product, such as new fields, views or automation. Check compatibility with your plan and version, and consider performance effects. Understand what remains behind after removal, including stored data, scheduled jobs and access tokens that may still be active.",
+"Complementary offerings can include templates, implementation help or reporting tools sold alongside the platform. Compare total cost, including separate subscriptions and setup work. Ask who is responsible when a problem spans two suppliers, because unclear ownership can leave users passing between support teams."
+],
+"sections": [
+{"h2": "Choosing a listing", "body": ["Define the problem first, then shortlist items that solve it. Read recent reviews with care and look for evidence of maintenance.", "Popularity alone does not show suitability."]},
+{"h2": "Managing installed items", "body": ["Keep a register of what is installed, who approved it and what it can access. Review it regularly and remove unused connections.", "Revoke credentials when an app is retired."]}
+],
+"faq": [
+{"q": "Is a listed app automatically secure?", "a": "No. Ask what checks were performed and carry out your own review."},
+{"q": "What if the publisher stops updating?", "a": "Plan an alternative, export needed data and remove access."}
+]
+},
+"ecosystem/procurement": {
+"intro": "Procurement is the process of requesting, selecting, ordering and approving the goods or services an organisation needs.",
+"topics": [
+"Purchasing requests describe what is needed, why, by when and within what budget. Describing the requirement rather than only a favoured brand invites fair comparison. Include the budget owner and any security or privacy considerations early, so specialist review does not appear as a late obstacle.",
+"Purchase orders formalise what is being bought, with quantities, price, delivery terms and references. Check how the order relates to supplier terms, since conflicting documents cause disputes. Record changes through an amendment, and match the order with receipt and invoice before payment is released.",
+"Supplier selection compares options against criteria agreed in advance, such as fit, quality, total cost, risk and support. Score evidence consistently and declare conflicts of interest. Keeping a short record of the reasoning helps unsuccessful suppliers receive feedback and helps colleagues understand the decision later.",
+"Approvals confirm that someone with authority accepts the spend and the risk. Limits are often tiered by value or category. Avoid splitting one purchase into smaller pieces to bypass review. Urgent exceptions should still be documented with a reason and checked afterwards by another person."
+],
+"sections": [
+{"h2": "Making the process workable", "body": ["Publish simple steps, expected inputs and who decides. Low-risk purchases can follow a lighter path than strategic ones.", "Requesters should be able to see where their request is."]},
+{"h2": "Reviewing outcomes", "body": ["Compare delivery with the original need, note supplier issues and check contracts before renewal.", "Patterns of late approval or off-process buying show where the design needs attention."]}
+],
+"faq": [
+{"q": "What is three-way matching?", "a": "It compares the purchase order, proof of receipt and invoice before payment."},
+{"q": "Who should select a supplier?", "a": "People who understand the need, with independent checks for significant purchases."}
+]
+},
+"ecosystem/sandbox": {
+"intro": "A sandbox is an environment separated from live operations where changes can be tried with reduced risk.",
+"topics": [
+"Isolated testing keeps experiments away from real customers and records. Confirm how complete the separation is, including email, notifications, payments and connected systems. A test message that reaches a real person shows that isolation has gaps. Use invented or properly masked data wherever possible.",
+"API testing checks requests, responses, authentication, errors and limits before production use. Use separate credentials for testing and never embed them in shared code. Try invalid input, timeouts and repeated requests as well as the successful path, since those cases often expose weaknesses in integrations.",
+"Configuration changes such as new fields, permissions or rules can be rehearsed first. Record each setting altered and the expected effect. Because test and live environments may drift apart, compare them before assuming a successful trial will behave identically once the change is applied for real.",
+"Workflow testing follows a whole process across roles and stages, including handovers, exceptions and reversals. Write scenarios from actual work and ask the people who perform it to try them. Note where a step silently fails, loops or leaves an item without a responsible person."
+],
+"sections": [
+{"h2": "Questions to ask", "body": ["Find out how data is reset, how long the environment persists, which features differ from production and whether usage is limited.", "Check who can access it."]},
+{"h2": "Moving to live use", "body": ["Agree acceptance criteria, a rollout window and a way to reverse the change. Keep evidence of what was tested.", "Watch early live activity closely, because real volume and unusual data can reveal problems a trial missed."]}
+],
+"faq": [
+{"q": "Can real customer data be used in a sandbox?", "a": "Avoid it unless there is a justified, protected and permitted reason."},
+{"q": "Does passing a sandbox test guarantee success?", "a": "No. It reduces uncertainty within the conditions tested."}
+]
+},
+"ecosystem/labs": {
+"intro": "A labs area is where early ideas are tried before anyone treats them as finished products.",
+"topics": [
+"Experimental features are unfinished and may change, behave unpredictably or disappear. Try them on low-risk work and keep another way to complete the task. Read what is known about limitations, and do not design an important process around something that carries no stated commitment.",
+"Beta access lets selected or volunteering users try a feature before wider release. Ask about entry conditions, support, confidentiality, data handling and how to leave. Beta status means feedback is still being gathered, so schedule extra checking and tell affected colleagues that results may be incorrect.",
+"Prototypes demonstrate how an idea might look or work, sometimes without real processing behind the screen. Judge whether the concept solves a problem rather than assuming the visible design is ready. Useful comments describe the task attempted, the point of confusion and what the user expected.",
+"Research explores questions whose answers are not yet known. Participation may involve interviews, observation or usage data. Look for a plain explanation of purpose, consent, recording and retention. An exploratory study does not indicate that any resulting capability will be built or released."
+],
+"sections": [
+{"h2": "Deciding whether to take part", "body": ["Weigh early insight and influence against time, disruption and data risk. Name who may enrol your organisation.", "Set a point at which you will review or withdraw."]},
+{"h2": "Giving useful input", "body": ["Report reproducible steps, context and impact. Separate defects from preferences.", "Avoid including sensitive content in screenshots, and note whether a problem happens every time or only occasionally."]}
+],
+"faq": [
+{"q": "Is a beta feature safe for critical work?", "a": "Treat it cautiously and keep a tested fallback."},
+{"q": "Will my suggestion be adopted?", "a": "There is no general assurance. Feedback informs decisions alongside other factors."}
+]
+},
+"ecosystem/careers": {
+"intro": "A careers portal is where people find roles, apply and learn what working somewhere may involve.",
+"topics": [
+"Vacancies should describe responsibilities, required and preferred skills, location, working pattern and closing information. Confirm a role on an official source before sharing personal details. Where requirements are long, separate those essential on the first day from those that could reasonably be learned in post.",
+"Candidate applications usually ask for a CV, answers and contact details. Tailor examples to the role and keep a copy of what you send. Read how applicant data is used and retained. Genuine recruitment should not require candidates to pay a fee to be considered.",
+"Company culture is visible in how decisions, feedback and disagreement are handled. Statements of values are a starting point only. Ask interviewers for a recent example, how new people are supported and what a typical week involves, then compare answers from more than one person.",
+"Career development covers learning, feedback, progression and movement between roles. Ask how goals are set, whether time and budget exist for learning and what advancement has depended on. Be wary of assuming that a mentioned possibility is a guaranteed route unless it is confirmed in writing."
+],
+"sections": [
+{"h2": "Preparing an application", "body": ["Match evidence to each main requirement, using situations, your actions and results. Proofread names and dates.", "Ask for reasonable adjustments early if you need them."]},
+{"h2": "Staying safe", "body": ["Recruitment scams imitate real employers. Check sender domains, be cautious about messaging-app offers and withhold bank details until identity and contract are verified.", "Report suspicious approaches to the platform where you received them."]}
+],
+"faq": [
+{"q": "Should I apply if I miss one requirement?", "a": "It can be reasonable if it is not essential and you can show related ability."},
+{"q": "Can I ask about the selection process?", "a": "Yes. Asking about stages and timing is normal."}
+]
+},
+"ecosystem/media": {
+"intro": "A media portal is a library of approved material for people who write about or present an organisation.",
+"topics": [
+"Press releases announce news from the issuer's point of view. Check the date, source, embargo and contact, and look for independent confirmation of significant claims. An older release may describe circumstances that have since changed, so avoid presenting it as current without checking.",
+"Logos should be taken from an approved source in the correct format. Usage guidance often covers spacing, colour, backgrounds and changes. Downloading a logo does not grant unrestricted use, and placing it where it suggests sponsorship or partnership may require specific written permission.",
+"Media kits bundle background information, descriptions, biographies, images and contacts. They save time but should be treated as supplied material. Verify facts that matter to the story, note when the kit was updated and use only the versions of descriptions that remain accurate.",
+"Images need captions, credits and clear reuse conditions. Check whether editing or commercial use is allowed and whether people shown have consented to the intended context. Choose adequate resolution, preserve credit information and add descriptive alternative text when publishing them online for readers."
+],
+"sections": [
+{"h2": "Using material responsibly", "body": ["Record where and when each asset was obtained, along with its conditions. This helps resolve later questions.", "Attribute quotations to the correct person and context."]},
+{"h2": "Organising a useful library", "body": ["Label current and archived items, offer common file types and make terms visible beside downloads.", "A named contact helps when an asset or permission is missing."]}
+],
+"faq": [
+{"q": "Can a press release be copied in full?", "a": "Check the stated terms and your editorial standards, and attribute it clearly."},
+{"q": "May I recolour a logo?", "a": "Only if the usage guidance or written permission allows it."}
+]
+},
+"ecosystem/investors": {
+"intro": "An investor portal collects information that shareholders or prospective investors may use to understand an organisation.",
+"topics": [
+"Financial reports usually include statements, notes and commentary. Check the period, accounting basis and whether the figures were audited or reviewed. Notes often explain assumptions, debts and risks that headline numbers omit. Compare like periods and be careful with measures defined by the issuer itself.",
+"Announcements communicate events that may matter to investors, such as results, appointments or transactions. Read the official source and its timestamp, then look for later corrections. Summaries circulating elsewhere can leave out conditions, and forward-looking language describes expectations that may not be realised.",
+"Presentations condense strategy and results into slides for a particular audience and date. Read footnotes, definitions and cautionary statements. Charts can emphasise favourable comparisons, so check axes and periods, and trace important figures back to the underlying reports before drawing any conclusion.",
+"Governance documents may describe the board, committees, voting rights, conduct codes and shareholder procedures. Look at who oversees management, how conflicts are handled and which decisions need approval. The existence of a document says little about practice, so examine disclosures about how it was applied."
+],
+"sections": [
+{"h2": "Reading with care", "body": ["Start with the most recent full report, then read newer announcements. Keep a note of what is unclear or missing.", "One favourable figure rarely describes overall health."]},
+{"h2": "Seeking advice", "body": ["General explanations are not investment advice or an offer of securities. Consider your objectives and consult a qualified adviser.", "Verify that documents come from an authentic source, since investment fraud often imitates real materials."]}
+],
+"faq": [
+{"q": "Are unaudited figures unreliable?", "a": "Not necessarily, but they have had less independent checking and may change."},
+{"q": "Where should material information be confirmed?", "a": "In official filings or the issuer's verified publications."}
+]
+},
+"ecosystem/sustainability": {
+"intro": "A sustainability portal presents information about an organisation's environmental effects and responsible practices.",
+"topics": [
+"Environmental commitments should say what will change, from which starting point, by when and for which operations. Look for boundaries and definitions. An aspiration differs from a measurable target, and a target covering one office cannot be read as describing an entire supply chain.",
+"Activities may include energy efficiency, waste reduction, travel choices or supplier engagement. Ask what each action is expected to affect and how large that effect is relative to overall impact. Visible initiatives can be worthwhile while still leaving the biggest sources of impact unaddressed.",
+"Responsible practices extend into everyday decisions such as purchasing, equipment life, data storage and disposal. Evidence might be a documented procedure, supplier criteria or audit findings. Check whether practices are required or optional and who is accountable for following them across different teams.",
+"Progress reporting compares results with a baseline over time. Look for consistent methods, explanations of restatements, setbacks and any independent assurance. Claims relying on offsets should be separated from actual reductions, so readers can see which changes occurred within operations and which were purchased."
+],
+"sections": [
+{"h2": "Testing environmental claims", "body": ["Be cautious with broad words such as green or neutral when no scope or evidence is given. Ask for data and method.", "Absence of bad news is not evidence of improvement."]},
+{"h2": "Asking suppliers useful questions", "body": ["Request information relevant to what you buy, state why you need it and accept honest gaps with a plan to fill them.", "Compare answers on a consistent basis."]}
+],
+"faq": [
+{"q": "What is a baseline?", "a": "It is the reference point against which later results are compared."},
+{"q": "Does a certificate cover everything a company does?", "a": "Not necessarily. Read its scope, issuer and validity."}
+]
+},
+"deals/black-friday": {
+"intro": "A Black Friday software offer deserves the same scrutiny as any other purchase, despite the rush around late November.",
+"topics": [
+"A Black Friday campaign is a promotion timed to the shopping period after American Thanksgiving. Check the stated start and end, including time zone, and whether the offer extends across a weekend. Decide what your team needs beforehand, so heavy promotional noise does not set your priorities for you.",
+"Compare any advertised discount with the normal price you recorded before the season began. Ask whether it applies to the first invoice only or to renewals, and whether it requires annual payment. A large percentage on a plan bigger than necessary may cost more than a smaller regular one.",
+"Eligibility for end-of-November promotions can differ between new and existing customers, regions or plan levels. Read the exclusions before planning around a saving. Teams already subscribed should ask whether an upgrade or early renewal would qualify, and avoid cancelling anything on the assumption that rejoining will work.",
+"Access conditions may involve a code, a checkout deadline or activation within a set period. Note whether buying and starting to use the service must happen together. Teams with busy holiday schedules should confirm the subscription term does not begin running long before anyone can set it up."
+],
+"sections": [
+{"h2": "Prepare before the rush", "body": ["Write down required features, user numbers and a spending limit. Trial candidates in advance where trials are available.", "A countdown timer is no substitute for knowing that the product fits."]},
+{"h2": "Verify what you see", "body": ["Season-themed phishing is common. Reach sellers through addresses you trust and capture the terms at checkout.", "Check refund and cancellation wording before entering payment details, and keep the confirmation."]}
+],
+"faq": [
+{"q": "Is a Black Friday price always the lowest of the year?", "a": "Not necessarily. Compare total cost against prices you have actually observed."},
+{"q": "Does this page mean such an offer exists?", "a": "No. It only explains how to evaluate one."}
+]
+},
+"deals/cyber-monday": {
+"intro": "Cyber Monday promotions centre on online purchases, which makes checkout details and digital terms especially important.",
+"topics": [
+"A Cyber Monday campaign usually falls on the Monday after Black Friday and often targets online services. Do not assume it repeats or improves an earlier weekend promotion. Compare the written terms of each, since plan names that look alike can carry different durations and limits.",
+"For a one-day online price, calculate cost across the whole period you expect to use the software. Include add-ons, usage charges, taxes and the renewal rate. Check the currency shown at payment, because conversion fees from a bank can quietly reduce what appeared to be saved.",
+"Monday offers may be restricted to purchases made through a particular web page, by new accounts or for certain billing cycles. Confirm that a business account qualifies if personal sign-ups are the focus. Verify requirements before creating duplicate accounts that could complicate billing or data later.",
+"Because the date lands on a working day, approval may need arranging ahead. Check whether a quotation or purchase order is accepted, or only card checkout. Note the closing time zone, and find out when the paid period and any cancellation window are said to begin."
+],
+"sections": [
+{"h2": "Shop safely online", "body": ["Type known addresses yourself, be wary of unexpected discount emails and use payment methods with dispute protection where appropriate.", "Never share login details to claim a saving."]},
+{"h2": "Decide with colleagues", "body": ["Ask users and finance to review the shortlist before Monday. Agree who may purchase and who will administer the account.", "Record the reason for the choice so renewal can be reviewed fairly."]}
+],
+"faq": [
+{"q": "How does it differ from Black Friday?", "a": "Mainly in timing and emphasis. Actual conditions depend on each seller."},
+{"q": "Should I buy without a trial?", "a": "Only if you can verify fit another way and understand the refund terms."}
+]
+},
+"deals/11-11-singles-day": {
+"intro": "Singles' Day, marked on 11 November, has become a major online sales occasion with its own timing and mechanics to check.",
+"topics": [
+"An 11.11 campaign takes its name from the date and began as a celebration of single people in China before growing into a retail event. For software, look past the themed branding and establish which products, regions and billing periods the promotion actually covers.",
+"Promotions on this date may present coupons, staged deposits or numeric themes such as elevens. Work out the final payable amount after every condition. A voucher with a minimum spend can encourage extra seats you do not need, which removes the practical benefit of the reduction.",
+"Regional availability matters for an event with strong local roots. Check whether your country, currency and business type qualify, and whether the version sold includes your language and support needs. Data location and invoicing requirements deserve confirmation when buying across borders from an unfamiliar seller.",
+"Time zones can make the window open or close on a different calendar day for you. Look for the zone stated, any early access period and when codes must be redeemed. Confirm that licences bought across regions can lawfully and practically be activated where your users work."
+],
+"sections": [
+{"h2": "Cross-border checks", "body": ["Identify the legal seller, applicable taxes, payment fees and dispute route. Translations of terms may differ, so ask which language governs.", "Buy only from sellers you can verify."]},
+{"h2": "Avoid stacking confusion", "body": ["Ask whether coupons combine with other reductions and what happens to them if part of an order is refunded.", "Save a copy of the calculation shown before payment."]}
+],
+"faq": [
+{"q": "Is Singles' Day relevant to business software?", "a": "Some sellers may use the date for promotions, but check rather than expect."},
+{"q": "Are deposits refundable?", "a": "It depends on stated conditions. Read them before paying anything."}
+]
+},
+"deals/christmas": {
+"intro": "A Christmas promotion arrives when many teams are away, so activation and support timing need particular attention.",
+"topics": [
+"A Christmas campaign may run across Advent, the days before the holiday or a themed countdown. Ask for the full schedule and terms rather than waiting daily for a surprise. Festive wording should not distract from checking whether the plan suits ordinary work in January.",
+"Seasonal pricing may include a temporary reduction, extra months or a bundle. Value extra months only if you would use them, and bundles only for items you need. Confirm what the monthly cost becomes once the festive period of benefit has finished.",
+"Gift-style offers can be limited to individuals, new subscribers or particular regions. Business buyers should check whether transferable licences or gift codes can be used for company accounts. Find out who becomes the owner and administrator, particularly if one person purchases on behalf of colleagues.",
+"Holiday closures affect approvals, setup and help. Check the redemption deadline and whether the subscription clock starts at purchase or activation. If a cancellation window falls over public holidays, raise any problem early and confirm which methods of giving notice are accepted during that time."
+],
+"sections": [
+{"h2": "Plan around absences", "body": ["List who will approve, configure and train, and when each is available. Postpone migration if cover is thin.", "A quiet period can help testing only if someone is actually there."]},
+{"h2": "Keep proof", "body": ["Save the offer text, order confirmation and renewal date before leaving for the break.", "Set a reminder after the holidays to check seats, billing and whether the setup was completed."]}
+],
+"faq": [
+{"q": "Can a licence be given as a gift?", "a": "Only where the licence terms permit transfer or gifting."},
+{"q": "What if help is unavailable during the holiday?", "a": "Check support hours before buying and delay activation if that is allowed."}
+]
+},
+"deals/new-year": {
+"intro": "A New Year offer often appeals to fresh plans, so test it against goals that are specific enough to survive past January.",
+"topics": [
+"A New Year campaign is framed around beginnings: new budgets, targets and habits. Identify one or two concrete problems the software should address this year. If you cannot name them, an introductory saving may lead to an account that is opened enthusiastically and then left unused.",
+"Check whether a January price is introductory, how long it lasts and what follows. Compare annual commitment with monthly flexibility, especially when headcount or priorities are uncertain. Include setup and training effort in the first-year estimate, not only the amount shown on the promotional banner.",
+"Introductory conditions may require a new account, a minimum number of users or a particular plan. Confirm whether returning customers count as new. Organisations with fresh budgets should also check that internal purchasing rules are met, even when a seller encourages immediate sign-up.",
+"Note the last redemption date and whether it ties to the calendar year or your financial year. Ask when billing starts. A staged rollout may suit a trial or fewer seats first, provided later additions are available on terms you have confirmed in writing."
+],
+"sections": [
+{"h2": "Set review points", "body": ["Decide what progress should look like after a month and after a quarter, and when you could still reduce or cancel.", "Tie these dates to the contract."]},
+{"h2": "Budget realistically", "body": ["Allocate time as well as money. Someone must own configuration, data and adoption.", "Compare the commitment with other priorities competing for the same new-year budget."]}
+],
+"faq": [
+{"q": "Is annual billing better at the start of a year?", "a": "Only if you are confident of use for the whole term."},
+{"q": "Can I add users later at the same rate?", "a": "Ask for the condition in writing; do not assume it."}
+]
+},
+"deals/boxing-day": {
+"intro": "A Boxing Day sale falls on 26 December in several countries, a time when impulse buying and limited office cover can coincide.",
+"topics": [
+"A Boxing Day campaign is a post-Christmas promotion, familiar in the United Kingdom and Commonwealth markets among others. It may last one day or run into a week. Establish the actual window and whether it is a fresh offer or a continuation of festive pricing.",
+"Post-holiday reductions can be shown against a former price. Check that the comparison refers to the same plan, term and number of users. Look for renewal charges and any currency difference when a regional sale is advertised to buyers who normally pay elsewhere.",
+"Regional framing may limit who can claim it. Confirm accepted billing addresses and account types before relying on the price. If only consumer or single-user plans qualify, do not assume they permit commercial use, since licence terms may require a business edition for work.",
+"With the date on a holiday in some places, an authorised buyer may be absent. Ask whether a quote can be held, and avoid personal payment with hoped-for reimbursement unless approved. Note refund periods and when digital access is treated as having started."
+],
+"sections": [
+{"h2": "Resist the leftover logic", "body": ["A sale after Christmas is not a reason to spend an unused allowance carelessly. Return to your requirements list and compare.", "Skipping an offer is a valid outcome."]},
+{"h2": "Confirm after the break", "body": ["Check that the account belongs to the organisation, the invoice is correct and a second administrator exists.", "Record the renewal date while the purchase is fresh."]}
+],
+"faq": [
+{"q": "Do Boxing Day prices apply worldwide?", "a": "Do not assume so. Check the stated regions."},
+{"q": "Is a digital subscription returnable like goods?", "a": "Rules and seller terms differ. Read the refund conditions first."}
+]
+},
+"deals/year-end-clearance": {
+"intro": "A year-end clearance label suggests something is being wound down, so ask exactly what is reduced and why.",
+"topics": [
+"A year-end clearance campaign borrows from retail stock disposal. Software has no shelf stock, so the reduction might relate to an older edition, a bundle or a sales period closing. Ask which it is, because buying something near retirement carries risks a discount may not offset.",
+"Check the price against support life as well as features. Ask whether updates and security fixes are included, for how long, and what moving to a newer edition would cost. A cheap legacy licence followed by a paid migration can raise the overall expense considerably.",
+"Clearance terms may restrict purchases to existing users of an older version, remaining licence quantities or particular regions. Confirm that your environment meets technical requirements. Verify whether the licence is new and authorised, particularly when a reseller offers surplus or transferred keys at unusually low cost.",
+"Year-end deadlines often coincide with budget closing. Ask whether payment, delivery or activation must occur before a given date for the offer and for your accounts. Check final-sale wording carefully, since clearance items may carry narrower cancellation or exchange rights than standard purchases."
+],
+"sections": [
+{"h2": "Ask about the roadmap", "body": ["Request written information on end of sale, end of support and data export. Vague reassurance is not enough for a long-term dependency.", "Plan the exit before entry."]},
+{"h2": "Spend deliberately", "body": ["Using remaining budget on something unneeded creates future renewal costs.", "Involve finance on how the purchase will be recorded and IT on whether it can be maintained."]}
+],
+"faq": [
+{"q": "Is a clearance edition unsupported?", "a": "Not always. Confirm the support dates for the specific item."},
+{"q": "Are resold licence keys safe?", "a": "Check with the publisher that transfer is permitted and the key genuine."}
+]
+},
+"deals/easter": {
+"intro": "An Easter promotion has a moving date and sits near public holidays, both worth checking before planning a purchase.",
+"topics": [
+"An Easter campaign is timed to a spring festival whose date changes each year and differs between church calendars. Do not rely on memory of an earlier season. Read the current window, and look past egg-hunt or surprise-code themes to the plan being sold.",
+"Where a reveal or hunt determines the reduction, confirm the final figure before supplying payment details. Compare it with ordinary pricing for the same term. A bonus feature offered for a limited spell has little lasting value if your process would depend on it afterwards.",
+"Spring holiday offers may exclude renewals, certain plans or places. If a promotional game is involved, read entry rules and what personal information is collected. Colleagues should not register work addresses for contests without considering marketing consent and the organisation's own rules about participation.",
+"Long weekends can shorten the practical time to decide. Check whether codes expire during days when approvers are away, and whether support is reachable then. Find out when access begins and how to cancel, noting that holiday dates vary between the seller's country and yours."
+],
+"sections": [
+{"h2": "Keep playful offers practical", "body": ["Treat any prize or mystery element as incidental. Choose on fit, total cost and terms.", "Walk away if the real price is hidden until late."]},
+{"h2": "Use the season to review", "body": ["Spring can be a convenient moment to check unused seats and upcoming renewals before adding anything new.", "Compare an offer with what you already own."]}
+],
+"faq": [
+{"q": "Why does the campaign date change?", "a": "Easter is a movable festival, so promotions tied to it shift too."},
+{"q": "Should I enter a code hunt with company details?", "a": "Only if the data use is clear and your policies allow it."}
+]
+},
+"deals/valentines-day": {
+"intro": "Valentine's Day themes often involve pairs and sharing, which raises questions about who may actually use a licence.",
+"topics": [
+"A Valentine's campaign appears around 14 February, often with language about partnership or loving your tools. For business buyers, translate the theme into plain terms: what is included, for how many people and for how long. Affectionate branding says nothing about reliability or suitability.",
+"Two-for-one or companion-seat pricing should be divided by the seats you will use. Check whether the second licence ends sooner or renews at full rate. If you only need one user, a paired bundle may be worse value than the standard single subscription.",
+"Pair offers may require both accounts to be new, in one organisation or purchased together. Confirm that account sharing is not implied where terms prohibit it. Each person should have separate credentials, so permissions and activity can be traced and access removed without disturbing the other.",
+"The window around mid-February can be very short. Note whether the invitation to share must be accepted by a deadline and what happens if the second person never activates. Ask whether an unused seat can be reassigned, and how cancellation affects both halves of the bundle."
+],
+"sections": [
+{"h2": "Look beneath the theme", "body": ["Read the product limits, data terms and renewal price just as you would on any other day.", "Gifts of software need the recipient's agreement."]},
+{"h2": "Avoid romance-season scams", "body": ["Be cautious of unexpected messages offering rewards or asking you to open attachments.", "Reach the seller independently and verify the offer before paying."]}
+],
+"faq": [
+{"q": "Can two people share one login?", "a": "Usually licence terms and good security practice call for separate accounts."},
+{"q": "What if one seat is unused?", "a": "Check reassignment and reduction rules before buying."}
+]
+},
+"deals/summer-sale": {
+"intro": "A summer sale often lands during leave season, so consider whether your team can evaluate and adopt anything right then.",
+"topics": [
+"A summer campaign has no single fixed date and may span several weeks. Seasons also differ between hemispheres, so read calendar dates, not just the name. A longer window gives room to trial and compare, provided the offer does not close early when a quota is reached.",
+"Mid-year reductions may suit monthly or annual terms differently. Work out cost over your real period of use, including any seasonal drop in staff. If volumes fall in summer, ask whether seats can be reduced and later restored without losing the promotional rate.",
+"Summer promotions might target education, seasonal businesses or new accounts. Check evidence required to qualify and what happens when that status ends. A temporary team should confirm that short-term licences are allowed, instead of assuming an annual subscription can be paused when the busy months finish.",
+"Check how long the sale runs, whether late activation is permitted and whether the benefit starts immediately. Months consumed while key users are on holiday add little value. Ask about support cover and cancellation timing, and put those dates in a shared calendar rather than one inbox."
+],
+"sections": [
+{"h2": "Use quieter periods wisely", "body": ["If workload dips, run a structured trial with realistic tasks. If summer is your peak, avoid changing systems mid-rush.", "Match timing to your own cycle."]},
+{"h2": "Hand over before leave", "body": ["Name a deputy for the account, billing and setup questions.", "Document decisions so nothing depends on one person who is away."]}
+],
+"faq": [
+{"q": "Does a summer sale suit seasonal firms?", "a": "Only if the term and seat flexibility match their pattern of work."},
+{"q": "Can a subscription be paused?", "a": "Some terms may allow it. Confirm before relying on it."}
+]
+},
+"deals/back-to-business": {
+"intro": "A back-to-business offer is aimed at the restart after a break, when onboarding capacity matters as much as price.",
+"topics": [
+"A back-to-business campaign usually follows summer or new-year holidays and speaks to teams resetting routines. List the backlog or process problems waiting on return. Judge whether the software addresses those, and whether introducing it during a busy restart would help or add another burden.",
+"Restart bundles may include onboarding, training or extra seats. Ask what each item involves, who delivers it and when it expires. Price the subscription without them too, so you know whether the extras are worth anything to you or merely make the headline look fuller.",
+"Offers tied to returning work may require a minimum team size, a business email or a new contract. Check whether the same organisation can claim once or per department. Coordinate purchases to avoid separate teams buying overlapping tools that later need merging or cancelling.",
+"Confirm the redemption date and any deadline for using bundled training. Check whether access can start on a chosen day. Plan a phased start, with one team first, and verify that the offer's conditions still cover users added after the initial group has settled in."
+],
+"sections": [
+{"h2": "Plan the rollout", "body": ["Choose an owner, migrate only what is needed and schedule short training around workload.", "Keep the old method available until the new one is proven."]},
+{"h2": "Check overlap", "body": ["Review current subscriptions before buying. An existing tool may already cover the need.", "Where it does not, set a date to retire what the new one replaces."]}
+],
+"faq": [
+{"q": "Is bundled onboarding always useful?", "a": "It depends on content, timing and your team's availability."},
+{"q": "Should every department start together?", "a": "A smaller first group often exposes problems with less disruption."}
+]
+},
+"deals/spring-sale": {
+"intro": "A spring sale can coincide with reviews and clear-outs, making it a useful prompt to check what you already pay for.",
+"topics": [
+"A spring campaign marks a season rather than a specific day, so its length and timing vary by seller and hemisphere. Look for explicit dates. Themes of renewal are a good cue to ask whether you need something additional or should replace an underused tool.",
+"Switching incentives may reduce the price for moving from another product. Compare savings with migration effort, parallel running and remaining fees on the old contract. Ask what proof is needed and whether the reduced rate lasts through renewal or only covers the first term.",
+"Eligibility for a switcher or refresh offer may depend on current subscriptions, plan level or account age. Protect confidential contract details when providing evidence, sharing only what is necessary. Existing customers should ask about upgrades directly rather than assume a seasonal advertisement applies to them.",
+"Check the claim deadline and whether activation can wait until your old agreement ends. Overlapping a little allows data checks, but long duplication wastes money. Confirm export options from the current tool and import limits in the new one before accepting any time-limited condition."
+],
+"sections": [
+{"h2": "Tidy before buying", "body": ["List tools, owners, costs and renewal dates. Remove access nobody uses.", "The exercise may reveal that no purchase is required."]},
+{"h2": "Test migration", "body": ["Move a representative sample first and inspect attachments, history and permissions.", "Keep the original records until the result has been accepted by the people who rely on them."]}
+],
+"faq": [
+{"q": "Is switching worth it for a discount alone?", "a": "Rarely a safe assumption. Weigh fit, effort and risk."},
+{"q": "When should the old tool be cancelled?", "a": "After data is verified, while observing its notice requirements."}
+]
+},
+"deals/anniversary": {
+"intro": "An anniversary offer celebrates a company or product milestone, and the celebration should not replace due diligence.",
+"topics": [
+"An anniversary campaign is timed to the date something was founded or launched. Confirm what is being marked and read the offer separately from the story around it. A milestone may suggest longevity, but it does not show that a particular plan meets your requirements.",
+"Milestone pricing sometimes uses numbers linked to the years being celebrated. Ignore the symbolism and calculate the full cost. Ask whether any loyalty reward is a discount, credit or added capacity, whether it expires and whether it can offset charges you would otherwise pay.",
+"Anniversary rewards may be reserved for long-standing customers, new ones or both on different terms. Check how tenure is measured and whether a break in subscription resets it. Do not change plans to chase a reward before confirming that your existing price or entitlements remain protected.",
+"Find the claim period and any action needed, such as opting in. Note whether a reward applies automatically at renewal or must be redeemed earlier. Accepting new terms to receive it deserves a careful reading, particularly where the agreement length or cancellation conditions change."
+],
+"sections": [
+{"h2": "Existing customers", "body": ["Compare the proposed arrangement with your current contract line by line. A one-off credit may not justify a longer commitment.", "Ask for changes in writing."]},
+{"h2": "New customers", "body": ["Test the product on real tasks and ask about support and roadmap with the same care as at any time.", "The occasion should affect price at most, not standards."]}
+],
+"faq": [
+{"q": "Do loyalty rewards stack with other discounts?", "a": "It depends on the written conditions."},
+{"q": "Can claiming a reward change my contract?", "a": "It might. Read what you accept before confirming."}
+]
+},
+"deals/founders-day": {
+"intro": "A Founders' Day offer honours an organisation's origins and may speak particularly to people building ventures of their own.",
+"topics": [
+"A Founders' Day campaign marks the people or moment that started an organisation, and each seller chooses its own date. Treat it as a branded occasion without a shared market meaning. Look for a dated, written description instead of relying on a social post or personal message.",
+"Personal letters or founder-signed promotions can feel like special access. Compare the price and rights with the standard plan. Ask whether a special rate is locked for a defined period, for particular seats or only while the subscription continues without interruption or downgrade.",
+"Some offers framed around founders may be intended for startup founders rather than the seller's own anniversary. Check which is meant and what proof is required, such as company age or funding status. Confirm that your legal entity qualifies before including the saving in a plan.",
+"Note how long the occasion lasts and how redemption works. If a limited number of places is claimed, ask how that is determined and avoid rushing past the terms. Establish transfer rules in case the account holder leaves or the business changes its legal structure."
+],
+"sections": [
+{"h2": "Question locked-rate language", "body": ["Ask what exactly is fixed: price, features, usage or support. Find the events that would end the rate.", "A phrase such as founding member needs a definition."]},
+{"h2": "Think about continuity", "body": ["Hold the account under an organisational address with more than one administrator.", "This protects access if the person who claimed the offer moves on."]}
+],
+"faq": [
+{"q": "Is a founder rate permanent?", "a": "Only the written terms can say, including any exceptions."},
+{"q": "Does the date follow a public calendar?", "a": "No general date exists; organisations choose their own."}
+]
+},
+"deals/flash-sale": {
+"intro": "A flash sale compresses the decision into a few hours or less, so preparation matters more than speed.",
+"topics": [
+"A flash campaign is a very short promotion, sometimes announced without notice. Urgency is its main feature. Set a rule that nothing is bought unless the requirement was already identified, the product was already assessed and the person paying has authority to commit the organisation.",
+"With little time, calculate only from visible, complete figures: today's charge, term, renewal and extras. If any is missing, treat the value as unknown. A crossed-out price without a clear basis cannot show how much is saved compared with what buyers normally pay.",
+"Short-lived deals may have limited quantities, new-customer requirements or plan exclusions that surface at checkout. Read them before confirming. Beware of preselected add-ons and automatic renewal. Creating hurried accounts with personal addresses can leave the organisation without proper control of what it has bought.",
+"Confirm the exact closing time and zone, then whether purchase alone secures the rate or activation is also required. Check cancellation rights for immediate digital access. A countdown that restarts when the page reloads is a reason to question how genuine the stated limit is."
+],
+"sections": [
+{"h2": "Prepare a standing shortlist", "body": ["Keep requirements, budget limits and assessed products up to date, so a sudden promotion can be tested quickly against them.", "Anything outside the list can wait."]},
+{"h2": "Check authenticity", "body": ["Urgency is a common scam technique. Verify the domain and sender through an independent route.", "Never pay through an unusual method to beat a timer."]}
+],
+"faq": [
+{"q": "What if there is no time to read the terms?", "a": "Do not buy. Missing a sale is safer than accepting unknown obligations."},
+{"q": "Will it return?", "a": "There is no way to know, so do not plan on it."}
+]
+},
+"deals/lifetime-deal": {
+"intro": "A lifetime deal trades a single payment for long-term access, which makes the definition of lifetime the central question.",
+"topics": [
+"A lifetime campaign sells access without a recurring subscription, often to raise early revenue. Lifetime may refer to the product, the plan, the company or a stated number of years. It seldom means your own lifetime. Find the written definition and what happens if the service closes.",
+"Compare the upfront amount with how long you realistically expect to use the product. Estimate the break-even period against a subscription, then allow for the chance of switching earlier. Add any charges for maintenance, usage, upgrades or support that the single payment does not cover.",
+"Check which features, users, storage and future modules are included, and whether eligibility is limited to early or new buyers. Ask if the licence survives an acquisition, can be transferred or ends after inactivity. Restrictions on commercial use are especially relevant for business purchasers.",
+"Codes may need redemption by a deadline, and several codes may be required to unlock higher limits. Note refund windows and begin testing immediately. Confirm that you can export data in a usable form, because a one-time payment gives no assurance that the service will persist."
+],
+"sections": [
+{"h2": "Weigh the supplier risk", "body": ["Consider how ongoing costs will be funded when buyers no longer pay regularly. Look for maintenance history and clear communication.", "Do not place critical work on hope alone."]},
+{"h2": "Plan a fallback", "body": ["Keep periodic exports and know an alternative.", "Treat the payment as money you may not recover if circumstances change."]}
+],
+"faq": [
+{"q": "Does lifetime include all future features?", "a": "Not unless the terms say so."},
+{"q": "What happens if the company is sold?", "a": "It depends on the agreement and the transaction. Ask before buying."}
+]
+},
+"deals/startup-small-business": {
+"intro": "Offers for startups and small businesses can lower early costs, provided you know what happens when you grow or stop qualifying.",
+"topics": [
+"A campaign for startups or small firms targets organisations by size or stage instead of a holiday. It may run continuously or in rounds. Confirm the current status and how the seller defines a startup or small business, since definitions vary and may not match yours.",
+"Benefits may be a percentage reduction, credits or a restricted plan. Check expiry, unused credit rules and the full rate afterwards. Model costs with the headcount you hope to reach, so growth does not produce a bill that forces a rushed and disruptive change of tools.",
+"Qualification can depend on company age, staff count, revenue, funding or membership of an accelerator. Provide only necessary evidence and ask how it is stored. Learn whether eligibility is rechecked, and what happens if you raise investment, hire quickly or are acquired during the term.",
+"Access may require an application and review rather than instant checkout. Ask about processing, activation deadlines and whether an existing account can be converted. Keep ownership with the business, not a founder's personal email, and verify that administrators can export records if the arrangement ends."
+],
+"sections": [
+{"h2": "Plan for graduation", "body": ["Put the end date of any benefit in your forecast and review options months ahead.", "Ask whether the transition is gradual or immediate."]},
+{"h2": "Choose for the work", "body": ["A small team benefits from simple setup and flexible seats more than an extensive feature list.", "Test the few tasks done every day."]}
+],
+"faq": [
+{"q": "Do sole traders qualify?", "a": "Only where the definition includes them. Ask before applying."},
+{"q": "Can credits be exchanged for cash?", "a": "Do not expect so unless the terms say it."}
+]
+},
+"deals/world-productivity-day": {
+"intro": "A World Productivity Day offer invites a practical question: would this tool improve real work, and how would you know.",
+"topics": [
+"A campaign for World Productivity Day uses an awareness date, often associated with 20 June, to promote tools and habits. Confirm the date the seller means. A productivity theme is not evidence of results, so describe the specific delay or repeated effort you hope to reduce.",
+"Judge the price against a measured problem. Estimate time currently lost and allow for setup, learning and administration. Avoid treating every saved minute as saved money. A reduced rate on software that adds steps to daily work can still lower overall productivity for a team.",
+"An occasion offer may cover only certain plans, new users or individual accounts. Check that automation, integrations or reporting you expect are included at the qualifying level. Team purchasers should confirm minimum seats and avoid paying for people whose work would not involve the tool.",
+"A single-day theme may have a narrow redemption window. Prepare a baseline and trial tasks beforehand. Ask whether the trial and offer can both be used, when payment begins and how to leave. Set a review date to compare results with the original measurement."
+],
+"sections": [
+{"h2": "Measure before and after", "body": ["Choose a few indicators such as waiting time, rework or handovers, and collect them consistently.", "Ask the team whether the work actually feels clearer."]},
+{"h2": "Fix the process too", "body": ["Software rarely repairs unclear ownership by itself. Agree who does what before configuring it.", "A simpler process may remove the need to buy."]}
+],
+"faq": [
+{"q": "Is a productivity claim in an advert reliable?", "a": "Treat it as unproven for your setting until you test it."},
+{"q": "How long should evaluation take?", "a": "Long enough to cover a normal cycle of your work."}
+]
+},
+"deals/halloween": {
+"intro": "A Halloween promotion may hide prices behind tricks or treats, so make sure nothing important stays hidden at checkout.",
+"topics": [
+"A Halloween campaign runs around 31 October with spooky styling, mystery reveals or limited-time treats. Enjoy the theme, then read the plain terms. Software needed for serious work should be judged on function, security and cost, whatever costume the advertisement happens to be wearing.",
+"Mystery discounts produce different figures for different visitors or draws. Do not buy until the exact charge, term and renewal rate are shown. A free extra presented as a treat may start billing later, so check whether it must be cancelled separately.",
+"Read who may participate, especially where a draw or game decides the benefit. Age, region, account type and purchase requirements may apply. Avoid giving more personal information than necessary, and do not forward chain-style invitations to colleagues simply to unlock a larger reduction for yourself.",
+"Check whether the window closes at midnight in a particular zone and whether the code works once. Confirm activation and refund conditions before the reveal expires. If an offer returns a worse result on a second attempt, rely only on terms actually attached to your order."
+],
+"sections": [
+{"h2": "Spot the real tricks", "body": ["Seasonal pop-ups and attachments can carry malware. Do not install anything from an unexpected message.", "Verify downloads through the publisher's genuine site."]},
+{"h2": "Look for hidden extras", "body": ["Review the basket for added services, preticked boxes and automatic renewal before paying.", "Take a screenshot of the final summary for your records."]}
+],
+"faq": [
+{"q": "Are mystery deals worse value?", "a": "Not necessarily, but value cannot be judged until the terms are visible."},
+{"q": "Should a free add-on be tracked?", "a": "Yes. Note when it ends and whether charges follow."}
+]
+},
+"deals/secret-deal": {
+"intro": "An invitation-only offer feels exclusive, which makes it wise to verify both the invitation and the terms behind it.",
+"topics": [
+"An invitation-only campaign is shared with selected people through a private link, code or direct message. Check why you received it and confirm it with the seller through an independent route. Secrecy is also used by impersonators, so do not trust a message because it sounds personal.",
+"Private pricing cannot be easily compared by others, so ask for a written quote showing the standard rate, reduction, term and renewal. Exclusivity does not prove value. Compare with public plans and alternatives, while respecting any confidentiality wording you have actually agreed to observe.",
+"An invitation may be tied to a named person, domain or account and may not be transferable. Do not share codes without permission. Check whether accepting requires feedback, a case study, publicity or a minimum commitment, and make sure someone authorised approves any such obligation.",
+"Confirm the expiry, redemption method and whether access starts immediately. Keep the invitation and terms together. If the person who received it leaves, ask who retains the benefit. Review any secrecy requirement so internal finance, legal and technical reviewers can still examine the proposal."
+],
+"sections": [
+{"h2": "Verify the invitation", "body": ["Inspect the sender and destination address, and avoid signing in through unexpected links.", "Contact the organisation using details you already trust."]},
+{"h2": "Separate flattery from fit", "body": ["Being selected says nothing about whether the product suits you. Apply your usual requirements and trial process.", "Declining is reasonable if conditions remain unclear."]}
+],
+"faq": [
+{"q": "Can an invitation be requested?", "a": "That depends entirely on the seller; none should be assumed to exist."},
+{"q": "May colleagues use my code?", "a": "Only if the conditions permit sharing."}
+]
+}
+}

@@ -1,0 +1,1549 @@
+{
+ "central-platforms": {
+  "_module": {
+   "sections": [
+    {
+     "h2": "What the module is for",
+     "body": [
+      "Central platforms are outside products, such as SoftwareWatch, that read Servexa data through a gateway. This module is where you control that access. The Central platforms topic explains the basic rule: with no key issued, every request is refused. Everything else in the module follows from that, because access is granted one key at a time and can be withdrawn at any moment.",
+      "Start with New data platform to create a platform and issue its first key, then use Issue a key, switch on or off to add keys or stop a whole platform. A platform page shows its name, description and whether it is switched on, with its keys listed below."
+     ]
+    },
+    {
+     "h2": "Managing keys",
+     "body": [
+      "The Keys topic lists each key in masked form, with what it may read, its limits, when it was last used and its status. Disable or revoke covers the two ways to stop a key: Disable pauses it and can be undone, while Revoke ends it for good and the platform receives a 401 until it is given a new key.",
+      "Because a key is shown only once when it is created, copy it at that moment. Switching a platform off is the broader option, since it stops every key of that platform at once."
+     ]
+    },
+    {
+     "h2": "Watching the gateway",
+     "body": [
+      "Gateway health, Re-map approvals, Access log and Gateway checks help you see whether the gateway is working. Health reports whether it answers, the running version and when the hourly job last ran. Re-map approvals holds changes that need a decision, and the Access log records every call, answered or refused.",
+      "Company details sits alongside these. It holds the legal name, website, registration and tax numbers and the central company id of each organisation, so the platforms can recognise it."
+     ]
+    }
+   ]
+  },
+  "central-platforms": {
+   "sections": [
+    {
+     "h2": "What a central platform is",
+     "body": [
+      "A central platform is an outside product, such as SoftwareWatch, that reads this product's data. It does not reach the data directly. Every read goes through a gateway, and the gateway decides whether the request is allowed. This page is the starting point for the whole module and explains the relationship between a platform, its keys and the gateway."
+     ]
+    },
+    {
+     "h2": "The rule that governs access",
+     "body": [
+      "The key point to remember is that a platform with no key issued gets nothing: every request is refused. Access therefore begins only when someone creates a platform and issues a key. You can see this in practice in New data platform, where the first key is created, and in Keys, where each key is listed with its status."
+     ]
+    },
+    {
+     "h2": "Where to go next",
+     "body": [
+      "Once a platform exists, use Issue a key, switch on or off to add keys or stop the platform, and Disable or revoke to handle a single key. To see what the platform has been doing, open Access log. To check that the gateway itself is healthy, see Gateway health and Gateway checks. Each of these topics answers a different question about the same arrangement."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What happens if a platform has no key?",
+     "a": "Every request from that platform is refused."
+    },
+    {
+     "q": "How do platforms such as SoftwareWatch get data?",
+     "a": "They read this product's data through a gateway."
+    }
+   ]
+  },
+  "new-data-platform": {
+   "sections": [
+    {
+     "h2": "Creating a platform",
+     "body": [
+      "New data platform is the step where a platform is added and its first key is issued in the same action. Creating the platform gives the outside product a place in the module; issuing the key is what actually lets it read anything, because with no key every request is refused."
+     ]
+    },
+    {
+     "h2": "Copy the key straight away",
+     "body": [
+      "The first key is shown only once. When it appears, copy it then, because it cannot be shown again. If you miss it, the related topic Issue a key, switch on or off explains that Issue new key creates another key, which is also shown once, so you are not locked out of the platform."
+     ]
+    },
+    {
+     "h2": "What you see afterwards",
+     "body": [
+      "After creation, the platform appears with its name, description and whether it is switched on, with its keys below. In the Keys list each key is shown masked, with what it may read, its limits, when it was last used and its status. Use Disable or revoke if a key later needs to be stopped."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I see the first key again later?",
+     "a": "No. The key is shown only once, so copy it when it is issued."
+    },
+    {
+     "q": "What does creating a platform include?",
+     "a": "You create the platform and issue its first key."
+    }
+   ]
+  },
+  "issue-a-key-switch-on-or-off": {
+   "sections": [
+    {
+     "h2": "Adding more keys",
+     "body": [
+      "Issue new key creates another key for a platform that already exists. Like the first key made in New data platform, it is shown once, so copy it at the moment it appears. A platform can therefore hold more than one key, each listed separately in Keys."
+     ]
+    },
+    {
+     "h2": "Stopping a whole platform",
+     "body": [
+      "The switch on a platform is the broad control. Switching a platform off stops every key it has at once, which is useful when you want access to pause without handling keys one by one. A platform page shows whether it is switched on, with its keys below."
+     ]
+    },
+    {
+     "h2": "Choosing the right control",
+     "body": [
+      "If you only want to stop a single key, use Disable or revoke instead. Disable pauses a key and can be undone, and Revoke ends it for good. The platform switch affects all keys together, so pick it when the whole platform should lose access and the individual key actions when only one should."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is a newly issued key shown again later?",
+     "a": "No. Issue new key creates another key that is shown once."
+    },
+    {
+     "q": "What does switching a platform off do?",
+     "a": "It stops every key of the platform at once."
+    }
+   ]
+  },
+  "keys": {
+   "sections": [
+    {
+     "h2": "What the list shows",
+     "body": [
+      "The Keys list gives one row for each key issued to a platform. Each key is shown masked, so the full value is never repeated on screen. Alongside it you see what the key may read, its limits, when it was last used and its status."
+     ]
+    },
+    {
+     "h2": "Reading the details",
+     "body": [
+      "What it may read tells you which data the key can reach, and the limits describe the constraints placed on it. The last-used time shows whether a key is still active in practice, and the status shows its current state. These details help you decide when to act with Disable or revoke."
+     ]
+    },
+    {
+     "h2": "How it connects",
+     "body": [
+      "Keys appear on each platform page, under its name, description and on or off setting. New ones come from New data platform or Issue a key, switch on or off. To see individual calls made with a key, open the Access log, which records the platform and the masked key for every call."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Are keys displayed in full?",
+     "a": "No. Each key is shown masked."
+    },
+    {
+     "q": "What information is listed for each key?",
+     "a": "What it may read, its limits, when it was last used and its status."
+    }
+   ]
+  },
+  "disable-or-revoke": {
+   "sections": [
+    {
+     "h2": "Two ways to stop a key",
+     "body": [
+      "Disable and Revoke both stop a key, but they are not the same. Disable pauses a key and can be undone, so it suits a temporary stop. Revoke ends the key for good, so it suits a key that should never be used again."
+     ]
+    },
+    {
+     "h2": "What the platform experiences",
+     "body": [
+      "After a key is revoked, the platform receives a 401 until it is given a new key. That means revoking has a visible effect on the outside product, and replacing the key is the way to restore access. New keys come from Issue a key, switch on or off."
+     ]
+    },
+    {
+     "h2": "Choosing between them",
+     "body": [
+      "Pick Disable when you may want the key back, because the action can be reversed. Pick Revoke when you are sure, since it cannot be reversed. If the whole platform should stop rather than one key, the switch described in Issue a key, switch on or off stops every key at once. Each key's status in Keys reflects what you chose."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can a disabled key be restored?",
+     "a": "Yes. Disable pauses a key and can be undone."
+    },
+    {
+     "q": "What does a platform get after a key is revoked?",
+     "a": "It gets a 401 until it is given a new key."
+    }
+   ]
+  },
+  "gateway-health": {
+   "sections": [
+    {
+     "h2": "What the page reports",
+     "body": [
+      "Gateway health tells you whether the gateway answers, which version is running, how many newer deploys exist and when the hourly job last ran. These four facts give a quick view of whether the gateway is working and how current it is."
+     ]
+    },
+    {
+     "h2": "Using it with the other checks",
+     "body": [
+      "The page is a status view, while Gateway checks lets you act: it compares one real row of every resource with what the gateway declares, or runs the hourly job now. If the last run time looks old, that is the sort of case where running the job from Gateway checks is relevant."
+     ]
+    },
+    {
+     "h2": "Related records",
+     "body": [
+      "If platforms report refused requests, look at the Access log, which shows every call with the platform and masked key. If the database has changed, Re-map approvals shows what the gateway proposes. Together these topics cover health, activity and changes for the same gateway."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does Gateway health show?",
+     "a": "Whether the gateway answers, the version that runs, how many newer deploys exist and when the hourly job last ran."
+    },
+    {
+     "q": "Where can I run the hourly job on demand?",
+     "a": "In Gateway checks, which can run it now."
+    }
+   ]
+  },
+  "re-map-approvals": {
+   "sections": [
+    {
+     "h2": "Why re-mapping happens",
+     "body": [
+      "When the database changes, the gateway proposes how to keep reading it. Re-map approvals is where those proposals are handled. It keeps the gateway aligned with the data it reads without leaving every change to chance."
+     ]
+    },
+    {
+     "h2": "What applies itself and what waits",
+     "body": [
+      "A clear addition applies itself, so you do not need to act. A rename or removal waits here for you to Approve or Reject. While a proposal waits, only the one affected resource pauses, so the rest of the gateway continues to work."
+     ]
+    },
+    {
+     "h2": "What to know",
+     "body": [
+      "Because renames and removals need a decision, check this list when the database has changed. For a view of the gateway as a whole, see Gateway health, and to compare a real row of every resource with what the gateway declares, use Gateway checks. Both help you confirm things after you decide."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do all database changes need approval?",
+     "a": "No. A clear addition applies itself; a rename or removal waits for Approve or Reject."
+    },
+    {
+     "q": "Does a waiting approval stop the whole gateway?",
+     "a": "No. Only the one affected resource pauses."
+    }
+   ]
+  },
+  "access-log": {
+   "sections": [
+    {
+     "h2": "What is recorded",
+     "body": [
+      "The Access log lists every call to the gateway, whether it was answered or refused. Each entry shows the platform and the masked key used, so you can tell who asked without the full key being exposed."
+     ]
+    },
+    {
+     "h2": "Narrowing the list",
+     "body": [
+      "You can filter by platform, or show refused calls only. Refused calls are worth a look because with no key issued every request is refused, and a revoked key leads to a 401. The log therefore helps explain why a platform is not getting data."
+     ]
+    },
+    {
+     "h2": "Using it with other pages",
+     "body": [
+      "Pair the log with Keys, which shows when each key was last used and its status, and with Disable or revoke if a key needs stopping. For the condition of the gateway itself, use Gateway health. The log answers what was asked and the result, and the other pages answer why."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does the log include refused calls?",
+     "a": "Yes. It shows every call, answered or refused."
+    },
+    {
+     "q": "Can I filter the log?",
+     "a": "Yes, by platform, or to show refused calls only."
+    }
+   ]
+  },
+  "company-details": {
+   "sections": [
+    {
+     "h2": "What is stored here",
+     "body": [
+      "Company details holds the legal name, website, registration and tax numbers and the central company id of each organisation. These are the facts the platforms use to recognise an organisation, so they matter when an outside product such as SoftwareWatch reads data."
+     ]
+    },
+    {
+     "h2": "Entered by people",
+     "body": [
+      "Servexa does not record these details by itself. Someone needs to fill them in for each organisation. Leaving them empty means the platforms have nothing to use to recognise it, so treat this page as a setup task rather than something that fills automatically."
+     ]
+    },
+    {
+     "h2": "Where it sits in the module",
+     "body": [
+      "This page is separate from the key controls in New data platform and Keys, which govern access. Company details describes who the organisation is, while keys govern what a platform can read. Use both in step: the platform reads through the gateway, and the central company id helps it match the organisation."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does Servexa fill in company details automatically?",
+     "a": "No. Servexa does not record these by itself."
+    },
+    {
+     "q": "What does Company details include?",
+     "a": "The legal name, website, registration and tax numbers and the central company id."
+    }
+   ]
+  },
+  "gateway-checks": {
+   "sections": [
+    {
+     "h2": "Two actions",
+     "body": [
+      "Gateway checks offers two things. One compares one real row of every resource with what the gateway declares. The other runs the hourly job now, instead of waiting for it to run on its own schedule."
+     ]
+    },
+    {
+     "h2": "Why compare a real row",
+     "body": [
+      "The comparison puts actual data next to the gateway's declaration of it, which is a direct way to see whether the two agree. It complements Re-map approvals, which deals with proposed changes when the database changes."
+     ]
+    },
+    {
+     "h2": "Reading the results with other pages",
+     "body": [
+      "Gateway health shows when the hourly job last ran, so after running it now you can return there to see the updated time. If a mismatch is found, check Re-map approvals for a pending rename or removal. Together these topics give you both the status and the means to test it."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does the comparison check?",
+     "a": "One real row of every resource against what the gateway declares."
+    },
+    {
+     "q": "Can I run the hourly job manually?",
+     "a": "Yes. Gateway checks can run it now."
+    }
+   ]
+  }
+ },
+ "feature-suggestions": {
+  "_module": {
+   "sections": [
+    {
+     "h2": "How suggestions flow",
+     "body": [
+      "Feature suggestions covers two related things: the rating suggestions customers can pick after rating a chat, and the feature ideas your team submits for review. How suggestions work and Per rating describe the first. Suggest a feature, What would you like to see?, Attachments and Submit suggestion describe how an idea is sent.",
+      "For customers, each pick is added to their comment, and changes apply to the next customer. For submitted ideas, you describe the suggestion and can follow it here once it is sent."
+     ]
+    },
+    {
+     "h2": "Reviewing a suggestion",
+     "body": [
+      "The Review topic covers approving or rejecting a suggestion under review, asking for clarification, or moving it through its next status. The suggestion page shows The suggestion with its number, title and status, plus Progress, Details, Activity, Comments and Assignment.",
+      "Counts shows how many suggestions exist in total, how many await review and how many sit at each status. Submitted via integration covers a suggestion that came from a connected product, showing its reference and reporter."
+     ]
+    }
+   ]
+  },
+  "how-suggestions-work": {
+   "sections": [
+    {
+     "h2": "What customers see",
+     "body": [
+      "After a customer chooses a rating, they can pick any of that rating's active suggestions. Each pick is added to their comment, so the suggestions act as ready-made phrases that help them say what they meant without typing everything."
+     ]
+    },
+    {
+     "h2": "When changes take effect",
+     "body": [
+      "Changes you make apply to the next customer. This means a customer who is already partway through is not affected, and the next person sees the updated set. Only active suggestions are offered, so switching one off removes it from what customers can pick."
+     ]
+    },
+    {
+     "h2": "Related topics",
+     "body": [
+      "Per rating shows how many active and inactive suggestions each rating has, and a rating with none shows customers only the comment box. The New suggestion action adds a phrase under a rating, such as Agent was helpful under Good. Use these together to shape the options customers see."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Are picked suggestions kept?",
+     "a": "Each pick is added to the customer's comment."
+    },
+    {
+     "q": "When do my changes show to customers?",
+     "a": "They apply to the next customer."
+    }
+   ]
+  },
+  "per-rating": {
+   "sections": [
+    {
+     "h2": "The numbers per rating",
+     "body": [
+      "Per rating shows how many active and inactive suggestions each rating has. It is a quick view of how complete each rating's set of phrases is, covering both the ones customers can currently pick and the ones that are not offered."
+     ]
+    },
+    {
+     "h2": "What an empty rating means",
+     "body": [
+      "A rating with no suggestions shows customers only the comment box. They can still write a comment, but they are not offered phrases to pick. Use the counts to find a rating that has none and decide whether to add some."
+     ]
+    },
+    {
+     "h2": "Working with it",
+     "body": [
+      "To add to a rating, use New suggestion, which adds a phrase under a rating, such as Agent was helpful under Good. How suggestions work explains how picks are added to the customer's comment and that changes apply to the next customer. Only active suggestions are offered, so check the active count."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What do customers see if a rating has no suggestions?",
+     "a": "Only the comment box."
+    },
+    {
+     "q": "Does the count include inactive suggestions?",
+     "a": "Yes. It shows both active and inactive suggestions."
+    }
+   ]
+  },
+  "suggest-a-feature": {
+   "sections": [
+    {
+     "h2": "What this is for",
+     "body": [
+      "Suggest a feature lets you describe an idea for one of your applications. It is the starting point for sending a request to the team, and once it is submitted you can follow it here."
+     ]
+    },
+    {
+     "h2": "Filling in the form",
+     "body": [
+      "The form is covered in What would you like to see?, where you choose the application, give a short title, describe what you want and optionally explain why you need it. Attachments lets you add screenshots or mock-ups. Submit suggestion sends it."
+     ]
+    },
+    {
+     "h2": "After it is sent",
+     "body": [
+      "You land on the suggestion and can follow it from there. The suggestion page shows its number, title and status, as described in The suggestion, and Progress shows where it stands from submission to release. Review is the team side, where it is approved, rejected or moved on."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I follow my suggestion after sending?",
+     "a": "Yes. Once submitted you can follow it here."
+    },
+    {
+     "q": "What is a suggestion about?",
+     "a": "An idea for one of your applications."
+    }
+   ]
+  },
+  "the-suggestion": {
+   "sections": [
+    {
+     "h2": "The details at the top",
+     "body": [
+      "The suggestion page shows its number, title and status, the description and the stated business need. If the suggestion was rejected, the reason is shown as well. These give a complete picture of what was asked and where it stands."
+     ]
+    },
+    {
+     "h2": "The surrounding sections",
+     "body": [
+      "Other parts of the page add context. Progress shows where it stands in the workflow from submission to release, Details gives when it was created and last updated and where it came from, and Activity lists what happened and who did it, newest first. Comments is for discussing it with your team."
+     ]
+    },
+    {
+     "h2": "Who does what",
+     "body": [
+      "Assignment routes the suggestion for review, to a team leader, or to a team member, and can reassign it if someone is unavailable. Review is where it is approved or rejected. For a suggestion from a connected product, see Submitted via integration for the reference and reporter."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "When is a reason shown?",
+     "a": "Once the suggestion is rejected."
+    },
+    {
+     "q": "Can I discuss a suggestion with my team?",
+     "a": "Yes. Comments is for that."
+    }
+   ]
+  },
+  "review": {
+   "sections": [
+    {
+     "h2": "What reviewers can do",
+     "body": [
+      "Review lets you approve or reject a suggestion that is under review. You can also ask for clarification, or move it through its next status. These are the actions that take a suggestion from submitted to a decision."
+     ]
+    },
+    {
+     "h2": "Who handles it",
+     "body": [
+      "Assignment routes the suggestion for review, to a team leader, or splits it to a team member, and it can be reassigned if someone is unavailable. The person reviewing sees the details described in The suggestion, including the stated business need."
+     ]
+    },
+    {
+     "h2": "What follows",
+     "body": [
+      "When a suggestion is rejected, its reason is shown on the suggestion. Progress shows where it stands from submission to release, and Activity records what happened and who did it. Counts shows how many suggestions await review, which helps you see how much is left to handle."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can a reviewer ask for more information?",
+     "a": "Yes. You can ask for clarification."
+    },
+    {
+     "q": "What can I do to a suggestion under review?",
+     "a": "Approve or reject it, ask for clarification, or move it through its next status."
+    }
+   ]
+  },
+  "submitted-via-integration": {
+   "sections": [
+    {
+     "h2": "When it applies",
+     "body": [
+      "Some suggestions do not start in the portal. They come from a connected product. For those, this section shows the product's own reference and reporter, so you can tell where the suggestion originated."
+     ]
+    },
+    {
+     "h2": "Why the reference matters",
+     "body": [
+      "The product's reference lets you match the suggestion to the item in the connected product, and the reporter shows who raised it there. Details also states where the suggestion came from, alongside when it was created and last updated."
+     ]
+    },
+    {
+     "h2": "How it fits the page",
+     "body": [
+      "The rest of the suggestion page works as usual. You still see The suggestion with its number, title and status, and you can use Review, Comments and Activity. Applications reach Servexa through the integration settings, and Approve or Reject there controls whether a project can start sending suggestions."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What appears for an integration suggestion?",
+     "a": "The connected product's own reference and reporter."
+    },
+    {
+     "q": "Is it different from a suggestion made in the portal?",
+     "a": "It shows its source product's reference and reporter; the rest follows the usual page."
+    }
+   ]
+  },
+  "what-would-you-like-to-see": {
+   "sections": [
+    {
+     "h2": "The form fields",
+     "body": [
+      "This form asks you to choose the application, give the suggestion a short title, describe what you want and, optionally, say why you need it. Application, title and description are the core fields, and the reason is the only optional part."
+     ]
+    },
+    {
+     "h2": "Writing it well",
+     "body": [
+      "A short title helps people spot the suggestion in lists, and the description explains what you want. The reason you give becomes the stated business need shown on The suggestion, so it is worth adding when you can."
+     ]
+    },
+    {
+     "h2": "Finishing",
+     "body": [
+      "You can add Attachments such as screenshots or mock-ups. When you are ready, Submit suggestion sends it and you land on it. This form is the entry point described in Suggest a feature, and what you enter is what reviewers see during Review."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is the reason required?",
+     "a": "No. Describing why you need it is optional."
+    },
+    {
+     "q": "What do I pick first?",
+     "a": "The application the suggestion is for."
+    }
+   ]
+  },
+  "attachments": {
+   "sections": [
+    {
+     "h2": "What you can add",
+     "body": [
+      "Attachments let you add screenshots or mock-ups that show what you mean. Accepted types are images, PDF, text, CSV, JSON, Office files or zip, and each file can be up to 10 MB."
+     ]
+    },
+    {
+     "h2": "When to use them",
+     "body": [
+      "A picture of the screen or a mock-up can explain an idea faster than words. You add them while completing What would you like to see?, alongside the title and description, before you press Submit suggestion."
+     ]
+    },
+    {
+     "h2": "Limits to keep in mind",
+     "body": [
+      "The 10 MB limit applies to each file, not to the total. Files of types outside the list are not covered, so stay within images, PDF, text, CSV, JSON, Office files or zip. Reviewers working through Review can look at what you attached together with the description."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is the size limit?",
+     "a": "Up to 10 MB each."
+    },
+    {
+     "q": "Which file types can I attach?",
+     "a": "Images, PDF, text, CSV, JSON, Office files or zip."
+    }
+   ]
+  }
+ },
+ "canned-replies": {
+  "_module": {
+   "sections": [
+    {
+     "h2": "Using and managing replies",
+     "body": [
+      "Canned replies are saved messages your team can insert while chatting or working a ticket. The library shows how many replies you can see and explains the slash picker: type / to find a reply by any keyword, insert it, edit it and send it. Nothing is sent automatically.",
+      "Add a reply and Name, keywords and message describe how a reply is written, including keywords that begin with a slash and placeholders in square brackets. Public or private sets who can use it, and Switch a reply on or off keeps a reply without offering it."
+     ]
+    },
+    {
+     "h2": "Who may use them",
+     "body": [
+      "Who can use canned replies is a table with one row per role and three switches: Use, Create private and Manage public. A change applies from the person's next request.",
+      "Support levels sets L1 and L2, both Support Agents, apart from the role with Always on, Always off, or follow the role. People with their own setting lets you set one person apart, see the result, or Reset them to follow their role again."
+     ]
+    }
+   ]
+  },
+  "the-library": {
+   "sections": [
+    {
+     "h2": "What the library shows",
+     "body": [
+      "The library shows how many replies you can see. It is the list you work from, and what you see depends on what you are allowed to use, which is controlled in Who can use canned replies."
+     ]
+    },
+    {
+     "h2": "Finding a reply while you work",
+     "body": [
+      "Learn more explains the slash picker. Type / to find a reply by any keyword, insert it, edit it, and then send it. The keywords you search by are the ones set when the reply was written in Name, keywords and message."
+     ]
+    },
+    {
+     "h2": "Nothing is sent for you",
+     "body": [
+      "Inserting a reply does not send it. Nothing is sent automatically, so you can change the wording first. A reply that has been switched off, as described in Switch a reply on or off, is not offered in the chat and ticket boxes."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Are replies sent automatically?",
+     "a": "No. Nothing is sent automatically."
+    },
+    {
+     "q": "How do I find a reply while typing?",
+     "a": "Type / and search by any keyword."
+    }
+   ]
+  },
+  "add-a-reply": {
+   "sections": [
+    {
+     "h2": "What a new reply needs",
+     "body": [
+      "Writing a reply takes three things: a name, the keywords you type to find it, and the message. Together they let an agent locate the reply quickly and insert it into the chat or ticket box."
+     ]
+    },
+    {
+     "h2": "Placeholders",
+     "body": [
+      "Placeholders such as [customer name] and [agent name] are filled in when the reply is used. This lets one reply fit many conversations without being rewritten each time."
+     ]
+    },
+    {
+     "h2": "Related choices",
+     "body": [
+      "Name, keywords and message gives more detail on keywords starting with a slash. Public or private decides whether the reply is shared or yours alone, and that type cannot change after the reply is added. Save or cancel finishes the form, and The library lists the result."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Which placeholders are available?",
+     "a": "[customer name], [agent name] and similar placeholders are filled in when the reply is used."
+    },
+    {
+     "q": "What do I enter first?",
+     "a": "A name, the keywords and the message."
+    }
+   ]
+  },
+  "switch-a-reply-on-or-off": {
+   "sections": [
+    {
+     "h2": "What switching does",
+     "body": [
+      "A switched-off reply is kept but no longer offered in the chat and ticket boxes. It stays in the library, so turning it off is a way to pause a reply without losing it."
+     ]
+    },
+    {
+     "h2": "Who can use the switch",
+     "body": [
+      "Only replies you may change have the switch. If a reply is not yours to manage, the switch is not there. What you may change comes from the settings in Who can use canned replies, including Create private and Manage public."
+     ]
+    },
+    {
+     "h2": "Related setting",
+     "body": [
+      "The same idea appears as Enabled when you edit a reply: a disabled reply is kept but not offered. To bring it back, switch it on again. Compare this with Public or private, where the type cannot be changed once the reply is added."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is a switched-off reply deleted?",
+     "a": "No. It is kept but no longer offered in the chat and ticket boxes."
+    },
+    {
+     "q": "Does everyone get the switch?",
+     "a": "No. Only replies you may change have it."
+    }
+   ]
+  },
+  "who-can-use-canned-replies": {
+   "sections": [
+    {
+     "h2": "The permission table",
+     "body": [
+      "This table has one row per role, and each row has three switches: Use, Create private and Manage public. Together they decide whether a role can use replies, make its own private ones, and manage the shared ones."
+     ]
+    },
+    {
+     "h2": "When a change takes effect",
+     "body": [
+      "A change applies from the person's next request, not retroactively. The roles here set the default, and Support levels and People with their own setting can set things apart from the role."
+     ]
+    },
+    {
+     "h2": "How the pieces fit",
+     "body": [
+      "The role sets the base. Support levels can then set L1 and L2 apart with Always on, Always off, or follow the role, and an individual's own setting wins over both. These controls decide what each person sees in The library and which replies they can change in Switch a reply on or off."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How many switches does each role have?",
+     "a": "Three: Use, Create private and Manage public."
+    },
+    {
+     "q": "When does a change apply?",
+     "a": "From the person's next request."
+    }
+   ]
+  },
+  "support-levels": {
+   "sections": [
+    {
+     "h2": "L1 and L2",
+     "body": [
+      "L1 and L2 are both Support Agents. Because they share a role, the role setting in Who can use canned replies treats them alike unless you set a level apart."
+     ]
+    },
+    {
+     "h2": "Setting a level apart",
+     "body": [
+      "For each level you can choose Always on, Always off, or follow the role. This lets one level differ from the other without changing the role row itself."
+     ]
+    },
+    {
+     "h2": "Order of settings",
+     "body": [
+      "A level setting sits between the role and an individual. If someone has their own setting, covered in People with their own setting, their own setting always wins. Use this page when the difference is by level, and use the people list when it is about one person."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Which roles are L1 and L2?",
+     "a": "Both are Support Agents."
+    },
+    {
+     "q": "What choices does a level have?",
+     "a": "Always on, Always off, or follow the role."
+    }
+   ]
+  },
+  "people-with-their-own-setting": {
+   "sections": [
+    {
+     "h2": "Individual exceptions",
+     "body": [
+      "This page lists people whose three switches are set apart from their role and level. For any person you can change the switches, see the result, or Reset them to follow their role again."
+     ]
+    },
+    {
+     "h2": "Priority",
+     "body": [
+      "A person's own setting always wins over the role and over Support levels. That makes this the right place for a single exception without altering a whole role or level."
+     ]
+    },
+    {
+     "h2": "Adding someone",
+     "body": [
+      "To add a person, search by name or email in Find a person and pick them to add them to the list below. The three switches are the same ones found in Who can use canned replies: Use, Create private and Manage public. Reset removes the exception so they follow their role again."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How do I undo a personal setting?",
+     "a": "Use Reset so they follow their role again."
+    },
+    {
+     "q": "How do I find a person to add?",
+     "a": "Search by name or email and pick them."
+    }
+   ]
+  },
+  "name-keywords-and-message": {
+   "sections": [
+    {
+     "h2": "The three parts",
+     "body": [
+      "Give the reply a name, add keywords and write the message. The name identifies it in the list, the keywords help an agent find it, and the message is what gets inserted."
+     ]
+    },
+    {
+     "h2": "Keywords and the slash",
+     "body": [
+      "Keywords start with a slash, which is what an agent types to find the reply. This matches the picker described in The library, where typing / lets you search by keyword."
+     ]
+    },
+    {
+     "h2": "Placeholders",
+     "body": [
+      "Placeholders in square brackets are filled in when the reply is used. Optional extras from the form include Associate applications, which limits a reply to the applications you choose, and Tags, which organise and search the list. Add a reply covers the form as a whole, and Save or cancel completes it."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How do keywords start?",
+     "a": "With a slash."
+    },
+    {
+     "q": "What are the square-bracket items?",
+     "a": "Placeholders that are filled in when the reply is used."
+    }
+   ]
+  },
+  "public-or-private": {
+   "sections": [
+    {
+     "h2": "Two types",
+     "body": [
+      "A public reply is shared with everyone who may use canned replies. A private reply is yours alone. This choice decides who can find the reply through the picker described in The library."
+     ]
+    },
+    {
+     "h2": "Fixed once added",
+     "body": [
+      "The type cannot change after the reply is added. Decide before you save, because you cannot switch a private reply to public later, or the other way round."
+     ]
+    },
+    {
+     "h2": "Permissions behind it",
+     "body": [
+      "Who may create each kind comes from Who can use canned replies, where Create private and Manage public are separate switches. Enabled, as described in Switch a reply on or off, controls whether the reply is offered regardless of type. Name, keywords and message covers the other fields you set when you create it."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I change a reply's type later?",
+     "a": "No. The type cannot change after the reply is added."
+    },
+    {
+     "q": "Who sees a private reply?",
+     "a": "Only you."
+    }
+   ]
+  }
+ },
+ "integration-settings": {
+  "_module": {
+   "sections": [
+    {
+     "h2": "Projects and routing",
+     "body": [
+      "Integration settings covers how connected applications reach Servexa. Routing explains whether someone can be assigned a project's chats and tickets, and Approve or Reject lets a project start sending tickets and suggestions or blocks it. You can tick several requests and handle them together.",
+      "Chat availability appears when connected applications are told chat is unavailable and says why, usually that no valid Chat Widget URL is in effect."
+     ]
+    },
+    {
+     "h2": "Addresses",
+     "body": [
+      "Servexa API address and Chat Widget URL are the two addresses you set. Test widget URL checks the widget address, and Save or remove applies or clears what you entered.",
+      "Good to know adds that each application's Integration Key is generated from the application, and a blank field uses the server configuration."
+     ]
+    }
+   ]
+  },
+  "routing": {
+   "sections": [
+    {
+     "h2": "What routing decides",
+     "body": [
+      "Routing shows whether someone can be assigned this project's chats and tickets. It tells you whether the project has people who can handle its work once it starts sending it."
+     ]
+    },
+    {
+     "h2": "The warning",
+     "body": [
+      "Approving a project nobody can serve shows a warning with a link to Teams. That link is where you go to deal with the gap. The warning appears at the moment of approval, so you know before the project begins sending work."
+     ]
+    },
+    {
+     "h2": "Connecting the steps",
+     "body": [
+      "Routing relates to Approve or Reject, which lets the project start sending tickets and suggestions. If chats are unavailable, Chat availability explains why. Together they show whether a project is both permitted and staffed."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What happens if I approve a project with nobody to serve it?",
+     "a": "A warning appears with a link to Teams."
+    },
+    {
+     "q": "What does routing show?",
+     "a": "Whether someone can be assigned this project's chats and tickets."
+    }
+   ]
+  },
+  "approve-or-reject": {
+   "sections": [
+    {
+     "h2": "The two decisions",
+     "body": [
+      "Approve lets the project start sending tickets and suggestions. Reject blocks it. These are the two outcomes for each request from a connected project."
+     ]
+    },
+    {
+     "h2": "Handling several at once",
+     "body": [
+      "You can tick several requests and approve or reject them together, which saves repeating the action for each one."
+     ]
+    },
+    {
+     "h2": "Before you approve",
+     "body": [
+      "Check Routing first. Approving a project nobody can serve shows a warning with a link to Teams. Suggestions that arrive after approval can be seen on the feature suggestion pages, where Submitted via integration shows the product's reference. Chat is a separate matter, covered in Chat availability."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I handle many requests together?",
+     "a": "Yes. Tick several and approve or reject them together."
+    },
+    {
+     "q": "What does Reject do?",
+     "a": "It blocks the project."
+    }
+   ]
+  },
+  "chat-availability": {
+   "sections": [
+    {
+     "h2": "What the message means",
+     "body": [
+      "Chat availability appears when connected applications are told chat is unavailable. It does not appear all the time, only in that situation."
+     ]
+    },
+    {
+     "h2": "The reason",
+     "body": [
+      "It says why. The usual cause is that no valid Chat Widget URL is in effect. That points you to the Chat Widget URL topic to set the address correctly."
+     ]
+    },
+    {
+     "h2": "Next steps",
+     "body": [
+      "Use Test widget URL to check that the address really serves the chat widget, then Save or remove to apply it. Because connected applications load the chat from that address, fixing it should address the usual cause of this message."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "When does this appear?",
+     "a": "When connected applications are told chat is unavailable."
+    },
+    {
+     "q": "What is the usual reason?",
+     "a": "That no valid Chat Widget URL is in effect."
+    }
+   ]
+  },
+  "servexa-api-address": {
+   "sections": [
+    {
+     "h2": "What it is",
+     "body": [
+      "The Servexa API address is where the Servexa API is. Connected applications need to know it to reach the service."
+     ]
+    },
+    {
+     "h2": "How to enter it",
+     "body": [
+      "Enter the address only, without /api/v1. https is required. Anything else is outside what this field expects."
+     ]
+    },
+    {
+     "h2": "Where the value comes from",
+     "body": [
+      "A badge shows whether the value in use is saved here or comes from the server. Save or remove explains how saving applies it and how removing falls back to the server configuration. Good to know adds that a blank field uses the server configuration."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Should I include /api/v1?",
+     "a": "No. Enter the address only, without /api/v1."
+    },
+    {
+     "q": "Is https required?",
+     "a": "Yes."
+    }
+   ]
+  },
+  "chat-widget-url": {
+   "sections": [
+    {
+     "h2": "What to enter",
+     "body": [
+      "The Chat Widget URL is the exact address of servexa-chat-widget.js on the web host. It is not the API host, so it differs from the value in Servexa API address."
+     ]
+    },
+    {
+     "h2": "Why it matters",
+     "body": [
+      "Connected applications load the chat from this address. If it is wrong or missing, Chat availability reports that chat is unavailable, usually because no valid Chat Widget URL is in effect."
+     ]
+    },
+    {
+     "h2": "Checking it",
+     "body": [
+      "Use Test widget URL to confirm the address really serves the chat widget before you rely on it. Then Save or remove applies it. Per Good to know, a blank field uses the server configuration."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is this the API host?",
+     "a": "No. It is the web host, not the API host."
+    },
+    {
+     "q": "Which file does it point to?",
+     "a": "servexa-chat-widget.js."
+    }
+   ]
+  },
+  "test-widget-url": {
+   "sections": [
+    {
+     "h2": "What the test does",
+     "body": [
+      "Test widget URL fetches the address you typed, or the one in use, and checks that it really serves the chat widget. You can test what you are about to enter or what is already in effect."
+     ]
+    },
+    {
+     "h2": "No changes are made",
+     "body": [
+      "Nothing is saved. The test is safe to run as often as you need, and you only commit changes when you use Save or remove."
+     ]
+    },
+    {
+     "h2": "When to use it",
+     "body": [
+      "Use it after entering the Chat Widget URL, or when Chat availability says chat is unavailable. The check confirms the address serves the chat widget, which is what connected applications need when loading the chat."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does testing save the address?",
+     "a": "No. Nothing is saved."
+    },
+    {
+     "q": "Which address is tested?",
+     "a": "The one you typed, or the one in use."
+    }
+   ]
+  },
+  "save-or-remove": {
+   "sections": [
+    {
+     "h2": "Saving",
+     "body": [
+      "Save applies the addresses without a rebuild. Other servers pick them up within about half a minute, so allow a short time before expecting every server to behave the same."
+     ]
+    },
+    {
+     "h2": "Removing",
+     "body": [
+      "Remove saved addresses falls back to the server configuration. This undoes what you saved here, and the badge in Servexa API address shows whether the value in use is saved or from the server."
+     ]
+    },
+    {
+     "h2": "Before you save",
+     "body": [
+      "Use Test widget URL first to check the widget address. Good to know adds that a blank field uses the server configuration. Both addresses, the Servexa API address and the Chat Widget URL, are covered by this action."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do I need a rebuild after saving?",
+     "a": "No. Save applies the addresses without a rebuild."
+    },
+    {
+     "q": "How long for other servers?",
+     "a": "About half a minute."
+    }
+   ]
+  },
+  "good-to-know": {
+   "sections": [
+    {
+     "h2": "Integration Keys",
+     "body": [
+      "Each application's Integration Key is not set here. You generate it from the application. This page does not issue or change keys."
+     ]
+    },
+    {
+     "h2": "Blank fields",
+     "body": [
+      "A blank field uses the server configuration. That applies to the addresses you can set in Servexa API address and Chat Widget URL, so leaving one empty is a valid choice."
+     ]
+    },
+    {
+     "h2": "Related pages",
+     "body": [
+      "Save or remove explains how saving applies addresses and how removing falls back to the server configuration. Approve or Reject controls whether a project may send tickets and suggestions, which is separate from the key. Keep these points in mind when you set up a new connection."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Where do I get an Integration Key?",
+     "a": "Generate it from the application."
+    },
+    {
+     "q": "What does a blank field do?",
+     "a": "It uses the server configuration."
+    }
+   ]
+  }
+ },
+ "account-preferences": {
+  "_module": {
+   "sections": [
+    {
+     "h2": "Your account and security",
+     "body": [
+      "Account preferences covers your own details and how you sign in. Your account shows your name, email, role and user ID, all read-only. Security - change your password, Two-factor authentication and Where you are signed in cover keeping the account safe.",
+      "Profile and Appearance lets you switch between your account and how the portal looks."
+     ]
+    },
+    {
+     "h2": "Alerts and sounds",
+     "body": [
+      "Notifications covers alerts for administrators when work in one of their applications is assigned to someone on their team. Notification sound sets your general sound, and Sounds by event gives particular events their own. Mark all read clears unread notifications in one click.",
+      "Appearance, Save, Cancel, Reset, Live preview and Appearance mode cover how the portal looks. Changes preview instantly and are saved on this browser only."
+     ]
+    }
+   ]
+  },
+  "your-account": {
+   "sections": [
+    {
+     "h2": "What you see",
+     "body": [
+      "Your account shows your name, email, role and user ID. It is a summary of who the portal knows you as."
+     ]
+    },
+    {
+     "h2": "Read-only",
+     "body": [
+      "These details are read-only here. If something is wrong, ask an administrator, because you cannot change them yourself on this page."
+     ]
+    },
+    {
+     "h2": "Elsewhere in the module",
+     "body": [
+      "To manage how you sign in, see Security - change your password, Two-factor authentication and Where you are signed in. The Profile and Appearance switch moves between this account page and the look of the portal, which is covered in Appearance."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I edit my email here?",
+     "a": "No. The details are read-only; ask an administrator."
+    },
+    {
+     "q": "What is shown?",
+     "a": "Your name, email, role and user ID."
+    }
+   ]
+  },
+  "security-change-your-password": {
+   "sections": [
+    {
+     "h2": "The steps",
+     "body": [
+      "Enter your current password, and we email you a 6-digit code. Enter that code, then choose the new password. Confirming your current password and the emailed code both come before the new one."
+     ]
+    },
+    {
+     "h2": "When it takes effect",
+     "body": [
+      "Nothing changes until the last step. If you stop part way through, your existing password stays as it was."
+     ]
+    },
+    {
+     "h2": "Related security",
+     "body": [
+      "For a stronger sign-in, see Two-factor authentication, which adds a second step with an authenticator app. If you suspect someone else has access, Where you are signed in lets you sign out a browser or device you do not recognise, or sign out everywhere."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What do I receive by email?",
+     "a": "A 6-digit code."
+    },
+    {
+     "q": "Is my password changed before the final step?",
+     "a": "No. Nothing changes until the last step."
+    }
+   ]
+  },
+  "two-factor-authentication": {
+   "sections": [
+    {
+     "h2": "What it adds",
+     "body": [
+      "Two-factor authentication adds a second step at sign-in using an authenticator app. After your usual details, the app provides the second step."
+     ]
+    },
+    {
+     "h2": "After it is on",
+     "body": [
+      "Once on, you can regenerate your recovery codes or switch it off. Both actions ask for your password, so someone using your open session cannot change them without it."
+     ]
+    },
+    {
+     "h2": "With other security pages",
+     "body": [
+      "Security - change your password handles the password itself. Where you are signed in shows each browser or device signed in to your account, which is useful to review alongside this setting. Your account explains that your details are read-only here."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What do I need to turn it on?",
+     "a": "An authenticator app."
+    },
+    {
+     "q": "Does switching it off need my password?",
+     "a": "Yes. Regenerating recovery codes and switching it off both ask for it."
+    }
+   ]
+  },
+  "where-you-are-signed-in": {
+   "sections": [
+    {
+     "h2": "What is listed",
+     "body": [
+      "Every browser or device signed in to your account is listed. It gives you a full view of where your account is active."
+     ]
+    },
+    {
+     "h2": "What you can do",
+     "body": [
+      "Sign out one you do not recognise, or sign out everywhere. The first removes a single unfamiliar entry, and the second signs out all of them."
+     ]
+    },
+    {
+     "h2": "Pairing with other settings",
+     "body": [
+      "If you see something unexpected, consider Security - change your password and Two-factor authentication. The first changes the password in steps, with nothing changing until the last one, and the second adds an authenticator app step at sign-in."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I sign out just one device?",
+     "a": "Yes. Sign out one you do not recognise."
+    },
+    {
+     "q": "Can I sign out everywhere?",
+     "a": "Yes."
+    }
+   ]
+  },
+  "notifications": {
+   "sections": [
+    {
+     "h2": "Who it is for",
+     "body": [
+      "Administrators can switch on an alert whenever work in one of their applications is assigned to someone on their team. The text speaks of administrators, so it is an administrator setting."
+     ]
+    },
+    {
+     "h2": "What triggers it",
+     "body": [
+      "The trigger is assignment: when work in one of their applications is assigned to someone on their team, the alert fires. Once switched on, it covers that event each time it happens."
+     ]
+    },
+    {
+     "h2": "Related tools",
+     "body": [
+      "Mark all read clears every unread notification in one click and appears only while something is unread. Notification sound sets the sound you hear, and Sounds by event gives a kind of event its own sound."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Who can switch this on?",
+     "a": "Administrators."
+    },
+    {
+     "q": "When does the alert fire?",
+     "a": "Whenever work in one of their applications is assigned to someone on their team."
+    }
+   ]
+  },
+  "notification-sound": {
+   "sections": [
+    {
+     "h2": "Your general sound",
+     "body": [
+      "This is your general sound. Pick one, preview it, or upload your own."
+     ]
+    },
+    {
+     "h2": "Only you hear it",
+     "body": [
+      "Only you hear your choice. Changing it does not change what anyone else hears, so you can choose freely."
+     ]
+    },
+    {
+     "h2": "For particular events",
+     "body": [
+      "If you want a specific kind of event to sound different, use Sounds by event, which replaces the general sound for that event. Notifications explains the alert that the sound goes with, and Mark all read clears unread items."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I use my own sound?",
+     "a": "Yes. You can upload your own."
+    },
+    {
+     "q": "Does anyone else hear my choice?",
+     "a": "No. Only you hear it."
+    }
+   ]
+  },
+  "sounds-by-event": {
+   "sections": [
+    {
+     "h2": "Per-event sounds",
+     "body": [
+      "Sounds by event gives a particular kind of event its own sound instead of the general one. Examples include a new chat, a team message and an escalation."
+     ]
+    },
+    {
+     "h2": "When it replaces the general sound",
+     "body": [
+      "For an event you set here, its sound is used in place of the general sound from Notification sound. Events you do not set still use the general one."
+     ]
+    },
+    {
+     "h2": "Using it",
+     "body": [
+      "This helps you tell events apart by ear. Notifications covers the alerts themselves. Because Notification sound is yours alone, these choices are as well, so you can assign sounds to suit your own workflow."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Which events can have their own sound?",
+     "a": "For example a new chat, a team message and an escalation."
+    },
+    {
+     "q": "What does it replace?",
+     "a": "The general sound."
+    }
+   ]
+  },
+  "appearance": {
+   "sections": [
+    {
+     "h2": "What you can change",
+     "body": [
+      "Appearance covers theme, font, density and sizes. Related controls include Themes, Font and density, Border radius and Font size."
+     ]
+    },
+    {
+     "h2": "Preview and save",
+     "body": [
+      "Everything previews instantly. Press Save to keep it. Cancel and Reset to Default are described in Save, Cancel, Reset, and Live preview shows buttons, badges and cards drawn with your current choices."
+     ]
+    },
+    {
+     "h2": "Saved on this browser only",
+     "body": [
+      "Your settings are saved on this browser only, so another browser starts with its own look. Appearance mode covers Light, Dark or System. Font size scales the whole application, including text, spacing and controls, while Border radius sets how rounded cards, inputs and menus are."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do changes preview straight away?",
+     "a": "Yes. Everything previews instantly."
+    },
+    {
+     "q": "Do my settings follow me to another browser?",
+     "a": "No. They are saved on this browser only."
+    }
+   ]
+  },
+  "save-cancel-reset": {
+   "sections": [
+    {
+     "h2": "Three actions",
+     "body": [
+      "Save keeps your changes. Cancel throws away the unsaved ones. Reset to Default returns to the standard look."
+     ]
+    },
+    {
+     "h2": "Choosing between them",
+     "body": [
+      "Use Save once you like what you see in Live preview. Use Cancel if you are not happy and want to drop what you changed since the last save. Use Reset to Default to go back to the standard look."
+     ]
+    },
+    {
+     "h2": "Where it applies",
+     "body": [
+      "These actions belong to Appearance, where everything previews instantly and only saving keeps it. That saved look applies to this browser only. Themes, Font size and Appearance mode are among the options these actions govern."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does Cancel do?",
+     "a": "It throws away the unsaved changes."
+    },
+    {
+     "q": "What does Reset to Default do?",
+     "a": "It returns to the standard look."
+    }
+   ]
+  },
+  "live-preview": {
+   "sections": [
+    {
+     "h2": "What is drawn",
+     "body": [
+      "Live preview shows buttons, badges and cards drawn with your current choices. It lets you judge the result before you commit."
+     ]
+    },
+    {
+     "h2": "Status colours",
+     "body": [
+      "Status colours (success, warning, error) never change with the theme. Whichever theme you choose, those colours stay recognisable."
+     ]
+    },
+    {
+     "h2": "Working with it",
+     "body": [
+      "Adjust options in Appearance, such as Themes, Border radius or Font size, and watch the preview. When satisfied, use Save, Cancel, Reset to keep or discard the result. Appearance mode affects whether you see light or dark."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do status colours follow the theme?",
+     "a": "No. They never change with the theme."
+    },
+    {
+     "q": "What does the preview show?",
+     "a": "Buttons, badges and cards drawn with your current choices."
+    }
+   ]
+  },
+  "appearance-mode": {
+   "sections": [
+    {
+     "h2": "The three choices",
+     "body": [
+      "Appearance mode offers Light, Dark, or follow your computer (System). System follows what your computer is set to."
+     ]
+    },
+    {
+     "h2": "When it is unavailable",
+     "body": [
+      "A theme that is always light or always dark disables this. Themes lists that some are always light or always dark, so the choice only applies to themes that allow it."
+     ]
+    },
+    {
+     "h2": "Related settings",
+     "body": [
+      "Appearance contains this along with font, density and sizes. Preview your choice in Live preview, and keep it with Save, Cancel, Reset. Your choice is saved on this browser only."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does System do?",
+     "a": "It follows your computer."
+    },
+    {
+     "q": "Why might the mode be disabled?",
+     "a": "The theme is always light or always dark."
+    }
+   ]
+  }
+ }
+}

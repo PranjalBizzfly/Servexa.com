@@ -1,0 +1,1658 @@
+{
+ "maintenance-mode": {
+  "_module": {
+   "sections": [
+    {
+     "h2": "How maintenance windows are managed",
+     "body": [
+      "The Maintenance mode module is where a maintenance window is planned, run and later reviewed. It is split into two topics: The current window and Past maintenance. One covers what is happening or about to happen, and the other covers what already happened.",
+      "Keeping the two apart means the person running a window works from a single form-driven view, while anyone checking the record looks at a separate history."
+     ]
+    },
+    {
+     "h2": "The current window",
+     "body": [
+      "The current window changes with the state of maintenance. When maintenance is Off, you see the form for setting one up. It lets you choose whether the maintenance is planned or unexpected, whether it starts now or later, what notice to show, how long it lasts, who cannot get in, and when they are warned.",
+      "When a window is Scheduled, you can change it, start it now or cancel it. When it is On, you can change the notice, add time, post updates or reopen. Times are shown in each reader's own zone, so people in different places read the window in their own time."
+     ]
+    },
+    {
+     "h2": "Reviewing what happened",
+     "body": [
+      "Once a window is over, Past maintenance lists every window of the last 90 days and records how each one ended: reopened by hand, on its own at the end time, or cancelled before it started.",
+      "Read together, the two topics follow a window from planning to outcome. You set it up and run it in The current window, then check how it ended in Past maintenance."
+     ]
+    }
+   ]
+  },
+  "the-current-window": {
+   "sections": [
+    {
+     "h2": "One view for every state of maintenance",
+     "body": [
+      "The current window topic describes the main view of the module. What it shows depends on whether maintenance is Off, Scheduled or On, so the same place serves for planning, adjusting and ending a window.",
+      "When maintenance is Off, the view is a form. You say whether the maintenance is planned or unexpected and whether it starts now or later. You also write the notice, set how long it lasts, and decide who cannot get in and when they are warned."
+     ]
+    },
+    {
+     "h2": "What you can do once a window exists",
+     "body": [
+      "When a window is Scheduled, you have three choices: change it, start it now, or cancel it. These are the controls for a window that has been set up but has not begun.",
+      "When maintenance is On, the options change. You can change the notice, add time, post updates or reopen. Posting updates lets you keep the notice current while work is under way, and reopen ends the window by hand."
+     ]
+    },
+    {
+     "h2": "Things to know before using it",
+     "body": [
+      "Times are shown in each reader's own zone. A window you schedule is therefore read by each person in their own local time, not in a single fixed zone.",
+      "When you want to look back at a finished window instead of managing the current one, use Past maintenance, which covers the last 90 days and how each window ended."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What are the three states of the current window?",
+     "a": "The window can be Off, Scheduled or On. Each state offers different actions: a form when Off, change, start now or cancel when Scheduled, and change the notice, add time, post updates or reopen when On."
+    },
+    {
+     "q": "Can I plan maintenance for later?",
+     "a": "Yes. The form lets you choose whether the maintenance is planned or unexpected and whether it is now or later."
+    },
+    {
+     "q": "In whose time zone are times shown?",
+     "a": "Times are shown in each reader's own zone."
+    }
+   ]
+  },
+  "past-maintenance": {
+   "sections": [
+    {
+     "h2": "A record of earlier windows",
+     "body": [
+      "Past maintenance is the history side of the Maintenance mode module. It lists every window of the last 90 days, so you can see what has been run recently without having to remember it.",
+      "The list is not only a log of dates. For each window it also tells you how it ended, which makes it useful when you want to understand whether a window ran to its end or was stopped."
+     ]
+    },
+    {
+     "h2": "The three ways a window can end",
+     "body": [
+      "Each entry ends in one of three ways. It may have been reopened by hand, which means someone ended the window before the clock did. It may have ended on its own at the end time. Or it may have been cancelled before it started, in which case the work never began.",
+      "These outcomes line up with what you can do in The current window: reopening is an action available while maintenance is On, and cancelling is available while a window is Scheduled."
+     ]
+    },
+    {
+     "h2": "What to keep in mind",
+     "body": [
+      "The view covers the last 90 days. It is meant for recent history, so use it to check how recent windows ended rather than as a record of everything.",
+      "To plan, start or change a window, go back to The current window. Past maintenance is for reading what has already happened."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How far back does Past maintenance go?",
+     "a": "It lists every window of the last 90 days."
+    },
+    {
+     "q": "How can a past window have ended?",
+     "a": "It could have been reopened by hand, ended on its own at the end time, or been cancelled before it started."
+    },
+    {
+     "q": "Can I start a new window from Past maintenance?",
+     "a": "The topic describes it as a record of how windows ended. Starting and changing windows is covered in The current window."
+    }
+   ]
+  }
+ },
+ "email-templates": {
+  "_module": {
+   "sections": [
+    {
+     "h2": "Two kinds of template in one module",
+     "body": [
+      "The Email templates module covers the wording that people see when something is sent or inserted for them. It deals with ticket-handling templates that agents insert, and with the emails the platform sends, whose wording you can customise.",
+      "The topic What templates do explains the agent side: agents insert a template when they transfer a ticket or chat, or send a ticket to Development. Inserting adds the steps, fills in the details and leaves blanks for the agent. The sibling New template lets you write a checklist, choose where it is offered and which ticket types it suits."
+     ]
+    },
+    {
+     "h2": "Editing the platform emails",
+     "body": [
+      "The emails side begins with The emails, which shows how many emails the platform sends and how many have custom wording. Each email opens in an editor where you work with Wording, Variables, and Details card and Send this wording.",
+      "Wording covers the subject, preview text, heading, message and button label. Variables are inserted with a click and filled in for each recipient. Details card and Send this wording lets you show or hide the details card where allowed and turn your wording on."
+     ]
+    },
+    {
+     "h2": "Checking and committing a change",
+     "body": [
+      "Before you commit, Send a test email shows the wording in the editor to an address you enter, using sample data. The Preview in the editor also shows your version, with unsaved edits, or the built-in one.",
+      "Save, Cancel, Reset then governs the outcome. Saving applies the wording platform-wide, Cancel drops your edits, and Reset to default wording brings back the original text. Because changes apply to every recipient on the platform, it is worth testing first."
+     ]
+    }
+   ]
+  },
+  "what-templates-do": {
+   "sections": [
+    {
+     "h2": "Templates for transfers and Development",
+     "body": [
+      "These templates are used by agents. An agent inserts one when they transfer a ticket or chat, or when they send a ticket to Development. They give the agent a prepared starting point instead of a blank message.",
+      "Inserting does three things. It adds the steps, fills in the details and leaves blanks for the agent to complete. The agent therefore receives structure and prefilled information, and only has to fill in what is left open."
+     ]
+    },
+    {
+     "h2": "How this relates to creating a template",
+     "body": [
+      "The template itself is written in New template, where you write a checklist, choose where it is offered and which ticket types it suits. What templates do describes the other end of that: what happens when an agent uses the finished template.",
+      "In the template list, the Which email marker shows the template, whether it uses custom wording, and a mark for security emails. That marker belongs to the platform emails, which are covered separately in The emails."
+     ]
+    },
+    {
+     "h2": "What to know first",
+     "body": [
+      "Blanks are intentional. The template does not claim to fill in everything, so an agent still has to complete the parts left blank before the ticket or chat moves on.",
+      "If you are leaving the list for an editor and have unsaved changes, Back to templates asks before they are discarded."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "When do agents insert a template?",
+     "a": "When they transfer a ticket or chat, or send a ticket to Development."
+    },
+    {
+     "q": "What does inserting a template do?",
+     "a": "It adds the steps, fills in the details and leaves blanks for the agent."
+    },
+    {
+     "q": "Who decides which ticket types a template suits?",
+     "a": "That is chosen when you create it in New template, where you also choose where it is offered."
+    }
+   ]
+  },
+  "the-emails": {
+   "sections": [
+    {
+     "h2": "An overview of the platform's emails",
+     "body": [
+      "The emails topic opens the platform email side of the module. It shows how many emails the platform sends and how many of them have custom wording, so you can see at once how much has been customised.",
+      "Each email in the list is shown through the Which email element: the template, whether it uses custom wording, and a mark for security emails."
+     ]
+    },
+    {
+     "h2": "From the list to an editor",
+     "body": [
+      "Choosing an email takes you into its editor, where the other topics apply. Wording is where you edit the text, Variables is where you insert the placeholders, and Details card and Send this wording is where you switch your custom wording on.",
+      "Back to templates returns you to the list. If you have unsaved changes, you are asked before they are discarded."
+     ]
+    },
+    {
+     "h2": "The scope of a change",
+     "body": [
+      "Changes apply to every recipient on the platform. Anything you save on one of these emails is not limited to a team or a subset of recipients.",
+      "Because of that, use Preview and Send a test email to check the result before you use Save, Cancel, Reset to commit it."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does the emails list tell me?",
+     "a": "How many emails the platform sends and how many have custom wording."
+    },
+    {
+     "q": "Who receives a changed email?",
+     "a": "Changes apply to every recipient on the platform."
+    },
+    {
+     "q": "Which emails carry a special mark?",
+     "a": "Security emails are marked in the Which email element."
+    }
+   ]
+  },
+  "wording": {
+   "sections": [
+    {
+     "h2": "The five parts of an email",
+     "body": [
+      "Wording is made of five fields: subject, preview text, heading, message and button label. Together they cover everything a recipient reads, from what they see in their inbox to the text on the button.",
+      "All of it is plain text. You do not use formatting tools, but you can structure the message in two ways."
+     ]
+    },
+    {
+     "h2": "Paragraphs and bold",
+     "body": [
+      "A blank line starts a paragraph, so leave an empty line between blocks of text. Putting **text** around a word makes it bold.",
+      "You can combine this with Variables, which you click to insert where the cursor is. Those are filled in for each recipient."
+     ]
+    },
+    {
+     "h2": "What the application controls",
+     "body": [
+      "Links, codes and keys are always generated by the application. You do not write them yourself, and your wording cannot replace them.",
+      "Your edits do nothing until they are enabled in Details card and Send this wording, and they are not applied platform-wide until you use Save, Cancel, Reset. Preview shows your version, with unsaved edits, for a sample recipient, and nothing is sent."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What fields can I change?",
+     "a": "Subject, preview text, heading, message and button label."
+    },
+    {
+     "q": "How do I start a new paragraph or make text bold?",
+     "a": "A blank line starts a paragraph and **text** is bold. The wording is otherwise plain text."
+    },
+    {
+     "q": "Can I write the links and codes myself?",
+     "a": "No. Links, codes and keys are always generated by the application."
+    }
+   ]
+  },
+  "details-card-and-send-this-wording": {
+   "sections": [
+    {
+     "h2": "Two controls on the email",
+     "body": [
+      "This topic covers two switches in the editor. One shows or hides the details card, and the other turns your wording on. They sit alongside the text fields described in Wording.",
+      "The details card can be shown or hidden only where allowed, so the choice is not offered for every email."
+     ]
+    },
+    {
+     "h2": "What Send this wording does",
+     "body": [
+      "Send this wording turns your wording on. Until it is on, the platform does not use your edited text for this email.",
+      "While it is off the built-in email is still sent. Recipients keep getting the original email, so leaving it off does not stop the email from being delivered."
+     ]
+    },
+    {
+     "h2": "Putting it together",
+     "body": [
+      "The sequence works like this: edit the text in Wording, turn on Send this wording, then apply the change with Save, Cancel, Reset using Save template.",
+      "In The emails, the overview shows how many emails have custom wording, which reflects the emails where this option is used."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I always hide the details card?",
+     "a": "Only where allowed."
+    },
+    {
+     "q": "What happens if Send this wording is off?",
+     "a": "The built-in email is still sent."
+    },
+    {
+     "q": "Does turning it on affect only some recipients?",
+     "a": "The text says changes apply to every recipient on the platform."
+    }
+   ]
+  },
+  "save-cancel-reset": {
+   "sections": [
+    {
+     "h2": "Three actions, three outcomes",
+     "body": [
+      "These actions decide what happens to the edits you make in an email editor. Save template applies the wording platform-wide. Cancel changes drops your edits. Reset to default wording brings back the original text.",
+      "They answer different needs: keep what you wrote, throw away what you wrote, or go back to the original email."
+     ]
+    },
+    {
+     "h2": "How they connect to the rest of the editor",
+     "body": [
+      "Before you choose, you can look at Preview, which shows your version, with unsaved edits, or the built-in one, for a sample recipient. Send a test email sends the wording in the editor to an address you enter.",
+      "Variables and Wording are where you build the text that Save template then applies. Details card and Send this wording controls whether it is used."
+     ]
+    },
+    {
+     "h2": "Before you save",
+     "body": [
+      "Saving applies the wording platform-wide, so it reaches every recipient of that email on the platform. It is a good point to pause and test.",
+      "If you leave through Back to templates with unsaved changes, you are asked before they are discarded."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does Save template do?",
+     "a": "It applies the wording platform-wide."
+    },
+    {
+     "q": "How do I go back to the original text?",
+     "a": "Use Reset to default wording, which brings back the original text."
+    },
+    {
+     "q": "What does Cancel changes do?",
+     "a": "It drops your edits."
+    }
+   ]
+  },
+  "variables": {
+   "sections": [
+    {
+     "h2": "Placeholders for each recipient",
+     "body": [
+      "Variables are placeholders you put into the wording so each recipient sees their own details. Click a variable to insert it where the cursor is.",
+      "The application fills them in for each recipient, so you write the sentence once and each person receives their own values."
+     ]
+    },
+    {
+     "h2": "Where they fit in the editor",
+     "body": [
+      "Variables are used within the text fields described in Wording: subject, preview text, heading, message and button label. Put the cursor in the field you are editing and click.",
+      "You can check the result with Preview, which shows your version for a sample recipient, or Send a test email, which uses sample data."
+     ]
+    },
+    {
+     "h2": "A limit to know",
+     "body": [
+      "Anything else in double braces is refused. You can only use the variables offered, and inventing your own placeholder in braces will not work.",
+      "Links, codes and keys are not variables you write. As stated in Wording, they are always generated by the application."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How do I add a variable?",
+     "a": "Click it to insert it where the cursor is."
+    },
+    {
+     "q": "Who fills the variables in?",
+     "a": "The application fills them in for each recipient."
+    },
+    {
+     "q": "What if I type my own text in double braces?",
+     "a": "Anything else in double braces is refused."
+    }
+   ]
+  },
+  "send-a-test-email": {
+   "sections": [
+    {
+     "h2": "Try the wording before it goes live",
+     "body": [
+      "Send a test email sends the wording in the editor to an address you enter. It uses sample data, so you can see how the email reads without waiting for a real event.",
+      "Because it sends the wording in the editor, you can test while you are still editing, before using Save template."
+     ]
+    },
+    {
+     "h2": "How it differs from Preview",
+     "body": [
+      "Preview shows your version, with unsaved edits, or the built-in one, for a sample recipient, and nothing is sent. Send a test email goes further by delivering to an address of your choice.",
+      "Both are checks and neither changes what recipients see. Applying the wording is done with Save, Cancel, Reset."
+     ]
+    },
+    {
+     "h2": "What the test cannot do",
+     "body": [
+      "The links and codes in the test do not work. They are generated by the application, as described in Wording, and a test with sample data does not carry working ones.",
+      "So use the test to check the text, headings and Variables, not to try a link or code."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Where is the test sent?",
+     "a": "To an address you enter."
+    },
+    {
+     "q": "What data does the test use?",
+     "a": "Sample data."
+    },
+    {
+     "q": "Do links in a test email work?",
+     "a": "No. Its links and codes do not work."
+    }
+   ]
+  }
+ },
+ "notification-sounds": {
+  "_module": {
+   "sections": [
+    {
+     "h2": "Sounds by event type and role",
+     "body": [
+      "The Notification sounds module sets which sound plays for each kind of event. It has three topics: Default sounds, Type, role and sound, and Current rules.",
+      "Default sounds describes the basic idea: it is the sound people hear for each type of event unless they chose their own. A rule for a role wins over the rule for every role."
+     ]
+    },
+    {
+     "h2": "Creating a rule",
+     "body": [
+      "Type, role and sound is where you build a rule. You pick the sound type, the role the rule is for (or every role), and the sound itself. The form also has a note on What this type covers, which says which events use the sound type you picked.",
+      "You can use Preview to play the chosen sound before you save it, and Save rule saves the rule for this type and role. If you prefer your own, Upload a custom sound uses your own audio file for this rule instead of a built-in sound."
+     ]
+    },
+    {
+     "h2": "Reviewing and removing rules",
+     "body": [
+      "Current rules lists every rule so far. For each one you can preview it or remove it. Removing a rule means that type plays the person's own general sound again.",
+      "Together the topics make a loop: build a rule in Type, role and sound, check the list in Current rules, and understand the fallback behaviour in Default sounds."
+     ]
+    }
+   ]
+  },
+  "default-sounds": {
+   "sections": [
+    {
+     "h2": "What the defaults are",
+     "body": [
+      "Default sounds are the sounds people hear for each type of event unless they chose their own. They are the baseline that applies when nobody has made a personal choice.",
+      "Rules you create in this module set those defaults, one type of event at a time."
+     ]
+    },
+    {
+     "h2": "Which rule wins",
+     "body": [
+      "A rule for a role wins over the rule for every role. If you have one rule for a particular role and another for every role on the same type, people in that role hear the role rule.",
+      "That lets you set a general sound for everyone and still give one role something different."
+     ]
+    },
+    {
+     "h2": "Building and managing defaults",
+     "body": [
+      "Rules are made in Type, role and sound, where you pick the type, the role (or every role) and the sound. They are then listed in Current rules.",
+      "When a rule is removed, that type plays the person's own general sound again, so removing a rule returns people to their own choice."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "When do people hear a default sound?",
+     "a": "For each type of event, unless they chose their own."
+    },
+    {
+     "q": "What if there is a rule for a role and one for every role?",
+     "a": "A rule for a role wins over the rule for every role."
+    },
+    {
+     "q": "Where do I add a default?",
+     "a": "In Type, role and sound."
+    }
+   ]
+  },
+  "type-role-and-sound": {
+   "sections": [
+    {
+     "h2": "Three choices make a rule",
+     "body": [
+      "A rule is made of three choices. First pick the sound type, then the role the rule is for (or every role), and finally the sound itself.",
+      "The helper line What this type covers tells you which events use the sound type you picked, so you know what you are setting before you save."
+     ]
+    },
+    {
+     "h2": "Listening, saving and using your own file",
+     "body": [
+      "Preview plays the chosen sound before you save it. When you are happy, Save rule saves the rule for this type and role.",
+      "If a built-in sound is not what you want, Upload a custom sound uses your own audio file for this rule instead of a built-in sound."
+     ]
+    },
+    {
+     "h2": "How the rule is used afterwards",
+     "body": [
+      "Once saved, the rule appears in Current rules. As Default sounds explains, a rule for a role wins over the rule for every role.",
+      "Choosing every role gives a rule for all roles, and choosing a specific role makes a more specific rule."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What do I choose when making a rule?",
+     "a": "The sound type, the role (or every role), and the sound."
+    },
+    {
+     "q": "Can I hear the sound first?",
+     "a": "Yes. Preview plays the chosen sound before you save it."
+    },
+    {
+     "q": "Can I use my own audio?",
+     "a": "Yes. Upload a custom sound uses your own audio file for this rule instead of a built-in sound."
+    }
+   ]
+  },
+  "current-rules": {
+   "sections": [
+    {
+     "h2": "The list of rules",
+     "body": [
+      "Current rules shows every rule so far. It is the place to check what has been set after you have used Type, role and sound.",
+      "Each rule can be previewed, so you can hear again what a rule plays."
+     ]
+    },
+    {
+     "h2": "Removing a rule",
+     "body": [
+      "Remove deletes a rule. After that, that type plays the person's own general sound again.",
+      "This ties back to Default sounds, where defaults apply unless people chose their own."
+     ]
+    },
+    {
+     "h2": "What to keep in mind",
+     "body": [
+      "The list contains rules for roles as well as rules for every role. A rule for a role wins over the rule for every role, so read the list with that in mind.",
+      "Removing a role rule does not by itself remove the rule for every role."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What can I do from the list?",
+     "a": "Preview a rule, or Remove it."
+    },
+    {
+     "q": "What happens after I remove a rule?",
+     "a": "That type plays the person's own general sound again."
+    },
+    {
+     "q": "Which rule wins, role or every role?",
+     "a": "A rule for a role wins over the rule for every role."
+    }
+   ]
+  }
+ },
+ "clients": {
+  "_module": {
+   "sections": [
+    {
+     "h2": "Client organizations in one place",
+     "body": [
+      "The Clients module is where client organizations are listed and read. The Clients topic describes them as client organizations with their applications, support plans, tickets and activity. New client creates one, and Edit client changes the name, plan, hours, escalation and instructions where you may.",
+      "If your account belongs to more than one organization, Your organizations lets you choose which one to view, and All organizations returns you to the list."
+     ]
+    },
+    {
+     "h2": "Reading a client",
+     "body": [
+      "Headline numbers gives the counts: applications, open, resolved and total tickets, requests and chats, each counted through your own access. Client sections lists the parts of a client you may open: Overview, Support & SLA, Tickets, Requests, Chats, History and Activity.",
+      "Overview holds the Profile, Contacts and Documents. Support & SLA holds the Support plan, Escalation rules, Custom instructions and Effective SLA. The other sections, Tickets, Requests, Chats & communication and Full history, list the client's records."
+     ]
+    },
+    {
+     "h2": "Finding records",
+     "body": [
+      "Search and filters lets you search by number, title or words and narrow lists with Filters. Applied filters show as chips and Clear filters removes them all.",
+      "Which sections you see depends on your access, and the tour notes that you can open another section and take the tour again to hear about it."
+     ]
+    }
+   ]
+  },
+  "clients": {
+   "sections": [
+    {
+     "h2": "The client directory",
+     "body": [
+      "The Clients topic describes the module as client organizations with their applications, support plans, tickets and activity. It is the entry point from which you reach everything else about a client.",
+      "If your account belongs to more than one organization, Your organizations lets you choose which one to view, and All organizations goes back to the list of your organizations."
+     ]
+    },
+    {
+     "h2": "Where to go next",
+     "body": [
+      "To add a client, use New client. To change one, use Edit client. The Headline numbers topic gives the counts at the top of a client, and Client sections explains the sections you can open.",
+      "The client record keeps its applications, support plan, tickets and activity together, so you can read them in one place instead of in separate lists."
+     ]
+    },
+    {
+     "h2": "What to know",
+     "body": [
+      "What you see depends on your access. The module counts and sections are based on what you may open, so two people can see different parts of the same client.",
+      "Records such as Tickets, Requests and Chats & communication each have their own topic and list the client's items."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does a client contain?",
+     "a": "Client organizations with their applications, support plans, tickets and activity."
+    },
+    {
+     "q": "What if my account belongs to several organizations?",
+     "a": "Your organizations lets you choose which one to view."
+    },
+    {
+     "q": "How do I go back to my list of organizations?",
+     "a": "Use All organizations."
+    }
+   ]
+  },
+  "new-client": {
+   "sections": [
+    {
+     "h2": "Creating a client",
+     "body": [
+      "New client creates a client organization. After creating it, you link the applications it owns so tickets and chats are grouped under it.",
+      "The grouping is the reason for linking. Without applications linked to the client, there is nothing to group its tickets and chats under."
+     ]
+    },
+    {
+     "h2": "Linking applications",
+     "body": [
+      "The Applications element shows the applications this client owns. Manage applications changes which are linked, so you can adjust the link later.",
+      "Once applications are linked, records for them appear under the client in Tickets and Chats & communication."
+     ]
+    },
+    {
+     "h2": "After creation",
+     "body": [
+      "Further details are set in Edit client, which changes the client's name, plan, hours, escalation and instructions where you may. The Profile topic lists items such as client code, legal name, industry, website, time zone and dedicated team.",
+      "Only what your access allows is available to you."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What do I do after creating a client?",
+     "a": "Link the applications it owns so tickets and chats are grouped under it."
+    },
+    {
+     "q": "How do I change which applications are linked?",
+     "a": "Use Manage applications."
+    },
+    {
+     "q": "Where do I change the plan later?",
+     "a": "In Edit client, where you may."
+    }
+   ]
+  },
+  "edit-client": {
+   "sections": [
+    {
+     "h2": "What you can change",
+     "body": [
+      "Edit client lets you change the client's name, plan, hours, escalation and instructions where you may. Not everyone has all of these, so the options follow your access.",
+      "The client element shows the code, support plan and active state, then the name and legal name."
+     ]
+    },
+    {
+     "h2": "How the fields relate to other topics",
+     "body": [
+      "Plan is explained in Support plan, hours in Business hours, which gives the time zone and weekly opening hours that SLA clocks count inside, escalation in Escalation rules, and instructions in Custom instructions.",
+      "Editing in one place therefore updates what is shown in those sections."
+     ]
+    },
+    {
+     "h2": "Before you edit",
+     "body": [
+      "Because changes happen where you may, you might see only some of the fields. If something is missing, it is outside your access.",
+      "To add the applications a client owns, use Manage applications from the Applications element."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What can be changed in Edit client?",
+     "a": "The client's name, plan, hours, escalation and instructions where you may."
+    },
+    {
+     "q": "Do SLA clocks use business hours?",
+     "a": "Yes. The client's time zone and weekly opening hours are used, and SLA clocks count inside them."
+    },
+    {
+     "q": "Can everyone change every field?",
+     "a": "Only where you may."
+    }
+   ]
+  },
+  "headline-numbers": {
+   "sections": [
+    {
+     "h2": "The counts at the top",
+     "body": [
+      "Headline numbers shows applications, open, resolved and total tickets, requests and chats. They give a quick read of the size and state of a client.",
+      "Each figure is counted through your own access, so it reflects what you can see."
+     ]
+    },
+    {
+     "h2": "Reading them with the sections",
+     "body": [
+      "The numbers summarise records you can open in Tickets, Requests and Chats & communication. The counts in the header match the lists in those sections.",
+      "Applications relates to the applications linked in New client and managed with Manage applications."
+     ]
+    },
+    {
+     "h2": "Access matters",
+     "body": [
+      "Because the counts follow your access, another person may see different numbers for the same client. Do not treat them as a company-wide total.",
+      "If a number seems low, check which sections you may open in Client sections."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What do Headline numbers show?",
+     "a": "Applications, open, resolved and total tickets, requests and chats."
+    },
+    {
+     "q": "Why might my numbers differ from a colleague's?",
+     "a": "Each is counted through your own access."
+    },
+    {
+     "q": "Where do I see the underlying records?",
+     "a": "In the Tickets, Requests and Chats & communication sections."
+    }
+   ]
+  },
+  "client-sections": {
+   "sections": [
+    {
+     "h2": "The sections of a client",
+     "body": [
+      "A client is divided into Overview, Support & SLA, Tickets, Requests, Chats, History and Activity. You see the ones you may open.",
+      "Each is covered by its own topic, so you can learn them one at a time."
+     ]
+    },
+    {
+     "h2": "What each group contains",
+     "body": [
+      "Overview includes Profile, Contacts and Documents. Support & SLA includes Support plan, Escalation rules, Custom instructions and Effective SLA. Tickets, Requests and Chats hold lists of records, and History is described in Full history.",
+      "Activity lists tickets raised and moved, chats and documents of this client, newest first, and Load older shows more."
+     ]
+    },
+    {
+     "h2": "Taking the tour",
+     "body": [
+      "The tour introduces a section as you open it. Open another section and take the tour again to hear about it.",
+      "Since sections depend on access, you may see fewer than are listed here."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Which sections does a client have?",
+     "a": "Overview, Support & SLA, Tickets, Requests, Chats, History and Activity, the ones you may open."
+    },
+    {
+     "q": "How do I hear about another section in the tour?",
+     "a": "Open another section and take the tour again."
+    },
+    {
+     "q": "What does Activity show?",
+     "a": "Tickets raised and moved, chats and documents of this client, newest first, with Load older to show more."
+    }
+   ]
+  },
+  "profile": {
+   "sections": [
+    {
+     "h2": "Identity details",
+     "body": [
+      "Profile lists the client code, legal name, industry, website, time zone, dedicated team and when the client was created. It is the basic identity record of a client.",
+      "It sits in the Overview section, together with Contacts and Documents."
+     ]
+    },
+    {
+     "h2": "How the fields are used elsewhere",
+     "body": [
+      "The time zone connects to Business hours, where the client's time zone and weekly opening hours are shown and SLA clocks count inside them.",
+      "The code appears with the support plan and active state in the client header, followed by the name and legal name."
+     ]
+    },
+    {
+     "h2": "Changing the details",
+     "body": [
+      "To change the name, use Edit client, where you may. The topic lists the information shown but does not say that every field can be edited, so rely on what your access offers.",
+      "The creation date is a record of when the client was created."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does Profile include?",
+     "a": "Client code, legal name, industry, website, time zone, dedicated team and when the client was created."
+    },
+    {
+     "q": "Where is the profile found?",
+     "a": "The Overview section holds Profile, with Contacts and Documents."
+    },
+    {
+     "q": "Which topic explains the weekly hours?",
+     "a": "Business hours, covering time zone and weekly opening hours."
+    }
+   ]
+  },
+  "contacts": {
+   "sections": [
+    {
+     "h2": "The people at the client",
+     "body": [
+      "Contacts lists the people at the client. It is the place to find who belongs to the client organization.",
+      "The list can show inactive ones as well, when you choose to."
+     ]
+    },
+    {
+     "h2": "What you can do",
+     "body": [
+      "Where you may, you can add, edit or deactivate a contact, and show the inactive ones.",
+      "Deactivating a contact is offered, which is different from removing one. Inactive contacts stay available through the option to show them."
+     ]
+    },
+    {
+     "h2": "Next to other Overview topics",
+     "body": [
+      "Contacts sits in the Overview section along with Profile and Documents.",
+      "Which actions you see depends on your access, as with the rest of the Clients module."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I deactivate a contact?",
+     "a": "Yes, where you may."
+    },
+    {
+     "q": "Can I see inactive contacts?",
+     "a": "Yes. You can show the inactive ones, where you may."
+    },
+    {
+     "q": "What can I do with a contact?",
+     "a": "Add, edit or deactivate one, where you may."
+    }
+   ]
+  },
+  "documents": {
+   "sections": [
+    {
+     "h2": "Agreements and other documents",
+     "body": [
+      "Documents holds agreements and other documents of the client. Each shows its kind, dates and whether the client can see it.",
+      "The visibility marker tells you which documents the client can see, which is useful before you mention them."
+     ]
+    },
+    {
+     "h2": "Managing documents",
+     "body": [
+      "Where you may, you can add, edit or remove a document. Without that access you read the list only.",
+      "Documents of this client also appear in Activity, newest first."
+     ]
+    },
+    {
+     "h2": "Where it sits",
+     "body": [
+      "Documents is part of Overview along with Profile and Contacts.",
+      "Support plan information is kept in Support & SLA, so use that section for plan details."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does a document show?",
+     "a": "Its kind, dates and whether the client can see it."
+    },
+    {
+     "q": "Can I remove a document?",
+     "a": "Yes, where you may."
+    },
+    {
+     "q": "Which section holds Documents?",
+     "a": "Overview."
+    }
+   ]
+  },
+  "support-plan": {
+   "sections": [
+    {
+     "h2": "What the plan covers",
+     "body": [
+      "Support plan shows the plan and what it entitles the client to. It sits in the Support & SLA section.",
+      "The plan is also part of the header, which shows the code, support plan and active state."
+     ]
+    },
+    {
+     "h2": "What is enforced",
+     "body": [
+      "Monthly ticket limits and channels are enforced for customers. The rest is recorded for reference.",
+      "That distinction matters: only the limits and channels act as rules, and other entitlements are information."
+     ]
+    },
+    {
+     "h2": "Where to go from here",
+     "body": [
+      "To change the plan, use Edit client. To see the response and resolution targets, read Effective SLA.",
+      "Escalation rules cover who is notified, and Custom instructions hold handling notes."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is enforced for customers?",
+     "a": "Monthly ticket limits and channels."
+    },
+    {
+     "q": "What happens to other plan details?",
+     "a": "They are recorded for reference."
+    },
+    {
+     "q": "How do I change the plan?",
+     "a": "Through Edit client, where you may."
+    }
+   ]
+  },
+  "escalation-rules": {
+   "sections": [
+    {
+     "h2": "Who is notified and when",
+     "body": [
+      "Escalation rules set who is notified at what share of the resolution target. They let the right people hear about a ticket as time runs down.",
+      "They are found in the Support & SLA section."
+     ]
+    },
+    {
+     "h2": "The default",
+     "body": [
+      "With none, the SLA policy's default ladder applies. A client without its own rules is therefore not left without escalation.",
+      "Adding rules replaces reliance on that default for this client."
+     ]
+    },
+    {
+     "h2": "Related topics",
+     "body": [
+      "Effective SLA shows the escalation steps that apply along with the response and resolution targets. Edit client lets you change escalation where you may.",
+      "Support plan and Custom instructions are the other Support & SLA topics."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What do escalation rules define?",
+     "a": "Who is notified at what share of the resolution target."
+    },
+    {
+     "q": "What if a client has no rules?",
+     "a": "The SLA policy's default ladder applies."
+    },
+    {
+     "q": "Where can I see what actually applies?",
+     "a": "In Effective SLA."
+    }
+   ]
+  },
+  "custom-instructions": {
+   "sections": [
+    {
+     "h2": "Notes for agents",
+     "body": [
+      "Custom instructions are special handling notes agents should read before working on this client's tickets. They carry client-specific guidance.",
+      "They are found in the Support & SLA section."
+     ]
+    },
+    {
+     "h2": "When to read them",
+     "body": [
+      "Read them before you work on this client's tickets. The text tells agents to read them first.",
+      "They apply to the client as a whole, so they are not tied to one ticket."
+     ]
+    },
+    {
+     "h2": "Editing",
+     "body": [
+      "Instructions can be changed in Edit client, where you may.",
+      "For targets and notification steps, see Effective SLA and Escalation rules."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Who should read the instructions?",
+     "a": "Agents, before working on this client's tickets."
+    },
+    {
+     "q": "Where are they changed?",
+     "a": "In Edit client, where you may."
+    },
+    {
+     "q": "What are they?",
+     "a": "Special handling notes for this client."
+    }
+   ]
+  },
+  "effective-sla": {
+   "sections": [
+    {
+     "h2": "The targets that apply",
+     "body": [
+      "Effective SLA shows the response and resolution targets that actually apply to this client, by priority. It is the resulting picture, not only a setting.",
+      "It also shows the calendar and escalation steps and any application-specific policies."
+     ]
+    },
+    {
+     "h2": "How it combines other settings",
+     "body": [
+      "Escalation rules affect the steps shown, and with none, the SLA policy's default ladder applies. Business hours give the weekly opening hours that SLA clocks count inside.",
+      "Application-specific policies appear where they exist."
+     ]
+    },
+    {
+     "h2": "Reading it",
+     "body": [
+      "Use it to confirm what a client is held to, instead of looking through each setting separately.",
+      "It belongs to Support & SLA, along with Support plan and Custom instructions."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does Effective SLA show?",
+     "a": "Response and resolution targets by priority, with the calendar and escalation steps and any application-specific policies."
+    },
+    {
+     "q": "Why is it called effective?",
+     "a": "It shows the targets that actually apply to this client."
+    },
+    {
+     "q": "Do SLA clocks use business hours?",
+     "a": "SLA clocks count inside the client's weekly opening hours."
+    }
+   ]
+  },
+  "full-history": {
+   "sections": [
+    {
+     "h2": "Everything in one timeline",
+     "body": [
+      "Full history shows tickets, chats and other records of this client together, newest first. It joins records that otherwise sit in separate sections.",
+      "That is useful when you want the sequence of what happened."
+     ]
+    },
+    {
+     "h2": "Loading more",
+     "body": [
+      "Load older entries at the bottom to read further back.",
+      "The list begins with the newest entries."
+     ]
+    },
+    {
+     "h2": "How it differs from other sections",
+     "body": [
+      "Tickets, Requests and Chats & communication each list one kind of record. Full history combines them. Activity is a related view of tickets raised and moved, chats and documents.",
+      "Use Search and filters to narrow a list."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "In what order are entries shown?",
+     "a": "Newest first."
+    },
+    {
+     "q": "How do I see older entries?",
+     "a": "Load older entries at the bottom."
+    },
+    {
+     "q": "What does it include?",
+     "a": "Tickets, chats and other records of this client together."
+    }
+   ]
+  },
+  "search-and-filters": {
+   "sections": [
+    {
+     "h2": "Finding records",
+     "body": [
+      "You can search by number, title or words. This works in the lists of a client such as Tickets.",
+      "Typing a number or a few words is enough to narrow the list."
+     ]
+    },
+    {
+     "h2": "Filters and chips",
+     "body": [
+      "Narrow the list with Filters. Applied filters show as chips, so you can see what is limiting the list.",
+      "Clear filters removes them all."
+     ]
+    },
+    {
+     "h2": "Where it applies",
+     "body": [
+      "The lists in Tickets, Requests and Chats & communication are the places to use it.",
+      "If a list looks short, check for chips first."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What can I search by?",
+     "a": "Number, title or words."
+    },
+    {
+     "q": "How do I remove filters?",
+     "a": "Use Clear filters."
+    },
+    {
+     "q": "How do I see which filters are active?",
+     "a": "Applied filters show as chips."
+    }
+   ]
+  },
+  "tickets": {
+   "sections": [
+    {
+     "h2": "Tickets of this client",
+     "body": [
+      "Each row is a ticket of this client, showing number, title, status, priority and application.",
+      "This is the Tickets section of a client."
+     ]
+    },
+    {
+     "h2": "Opening tickets",
+     "body": [
+      "Click a row to open it. View all in Tickets opens the same list in Tickets.",
+      "Use Search and filters to narrow it."
+     ]
+    },
+    {
+     "h2": "Counts",
+     "body": [
+      "The open, resolved and total ticket counts in Headline numbers match this list, counted through your access.",
+      "Requests and Chats & communication have their own lists."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does a ticket row show?",
+     "a": "Number, title, status, priority and application."
+    },
+    {
+     "q": "How do I open a ticket?",
+     "a": "Click a row."
+    },
+    {
+     "q": "What does View all in Tickets do?",
+     "a": "It opens the same list in Tickets."
+    }
+   ]
+  },
+  "requests": {
+   "sections": [
+    {
+     "h2": "Things the client asked for",
+     "body": [
+      "Each row is something this client asked for: its number, title, application and where it stands.",
+      "This is the Requests section."
+     ]
+    },
+    {
+     "h2": "Opening one",
+     "body": [
+      "Click a row to open it.",
+      "Use Search and filters to find a specific one."
+     ]
+    },
+    {
+     "h2": "Nearby topics",
+     "body": [
+      "Requests is counted in Headline numbers. Tickets and Chats & communication are the other record lists.",
+      "Full history combines them."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does a request row show?",
+     "a": "Its number, title, application and where it stands."
+    },
+    {
+     "q": "How do I open a request?",
+     "a": "Click a row."
+    },
+    {
+     "q": "Where are requests counted?",
+     "a": "In Headline numbers."
+    }
+   ]
+  },
+  "chats-and-communication": {
+   "sections": [
+    {
+     "h2": "Chats of this client",
+     "body": [
+      "Each row is a chat of this client: who it was with, the application, its state and when it started.",
+      "This is the Chats section."
+     ]
+    },
+    {
+     "h2": "Reading a conversation",
+     "body": [
+      "Click a row to read the conversation.",
+      "Use Search and filters to narrow the list."
+     ]
+    },
+    {
+     "h2": "Related",
+     "body": [
+      "Chats are counted in Headline numbers and appear in Full history and Activity.",
+      "Tickets and Requests are the other lists."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does a chat row show?",
+     "a": "Who it was with, the application, its state and when it started."
+    },
+    {
+     "q": "How do I read a chat?",
+     "a": "Click a row."
+    },
+    {
+     "q": "Where else do chats appear?",
+     "a": "In Full history and Activity."
+    }
+   ]
+  }
+ },
+ "release-notes": {
+  "_module": {
+   "sections": [
+    {
+     "h2": "Releases from draft to reader",
+     "body": [
+      "The Release notes module covers writing, publishing and reading release notes. Readers use Releases, A release and The release. Staff use New release note, Status and filters, and Release actions.",
+      "Releases groups notes by month and marks new ones until you open them, with the sidebar badge counting them."
+     ]
+    },
+    {
+     "h2": "Writing a release",
+     "body": [
+      "New release note describes a release by version, what shipped and who should read it. Version and application, Changes in this release (editor) and Save and publish cover the editor.",
+      "Save draft keeps your work. Publish notifies the audience and locks the release, after which it can only be archived."
+     ]
+    },
+    {
+     "h2": "Reading and managing",
+     "body": [
+      "In the reader, Changes in this release (release view) lists every feature, improvement, bug fix and known limitation, with links to the ticket or article behind it.",
+      "Release actions let staff edit a draft, publish it, archive or unarchive it, or create a new version of a published release. Version history shows the release this one replaced or the newer release that superseded it."
+     ]
+    }
+   ]
+  },
+  "new-release-note": {
+   "sections": [
+    {
+     "h2": "Starting a release note",
+     "body": [
+      "New release note is where you describe a release: its version, what shipped and who should read it. It starts the release in the editor.",
+      "Save a draft first, so your work is kept before you decide to publish."
+     ]
+    },
+    {
+     "h2": "The parts of the editor",
+     "body": [
+      "Version and application sets which release this is. Changes in this release (editor) lists each feature, improvement, bug fix and known limitation. Audience is Internal (staff only), every client, or selected clients only.",
+      "For a selected-clients release, tick the organizations that can read it in Client organizations."
+     ]
+    },
+    {
+     "h2": "Finishing",
+     "body": [
+      "Save and publish explains the two ways to end: Save draft keeps your work, and Publish notifies the audience.",
+      "Publishing locks the release, so check it first."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Should I save a draft first?",
+     "a": "Yes. The text says to save a draft first."
+    },
+    {
+     "q": "Who decides who reads a release?",
+     "a": "You do, through the audience."
+    },
+    {
+     "q": "What does a release note describe?",
+     "a": "Its version, what shipped and who should read it."
+    }
+   ]
+  },
+  "status-and-filters": {
+   "sections": [
+    {
+     "h2": "Staff views",
+     "body": [
+      "Staff can show only published releases, drafts or archived ones. This separates finished notes from work in progress.",
+      "It is a staff capability."
+     ]
+    },
+    {
+     "h2": "Narrowing further",
+     "body": [
+      "Open Filters to narrow by application, audience or date. Applied filters show as chips.",
+      "Pages let you move between pages of releases."
+     ]
+    },
+    {
+     "h2": "Where it fits",
+     "body": [
+      "The list is Releases, grouped by month. Release actions include archive and unarchive, which move a release between these states.",
+      "New release note creates drafts."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What statuses can staff show?",
+     "a": "Published, drafts or archived."
+    },
+    {
+     "q": "What can I filter by?",
+     "a": "Application, audience or date."
+    },
+    {
+     "q": "How do I see applied filters?",
+     "a": "They show as chips."
+    }
+   ]
+  },
+  "releases": {
+   "sections": [
+    {
+     "h2": "The list of releases",
+     "body": [
+      "Releases are grouped by month, so you can scan what shipped over time.",
+      "Each entry is a card as described in A release."
+     ]
+    },
+    {
+     "h2": "Spotting new ones",
+     "body": [
+      "New ones are marked until you open them. The sidebar badge counts them.",
+      "Opening one clears its mark."
+     ]
+    },
+    {
+     "h2": "Finding and moving",
+     "body": [
+      "Use Status and filters to narrow the list and Pages to move between pages.",
+      "Open an entry to see The release."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How are releases grouped?",
+     "a": "By month."
+    },
+    {
+     "q": "How do I know which are new?",
+     "a": "They are marked until you open them, and the sidebar badge counts them."
+    },
+    {
+     "q": "How do I move between pages?",
+     "a": "Use Pages."
+    }
+   ]
+  },
+  "a-release": {
+   "sections": [
+    {
+     "h2": "The entry in the list",
+     "body": [
+      "A release entry shows the version, title and summary. It is a short preview.",
+      "It sits in Releases."
+     ]
+    },
+    {
+     "h2": "Opening it",
+     "body": [
+      "Open it for the full list of changes.",
+      "The full view is described in The release and Changes in this release (release view)."
+     ]
+    },
+    {
+     "h2": "Reading tips",
+     "body": [
+      "Use the version to identify it and Version history to find what it replaced.",
+      "Marks show new releases until opened."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does a release entry show?",
+     "a": "The version, title and summary."
+    },
+    {
+     "q": "How do I see all the changes?",
+     "a": "Open it."
+    },
+    {
+     "q": "Where do the details appear?",
+     "a": "In The release."
+    }
+   ]
+  },
+  "the-release": {
+   "sections": [
+    {
+     "h2": "The header",
+     "body": [
+      "The release view shows its version, status and audience, the title, application, when it was released and by whom, then the summary.",
+      "This gives context before reading changes."
+     ]
+    },
+    {
+     "h2": "What follows",
+     "body": [
+      "Changes in this release (release view) lists the changes. Release actions are available to staff.",
+      "Version history shows replaced or superseding releases."
+     ]
+    },
+    {
+     "h2": "Audience",
+     "body": [
+      "Audience is Internal (staff only), every client, or selected clients only.",
+      "This shows who the release is for."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does the header show?",
+     "a": "Version, status and audience, title, application, release time and author, then the summary."
+    },
+    {
+     "q": "What are the audiences?",
+     "a": "Internal (staff only), every client, or selected clients only."
+    },
+    {
+     "q": "Where is the list of changes?",
+     "a": "Changes in this release (release view)."
+    }
+   ]
+  },
+  "release-actions": {
+   "sections": [
+    {
+     "h2": "What staff can do",
+     "body": [
+      "Release actions let you edit a draft, publish it to its audience, archive or unarchive it, or create a new version of a published release.",
+      "Each action depends on the status."
+     ]
+    },
+    {
+     "h2": "Rules around them",
+     "body": [
+      "Publish notifies the audience and locks the release. After that it can only be archived.",
+      "To change a published release, create a new version."
+     ]
+    },
+    {
+     "h2": "Related",
+     "body": [
+      "Version history links a release with the one it replaced or the newer one that superseded it.",
+      "Status and filters lets staff view archived ones."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I edit a published release?",
+     "a": "After publishing it can only be archived. Create a new version instead."
+    },
+    {
+     "q": "What can I do with a draft?",
+     "a": "Edit it or publish it."
+    },
+    {
+     "q": "Can archived ones be restored?",
+     "a": "Yes, unarchive."
+    }
+   ]
+  },
+  "changes-in-this-release-release-view": {
+   "sections": [
+    {
+     "h2": "What is listed",
+     "body": [
+      "Every feature, improvement, bug fix and known limitation is listed.",
+      "This is the detail of a release."
+     ]
+    },
+    {
+     "h2": "Links",
+     "body": [
+      "Entries link to the ticket or article behind it.",
+      "Use them to read more."
+     ]
+    },
+    {
+     "h2": "Source",
+     "body": [
+      "The list is written in Changes in this release (editor).",
+      "The header is in The release."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What types of change are listed?",
+     "a": "Features, improvements, bug fixes and known limitations."
+    },
+    {
+     "q": "Can I see the source of a change?",
+     "a": "Yes, via the link to the ticket or article."
+    },
+    {
+     "q": "Where is this written?",
+     "a": "In the editor."
+    }
+   ]
+  },
+  "version-and-application": {
+   "sections": [
+    {
+     "h2": "Identifying a release",
+     "body": [
+      "A version can be published once per application.",
+      "This prevents duplicates."
+     ]
+    },
+    {
+     "h2": "Covering all applications",
+     "body": [
+      "Leave the application empty for a release that covers all of them.",
+      "Otherwise choose one."
+     ]
+    },
+    {
+     "h2": "Related",
+     "body": [
+      "The release view shows version and application. Version history links related releases.",
+      "Create a new version through Release actions."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I publish the same version twice?",
+     "a": "Not for the same application."
+    },
+    {
+     "q": "How do I cover all applications?",
+     "a": "Leave the application empty."
+    },
+    {
+     "q": "Where do I set it?",
+     "a": "In the editor."
+    }
+   ]
+  },
+  "changes-in-this-release-editor": {
+   "sections": [
+    {
+     "h2": "Listing changes",
+     "body": [
+      "List each feature, improvement, bug fix and known limitation.",
+      "These appear in the release view."
+     ]
+    },
+    {
+     "h2": "Linking",
+     "body": [
+      "Link the ticket or article behind it.",
+      "Readers follow these links."
+     ]
+    },
+    {
+     "h2": "Next steps",
+     "body": [
+      "Save draft keeps your work and Publish notifies.",
+      "See Save and publish."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What do I list?",
+     "a": "Features, improvements, bug fixes and known limitations."
+    },
+    {
+     "q": "What do I link?",
+     "a": "The ticket or article behind each."
+    },
+    {
+     "q": "Where do readers see it?",
+     "a": "In the release view."
+    }
+   ]
+  },
+  "save-and-publish": {
+   "sections": [
+    {
+     "h2": "Two buttons",
+     "body": [
+      "Save draft keeps your work. Publish notifies the audience.",
+      "Choose based on readiness."
+     ]
+    },
+    {
+     "h2": "Locking",
+     "body": [
+      "Publish locks the release. After that it can only be archived.",
+      "Check carefully first."
+     ]
+    },
+    {
+     "h2": "Related",
+     "body": [
+      "Release actions describe archive and new versions.",
+      "New release note says to save a draft first."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does Save draft do?",
+     "a": "It keeps your work."
+    },
+    {
+     "q": "What does Publish do?",
+     "a": "Notifies the audience and locks the release."
+    },
+    {
+     "q": "Can I edit after publishing?",
+     "a": "No, it can only be archived."
+    }
+   ]
+  }
+ }
+}

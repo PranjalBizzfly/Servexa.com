@@ -1,0 +1,1407 @@
+{
+ "email-delivery": {
+  "_module": {
+   "sections": [
+    {
+     "h2": "What the Email delivery module covers",
+     "body": [
+      "Email delivery is where you control how Servexa sends email. It brings together the SMTP accounts that outgoing mail goes through, the failover policy that decides what happens when an account fails, the sender customers see on support email, and the monitoring and history that show what actually happened. Up to four SMTP accounts can be used, in order, and if one fails the next takes over.",
+      "The page opens with Status at a glance, a quick read on how many accounts are enabled, whether the Primary connects, the last delivery and failure, and whether failover is protecting you."
+     ]
+    },
+    {
+     "h2": "Accounts and sending",
+     "body": [
+      "Add account is how you register an SMTP account, and Your accounts lists each one with its priority, health and recent test, delivery and failure times. Test and manage an account holds the actions for each, including Test connection, Edit, Send test email, Enable or Disable, Move up or down, and Delete. If only one account is enabled, Failover needs a second account appears, because nothing can take over when it is down. How sending works explains the rules in short, and Send a test email checks the whole chain.",
+      "Support team sender is separate from the accounts: it sets the From address customers see on support email."
+     ]
+    },
+    {
+     "h2": "Policy, monitoring and history",
+     "body": [
+      "Failover policy, Timeouts, health and cooldown, Server environment as a last resort and Save policy make up the rules for moving between accounts. Changing them needs the Manage SMTP failover permission.",
+      "To see results, Emails, delivered, failed, uncertain gives the counts for a period you choose, Attempts per account shows how each account performed, and Configuration history with The events records changes, tests and failover events, including who did each one."
+     ]
+    }
+   ]
+  },
+  "status-at-a-glance": {
+   "sections": [
+    {
+     "h2": "What the summary tells you",
+     "body": [
+      "Status at a glance is the first thing on the Email delivery page. It condenses the health of your outgoing email into a few facts so you do not have to open each account to know where things stand. It shows how many accounts are enabled, whether the Primary connects, the last delivery and the last failure, and whether failover is protecting you.",
+      "Read together, these tell you whether email is flowing now, when it last went wrong, and whether a backup would take over if the Primary stopped working."
+     ]
+    },
+    {
+     "h2": "Where it sits in the module",
+     "body": [
+      "The summary answers the quick questions; the detail lives below it. Your accounts shows each account on its own with priority, health and last test, delivery and failure times, while Emails, delivered, failed, uncertain gives counts for a chosen period.",
+      "The failover part of the summary connects to Failover needs a second account. That notice appears while only one account is enabled, since nothing can take over when it is down."
+     ]
+    },
+    {
+     "h2": "What to know before relying on it",
+     "body": [
+      "Treat the summary as a starting point. If the last failure is recent or the Primary does not connect, open the account in Your accounts and use Test connection from Test and manage an account to look closer.",
+      "Configuration history can then show what changed and when, which helps explain a change in the summary."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does Status at a glance show?",
+     "a": "How many accounts are enabled, whether the Primary connects, the last delivery and failure, and whether failover is protecting you."
+    },
+    {
+     "q": "Where do I see more detail on each account?",
+     "a": "In Your accounts, which lists each account with its priority, whether it is on, its health, and when it was last tested, last delivered and last failed."
+    }
+   ]
+  },
+  "add-account": {
+   "sections": [
+    {
+     "h2": "Adding an SMTP account",
+     "body": [
+      "Add account is how you give Servexa another SMTP account to send through. You fill in the host, port, security, login, sender address and name. These are the details of the mail server the account belongs to, plus how the email will appear to recipients.",
+      "The password is stored encrypted and never shown again. Keep the original somewhere safe, because Servexa will not display it back to you after saving."
+     ]
+    },
+    {
+     "h2": "Where the account goes next",
+     "body": [
+      "Once added, the account appears in Your accounts with a priority. The module allows up to four accounts, used in order, and the Sending order slots show where an empty one can be filled with Add. If you already have one account, adding a second removes the reason for the notice described in Failover needs a second account.",
+      "You can then adjust its position using Move up or down from Test and manage an account."
+     ]
+    },
+    {
+     "h2": "Check it before you rely on it",
+     "body": [
+      "After adding an account, use Test connection to confirm the login works, and Send a test email to see an email travel through the accounts in order. Both are described in their own topics.",
+      "Remember that the account is only one part of the setup. How sending works and Failover policy explain what happens when more than one account is enabled."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What details do I enter for an account?",
+     "a": "Host, port, security, login, sender address and name."
+    },
+    {
+     "q": "Can I see the password again after saving?",
+     "a": "No. The password is stored encrypted and never shown again."
+    },
+    {
+     "q": "How many accounts can I have?",
+     "a": "Up to four SMTP accounts, used in order."
+    }
+   ]
+  },
+  "failover-needs-a-second-account": {
+   "sections": [
+    {
+     "h2": "Why this notice appears",
+     "body": [
+      "The notice Failover needs a second account appears while only one account is enabled. The reason is simple: with one account, nothing can take over when it is down. Failover is the idea that a second account carries on if the first fails, so it only works once there is a second enabled account to hand over to.",
+      "The notice is a prompt to act rather than an error. It tells you that your current setup has no backup."
+     ]
+    },
+    {
+     "h2": "How to make it go away",
+     "body": [
+      "Use Add account to register a further SMTP account. If you already have a second account that is switched off, Enable or Disable in Test and manage an account is where you turn it on.",
+      "Your accounts and Status at a glance both show how many accounts are enabled, so you can see the effect straight away."
+     ]
+    },
+    {
+     "h2": "What to know about the order",
+     "body": [
+      "Accounts are used in order, and Sending order shows the four slots. Fail over to the next account controls whether the next account is used at all: when it is off, only the highest-priority enabled account is used.",
+      "So having two accounts is the first step, and the setting being on is the second. See Failover policy for when a failure actually moves to the next account."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "When does the notice appear?",
+     "a": "While only one account is enabled, because nothing can take over when it is down."
+    },
+    {
+     "q": "What happens if Fail over to the next account is off?",
+     "a": "Only the highest-priority enabled account is used."
+    }
+   ]
+  },
+  "your-accounts": {
+   "sections": [
+    {
+     "h2": "The account list",
+     "body": [
+      "Your accounts is the list of every SMTP account you have set up. For each one it shows its priority, whether it is on, its health, and when it was last tested, last delivered and last failed.",
+      "This lets you compare accounts side by side. An account that is on but has a recent failure stands out from one that has delivered recently."
+     ]
+    },
+    {
+     "h2": "How it relates to other topics",
+     "body": [
+      "Priority matters because accounts are tried in order, as How sending works describes. Use Move up or down in Test and manage an account to change that order, and Enable or Disable to take an account in or out of use.",
+      "Status at a glance summarizes the same information in a few facts, and Attempts per account shows how each account has been used over a period."
+     ]
+    },
+    {
+     "h2": "What to check here",
+     "body": [
+      "Look at the health and the last tested, last delivered and last failed times to decide if an account needs attention. If an account has not been tested for a while, run Test connection.",
+      "Health is also tied to the settings in Timeouts, health and cooldown, which set how many failures make an account unhealthy."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does each account row show?",
+     "a": "Its priority, whether it is on, its health, and when it was last tested, last delivered and last failed."
+    },
+    {
+     "q": "How do I change which account is tried first?",
+     "a": "Use Move up or down from the account's menu."
+    }
+   ]
+  },
+  "test-and-manage-an-account": {
+   "sections": [
+    {
+     "h2": "Testing an account",
+     "body": [
+      "Test connection checks the login. It is the quickest way to find out whether an account's details still work, without waiting for a real email to fail.",
+      "This differs from Send test email in the account menu and from Send a test email on the page, which send an actual message."
+     ]
+    },
+    {
+     "h2": "The account menu",
+     "body": [
+      "The menu holds Edit, Send test email, Enable or Disable, Move up or down, and Delete. Edit changes the account's details, Enable or Disable switches it in or out of use, and Move up or down changes its priority in the order of sending.",
+      "Delete removes the account. Before deleting or disabling, check Status at a glance and Failover needs a second account so you know whether failover will still be protecting you."
+     ]
+    },
+    {
+     "h2": "Using it with the rest of the page",
+     "body": [
+      "Your accounts is where you open this menu, and Add account is where an account begins. Moving an account changes how How sending works applies, since accounts are tried in order.",
+      "Configuration history records changes and tests, so you can later see what was done and by whom."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does Test connection do?",
+     "a": "It checks the login."
+    },
+    {
+     "q": "What actions are in the account menu?",
+     "a": "Edit, Send test email, Enable or Disable, Move up or down, and Delete."
+    }
+   ]
+  },
+  "how-sending-works": {
+   "sections": [
+    {
+     "h2": "The rules in short",
+     "body": [
+      "How sending works is a panel you open to read the rules Servexa follows when it sends email. Three are stated: accounts are tried in order, a refused recipient is never retried elsewhere, and a message whose delivery is uncertain is never sent twice.",
+      "Knowing these rules helps you read the numbers and events elsewhere in the module."
+     ]
+    },
+    {
+     "h2": "Connecting the rules to the page",
+     "body": [
+      "Accounts are tried in the order set in Your accounts and changed with Move up or down. The refused-recipient rule means a recipient that was refused is not tried again through another account. The uncertain rule is the same one shown in Failover policy and counted in Emails, delivered, failed, uncertain.",
+      "Together these rules describe how Servexa behaves when an account cannot take a message."
+     ]
+    },
+    {
+     "h2": "Why it matters",
+     "body": [
+      "If you see an email recorded as uncertain, it will not be sent again; that is by design and not a fault in the page. For the exact condition under which a failure moves on, read Failover policy.",
+      "Send a test email lets you exercise the accounts in order."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "In what order are accounts tried?",
+     "a": "In order, by priority."
+    },
+    {
+     "q": "Will a refused recipient be retried on another account?",
+     "a": "No. A refused recipient is never retried elsewhere."
+    },
+    {
+     "q": "Can a message be sent twice?",
+     "a": "Not when its delivery is uncertain; such a message is never sent twice."
+    }
+   ]
+  },
+  "support-team-sender": {
+   "sections": [
+    {
+     "h2": "The address customers see",
+     "body": [
+      "Support team sender sets the From address customers see on support email. It is separate from the SMTP accounts, which handle the sending itself. This topic is about how the email appears to the person receiving it.",
+      "Open it to change the address, display name and Reply-To."
+     ]
+    },
+    {
+     "h2": "What you can do here",
+     "body": [
+      "You can send a test as the Support team, which lets you check how the sender looks before customers see it. You can also remove the saved sender.",
+      "Because it affects what customers see, review the address, display name and Reply-To after any change."
+     ]
+    },
+    {
+     "h2": "How it fits the module",
+     "body": [
+      "The sender does not replace Add account, where each account has its own sender address and name. It is the identity used for support email specifically. Send a test email checks outgoing email through the accounts in order, while this topic's own test sends as the Support team.",
+      "Configuration history can show when the sender was changed."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What can I change on the Support team sender?",
+     "a": "The address, display name and Reply-To."
+    },
+    {
+     "q": "Can I test it?",
+     "a": "Yes, you can send a test as the Support team."
+    },
+    {
+     "q": "Can I remove it?",
+     "a": "Yes, you can remove the saved sender."
+    }
+   ]
+  },
+  "send-a-test-email": {
+   "sections": [
+    {
+     "h2": "A test through the real path",
+     "body": [
+      "Send a test email sends one email through what outgoing email uses right now. That means the accounts in order, with failover. It is a test of the whole sending path, not of a single account.",
+      "Use it when you want proof that the current setup works end to end."
+     ]
+    },
+    {
+     "h2": "How it differs from other checks",
+     "body": [
+      "Test connection in Test and manage an account checks the login of one account. The account menu's Send test email is for that account. This page-level test follows the ordering described in How sending works and the rules in Failover policy.",
+      "If the first account is unavailable, the test can show failover in action, since it uses the accounts in order."
+     ]
+    },
+    {
+     "h2": "When to use it",
+     "body": [
+      "Run it after Add account, after reordering with Move up or down, or after changing the policy with Save policy. Then check Status at a glance and Configuration history to see the result.",
+      "The Support team sender has its own test for the From address customers see."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Which accounts does the test use?",
+     "a": "The accounts in order, with failover."
+    },
+    {
+     "q": "Is it a test of one account only?",
+     "a": "No. It goes through what outgoing email uses right now."
+    }
+   ]
+  },
+  "failover-policy": {
+   "sections": [
+    {
+     "h2": "When a failure moves on",
+     "body": [
+      "Failover policy states when an email moves to the next account. A failure moves on only when the message certainly was not accepted. That makes it safe to try again elsewhere, since nothing was delivered.",
+      "When acceptance is uncertain, the email is recorded as uncertain and never sent again."
+     ]
+    },
+    {
+     "h2": "Why the rule is cautious",
+     "body": [
+      "Resending an email whose delivery is unknown could mean the recipient gets it twice. The policy avoids that by not retrying. This is the same rule you see in How sending works, and uncertain emails are counted in Emails, delivered, failed, uncertain.",
+      "Fail over to the next account is the setting that turns moving between accounts on; when it is off, only the highest-priority enabled account is used."
+     ]
+    },
+    {
+     "h2": "Related settings",
+     "body": [
+      "Timeouts, health and cooldown covers the timings and thresholds that affect how accounts are judged. Server environment as a last resort adds an optional final attempt, and Save policy keeps your choices.",
+      "Failover needs a second account explains why you need more than one enabled account for any of this to help."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "When does an email move to the next account?",
+     "a": "Only when the message certainly was not accepted."
+    },
+    {
+     "q": "What happens if acceptance is uncertain?",
+     "a": "It is recorded as uncertain and never sent again."
+    }
+   ]
+  },
+  "timeouts-health-and-cooldown": {
+   "sections": [
+    {
+     "h2": "The settings in this group",
+     "body": [
+      "Timeouts, health and cooldown gathers the timing settings of the failover policy. They are connection and send timeouts, the time budget per email, how many failures make an account unhealthy, its cooldown, and how often accounts are checked.",
+      "The checks do not send an email, so they test the account without putting a message at risk."
+     ]
+    },
+    {
+     "h2": "How they shape behaviour",
+     "body": [
+      "Timeouts and the time budget limit how long Servexa works on an email. The failure count decides when an account is marked unhealthy, which you can see as health in Your accounts. The cooldown is the period tied to an unhealthy account.",
+      "These settings sit beside Failover policy, which says when a failure moves to the next account."
+     ]
+    },
+    {
+     "h2": "Before you change them",
+     "body": [
+      "Changes are saved with Save policy and need the Manage SMTP failover permission. Without it, the page is view-only.",
+      "Afterward, Configuration history lists the change, and Attempts per account shows how the accounts have performed."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do the account health checks send email?",
+     "a": "No. They check accounts without sending an email."
+    },
+    {
+     "q": "Where do I save changes to these settings?",
+     "a": "With Save policy, which needs the Manage SMTP failover permission."
+    }
+   ]
+  },
+  "server-environment-as-a-last-resort": {
+   "sections": [
+    {
+     "h2": "An extra final attempt",
+     "body": [
+      "Server environment as a last resort tells Servexa what to do after every account has failed. When on, it tries the server's own SMTP settings once. By default, it is off.",
+      "It is separate from the accounts you add with Add account. It uses the server's own settings rather than one of your four accounts."
+     ]
+    },
+    {
+     "h2": "How it relates to failover",
+     "body": [
+      "The option applies only after every account has failed, so it follows the rules in Failover policy and does not replace them. An uncertain email is still never sent again.",
+      "If you have only one enabled account, see Failover needs a second account, because a second account is the usual first step."
+     ]
+    },
+    {
+     "h2": "What to know",
+     "body": [
+      "Because it is off by default, nothing changes until you turn it on and use Save policy. Without the Manage SMTP failover permission, the page is view-only.",
+      "Use Send a test email and Configuration history to check what happens after a change."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is it on by default?",
+     "a": "No. It is off by default."
+    },
+    {
+     "q": "How many times does it try?",
+     "a": "Once, after every account has failed."
+    }
+   ]
+  },
+  "save-policy": {
+   "sections": [
+    {
+     "h2": "Saving the policy",
+     "body": [
+      "Save policy saves the failover policy: the choices in Failover policy, Timeouts, health and cooldown and Server environment as a last resort. Until you save, your changes are not applied.",
+      "Changing it needs the Manage SMTP failover permission."
+     ]
+    },
+    {
+     "h2": "View-only access",
+     "body": [
+      "Without that permission, the page is view-only. You can still read the accounts, the policy and the monitoring numbers, but you cannot change the policy.",
+      "If you cannot save, the permission is the first thing to check."
+     ]
+    },
+    {
+     "h2": "After saving",
+     "body": [
+      "Changes are recorded in Configuration history, where The events shows who made them. Passwords are never shown there.",
+      "Send a test email lets you confirm that the new policy behaves as expected."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What permission is needed to change the policy?",
+     "a": "The Manage SMTP failover permission."
+    },
+    {
+     "q": "What happens without it?",
+     "a": "The page is view-only."
+    }
+   ]
+  },
+  "emails-delivered-failed-uncertain": {
+   "sections": [
+    {
+     "h2": "The counts",
+     "body": [
+      "Emails, delivered, failed, uncertain gives counts for the period you choose in Period. They tell you how many emails were sent, how many were delivered, how many failed and how many were left uncertain.",
+      "Delivery monitoring is where these totals live, alongside the accounts they went through."
+     ]
+    },
+    {
+     "h2": "What delivered means",
+     "body": [
+      "Delivered means accepted by an SMTP server. It is not proof of inbox delivery, so a delivered email may still not be seen by the recipient. Keep that in mind when you read the numbers.",
+      "Uncertain emails are never resent, which matches the rule in Failover policy and How sending works."
+     ]
+    },
+    {
+     "h2": "Reading with other topics",
+     "body": [
+      "Attempts per account breaks the activity down by account, and Status at a glance shows the last delivery and last failure. If counts look wrong, Configuration history may show a change, test or failover event that explains them.",
+      "Use a longer or shorter Period to compare."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does delivered mean the email reached the inbox?",
+     "a": "No. Delivered means accepted by an SMTP server, not proof of inbox delivery."
+    },
+    {
+     "q": "Are uncertain emails resent?",
+     "a": "No. Uncertain emails are never resent."
+    }
+   ]
+  },
+  "attempts-per-account": {
+   "sections": [
+    {
+     "h2": "What the table shows",
+     "body": [
+      "Attempts per account shows how often each account was tried, accepted or failed, and how often a delivery failed over from it. It breaks the totals in Emails, delivered, failed, uncertain down by account.",
+      "The numbers cover the period you pick in Period."
+     ]
+    },
+    {
+     "h2": "Reading failover",
+     "body": [
+      "The failed over figure tells you how often a delivery moved on from an account. A high figure points to an account worth a closer look in Your accounts, where its health and last failed time are shown.",
+      "Remember Failover policy: an email only moves on when it certainly was not accepted."
+     ]
+    },
+    {
+     "h2": "Using it",
+     "body": [
+      "If one account carries most of the attempts, check Sending order, since accounts are used in order. Test connection in Test and manage an account helps if an account keeps failing.",
+      "Configuration history can show changes made around the time of the failures."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does Attempts per account show?",
+     "a": "How often each account was tried, accepted or failed, and how often a delivery failed over from it."
+    },
+    {
+     "q": "What period do the numbers cover?",
+     "a": "The period you pick."
+    }
+   ]
+  },
+  "configuration-history": {
+   "sections": [
+    {
+     "h2": "A record of changes",
+     "body": [
+      "Configuration history lists the latest 100 changes, tests and failover events. It is the audit trail for the module, so you can see what was altered and what happened.",
+      "Passwords are never shown in it, even for events about accounts."
+     ]
+    },
+    {
+     "h2": "How lines are grouped",
+     "body": [
+      "Similar system events in a short time are counted on one line. This keeps a run of repeated automatic events from filling the list.",
+      "The line-by-line detail is explained in The events."
+     ]
+    },
+    {
+     "h2": "How to use it",
+     "body": [
+      "After Add account, Save policy or a test, check here to confirm it was recorded. If counts in Emails, delivered, failed, uncertain or Attempts per account look unexpected, look for a change or failover event around that time.",
+      "Only the latest 100 are kept in view, so check soon after a change you want to trace."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How many entries does it show?",
+     "a": "The latest 100 changes, tests and failover events."
+    },
+    {
+     "q": "Are passwords shown?",
+     "a": "No. Passwords are never shown."
+    }
+   ]
+  },
+  "the-events": {
+   "sections": [
+    {
+     "h2": "Reading a line",
+     "body": [
+      "The events are the lines in Configuration history. Each one shows when it happened, what it was and who did it, or System for automatic events.",
+      "This makes it possible to tell a person's change from something Servexa did on its own."
+     ]
+    },
+    {
+     "h2": "Person or System",
+     "body": [
+      "A line that names a person points to a manual action, such as one taken in Test and manage an account or Save policy. A line that says System comes from an automatic event.",
+      "Similar system events in a short time are counted on one line, as noted in Configuration history."
+     ]
+    },
+    {
+     "h2": "Using the events",
+     "body": [
+      "If an account's health in Your accounts changes, the events help show what led to it. Pair them with Attempts per account for the numbers.",
+      "They never show passwords."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does each event line show?",
+     "a": "When it happened, what it was and who did it, or System for automatic events."
+    }
+   ]
+  }
+ },
+ "scheduled-reports": {
+  "_module": {
+   "sections": [
+    {
+     "h2": "How scheduled reports work",
+     "body": [
+      "Scheduled reports send Servexa reports by email on a schedule you set. You can build a custom report or start from a ready-made one, and each email covers the closed period before it. The module has two sides: the list where you manage what exists, and the builder where you create or change a report.",
+      "The list side is made up of Your scheduled reports, which shows each report's schedule, contents, recipients, next send and last result, and Sent history, which records what actually went out. New schedule starts a report and sits with the sub-tabs on every one of them."
+     ]
+    },
+    {
+     "h2": "The builder",
+     "body": [
+      "The builder works in Four steps: What's in it, who gets it, when, and format and delivery. The open step shows the fields for the step you are on. What should it show? chooses the contents, Add an address and On the list manage recipients, How often and Which days set the timing, and Options covers attachments, comparison and skipping empty periods.",
+      "Send a test lets you check a report before it goes to anyone, and the Live preview uses real numbers from the last completed period without sending."
+     ]
+    },
+    {
+     "h2": "Putting it together",
+     "body": [
+      "Start with New schedule, work through the steps, test, then save. Afterward, Your scheduled reports lets you switch a report on or off, and Sent history shows every recipient's outcome and the files to download."
+     ]
+    }
+   ]
+  },
+  "new-schedule": {
+   "sections": [
+    {
+     "h2": "Starting a report",
+     "body": [
+      "New schedule is how you begin a scheduled report. It sits with the sub-tabs on every one of them, so you can start one from wherever you are in the module.",
+      "It opens What do you want to send?, where you choose a custom report or a ready-made one to start from."
+     ]
+    },
+    {
+     "h2": "What happens next",
+     "body": [
+      "After you choose, you move into the builder, which is organized as Four steps. The first is the contents, covered by What should it show?, and the later ones cover recipients, timing and delivery.",
+      "Pick a ready-made report when you want a starting point, and a custom report when you want to decide the parts yourself."
+     ]
+    },
+    {
+     "h2": "Before you begin",
+     "body": [
+      "The finished report appears in Your scheduled reports, where you can turn it on or off. A new report is saved and turned on when you use Save.",
+      "Sent history will show the emails once they go out."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Where does New schedule appear?",
+     "a": "It sits with the sub-tabs on every one of them."
+    },
+    {
+     "q": "What choices does it open?",
+     "a": "What do you want to send?: a custom report, or a ready-made one to start from."
+    }
+   ]
+  },
+  "your-scheduled-reports": {
+   "sections": [
+    {
+     "h2": "The list",
+     "body": [
+      "Your scheduled reports is the list of every report you have scheduled. Each row shows the schedule, what it holds, who gets it, its next send and its last result.",
+      "It is the place to check what exists and how it is going."
+     ]
+    },
+    {
+     "h2": "Finding and managing",
+     "body": [
+      "You can use Search to find a report by name, subject or recipient address, and Show to see all reports or only those that are on or off. How many tells you the number of reports and how many are on. On / off switches a report in place, and nothing is sent while it is off.",
+      "The name opens the builder to view or change it, and Row actions cover Edit or view, Send now, turn on or off, its sent history, or delete it."
+     ]
+    },
+    {
+     "h2": "Good to know",
+     "body": [
+      "Deleting a report keeps its sent history, so past emails remain in Sent history. Next send and last result show when it is sent next and how the last send went.",
+      "Use New schedule to add another report to the list."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I find a report by recipient?",
+     "a": "Yes. Search finds a report by its name, subject or a recipient address."
+    },
+    {
+     "q": "What happens to sent history if I delete a report?",
+     "a": "Its sent history is kept."
+    },
+    {
+     "q": "Is anything sent while a report is off?",
+     "a": "No. Nothing is sent while it is off."
+    }
+   ]
+  },
+  "sent-history": {
+   "sections": [
+    {
+     "h2": "What it records",
+     "body": [
+      "Sent history shows when each email went out, which report, the period it covers, the result, every recipient's outcome and the files to download.",
+      "It is the record of what was actually sent, as opposed to Your scheduled reports, which shows what is planned."
+     ]
+    },
+    {
+     "h2": "Using it",
+     "body": [
+      "Open an entry to see how it went for each recipient. If the last result in Your scheduled reports looked wrong, this is where you check the detail. Pages lets you move through older emails.",
+      "The files to download let you see what was sent."
+     ]
+    },
+    {
+     "h2": "Related",
+     "body": [
+      "Reports keep their sent history after being deleted, as noted in Row actions. Send a test from the builder is for checking a report before it goes out.",
+      "Which report and which period tell you what each email covered, following How often."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does Sent history show?",
+     "a": "When each email went out, which report, the period it covers, the result, every recipient's outcome and the files to download."
+    },
+    {
+     "q": "How do I see older emails?",
+     "a": "Use Pages to move through older emails."
+    }
+   ]
+  },
+  "four-steps": {
+   "sections": [
+    {
+     "h2": "The structure of the builder",
+     "body": [
+      "The builder is organized into Four steps: What's in it, who gets it, when, and format and delivery. Each step says what to do under its title.",
+      "You click a step to jump to it, and a step with a problem is marked, so you can find what needs fixing."
+     ]
+    },
+    {
+     "h2": "The steps in detail",
+     "body": [
+      "What should it show? sets the contents, Add an address and On the list cover who gets it, How often, Which days and Time cover when, and Options along with Email subject cover format and delivery.",
+      "Back and next also move through the four steps in order."
+     ]
+    },
+    {
+     "h2": "Working through them",
+     "body": [
+      "The open step shows its own fields, as described in The open step. Check The next three sends before saving, and use Send a test to try the report.",
+      "The Save bar tells you whether the report is saved and on, has unsaved changes, or has something to fix."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What are the four steps?",
+     "a": "What's in it, who gets it, when, and format and delivery."
+    },
+    {
+     "q": "How do I know a step has a problem?",
+     "a": "A step with a problem is marked."
+    }
+   ]
+  },
+  "the-open-step": {
+   "sections": [
+    {
+     "h2": "One step at a time",
+     "body": [
+      "The open step shows the fields of the step you are on. The builder shows one of the Four steps at a time, so you focus on one group of settings.",
+      "Open the other steps and take the tour again to see theirs."
+     ]
+    },
+    {
+     "h2": "Moving between steps",
+     "body": [
+      "Click a step to jump to it, or use Back and next to move in order. Each step says what to do under its title.",
+      "The contents step is covered by What should it show?, recipients by Add an address, and timing by How often."
+     ]
+    },
+    {
+     "h2": "Keeping track",
+     "body": [
+      "A step with a problem is marked, and the Save bar says whether anything needs fixing.",
+      "You do not have to finish a step before looking at another, because you can click any step to jump to it."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does the open step show?",
+     "a": "The fields of the step you are on."
+    },
+    {
+     "q": "How do I see the fields of another step?",
+     "a": "Open the other steps and take the tour again to see theirs."
+    }
+   ]
+  },
+  "what-should-it-show": {
+   "sections": [
+    {
+     "h2": "Choosing contents",
+     "body": [
+      "What should it show? is where you decide the contents. Every email starts with the summary board. You tick the parts that follow, grouped by topic.",
+      "Tick all / Untick all does a whole group, and the information icon says where a part comes from."
+     ]
+    },
+    {
+     "h2": "Where the numbers come from",
+     "body": [
+      "The numbers are the ones on the Reports page. That means the email shows the same figures you see there.",
+      "Applications lets you cover all the applications you cover or just one, and Extra Excel sheets adds optional sheets to the Excel file only; one with people's names says so."
+     ]
+    },
+    {
+     "h2": "Checking your choice",
+     "body": [
+      "Use the Live preview to see real numbers from the last completed period without sending anything. Email, PDF, Excel switches between the three things people get.",
+      "This is the first of the Four steps; next you decide who gets it with Add an address."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does every email start with?",
+     "a": "The summary board."
+    },
+    {
+     "q": "Where do the numbers come from?",
+     "a": "They are the ones on the Reports page."
+    }
+   ]
+  },
+  "add-an-address": {
+   "sections": [
+    {
+     "h2": "Adding recipients",
+     "body": [
+      "Add an address is how you add people to a report. Type an email address and press Enter or Add.",
+      "Paste several lets you paste a list separated by commas, spaces or new lines."
+     ]
+    },
+    {
+     "h2": "One copy per person",
+     "body": [
+      "Each person gets their own copy with a link to stop these emails. So recipients can opt out themselves.",
+      "On the list shows everyone who will receive it, including any address that has stopped these emails."
+     ]
+    },
+    {
+     "h2": "Before you move on",
+     "body": [
+      "Check the list, then continue to the timing with How often. Send a test does not use the recipient list.",
+      "Remember to save, so the recipients are kept."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How do I add an address?",
+     "a": "Type it and press Enter or Add."
+    },
+    {
+     "q": "Can recipients stop the emails?",
+     "a": "Yes. Each person gets their own copy with a link to stop these emails."
+    }
+   ]
+  },
+  "on-the-list": {
+   "sections": [
+    {
+     "h2": "Who will receive it",
+     "body": [
+      "On the list shows everyone who will receive the report. It is the check on your recipients after using Add an address.",
+      "A crossed-out address stopped these emails."
+     ]
+    },
+    {
+     "h2": "Making changes",
+     "body": [
+      "Remove an address with its x. You can add more with Add an address or Paste several.",
+      "Sent history shows each recipient's outcome once emails go out."
+     ]
+    },
+    {
+     "h2": "Know this",
+     "body": [
+      "Because each person receives their own copy with a stop link, a crossed-out address reflects the person's own choice. Send a test does not use this list.",
+      "Your scheduled reports shows who gets each report in its row."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does a crossed-out address mean?",
+     "a": "It stopped these emails."
+    },
+    {
+     "q": "How do I remove an address?",
+     "a": "With its x."
+    }
+   ]
+  },
+  "how-often": {
+   "sections": [
+    {
+     "h2": "Choosing a frequency",
+     "body": [
+      "How often sets the schedule to daily, weekly or monthly.",
+      "Each email covers the closed period before it: the day, the 7 days, or the month before."
+     ]
+    },
+    {
+     "h2": "What each period means",
+     "body": [
+      "A daily report covers the day before, a weekly report covers the 7 days before, and a monthly report covers the month before. So the report always covers a period that has finished.",
+      "This is the period shown in Sent history for each email."
+     ]
+    },
+    {
+     "h2": "Setting the rest",
+     "body": [
+      "Next, Which days sets the weekday or day of the month, and Time sets the time of day. The next three sends shows how it will run, so check it before you save.",
+      "Use Options to skip a period when nothing happened."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What frequencies can I choose?",
+     "a": "Daily, weekly or monthly."
+    },
+    {
+     "q": "What period does each email cover?",
+     "a": "The day, the 7 days, or the month before."
+    }
+   ]
+  },
+  "which-days": {
+   "sections": [
+    {
+     "h2": "Picking the day",
+     "body": [
+      "Which days sets the weekday or weekdays it is sent. For a monthly report, it sets the day of the month.",
+      "A shorter month uses its last day."
+     ]
+    },
+    {
+     "h2": "How it fits",
+     "body": [
+      "It works with How often: a weekly report uses weekdays and a monthly one uses a day of the month. Time sets the time of day it is sent.",
+      "The next three sends shows the resulting send times."
+     ]
+    },
+    {
+     "h2": "Check before saving",
+     "body": [
+      "Look at The next three sends to confirm the schedule matches what you want, then save.",
+      "After it runs, Your scheduled reports shows the next send and last result."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What if a month is shorter than my chosen day?",
+     "a": "A shorter month uses its last day."
+    },
+    {
+     "q": "What does a monthly report choose?",
+     "a": "The day of the month."
+    }
+   ]
+  },
+  "options": {
+   "sections": [
+    {
+     "h2": "Extra choices",
+     "body": [
+      "Options let you attach the files or send a link, compare with the period before, and skip a period when nothing happened.",
+      "They belong to the format and delivery step of the Four steps."
+     ]
+    },
+    {
+     "h2": "What each does",
+     "body": [
+      "Attaching files or sending a link decides how people get the report. Comparing with the period before adds a comparison, and skipping a period when nothing happened avoids sending an empty email.",
+      "Email, PDF, Excel shows the three things people get."
+     ]
+    },
+    {
+     "h2": "Before saving",
+     "body": [
+      "Use Live preview and Send a test to check the result. Email subject and A note are also set around delivery.",
+      "Sent history shows the outcome after each send."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I skip empty periods?",
+     "a": "Yes. You can skip a period when nothing happened."
+    },
+    {
+     "q": "Can I compare with the previous period?",
+     "a": "Yes. You can compare with the period before."
+    }
+   ]
+  },
+  "send-a-test": {
+   "sections": [
+    {
+     "h2": "Testing a report",
+     "body": [
+      "Send a test sends what is on screen, marked as a test, to yourself or up to five addresses.",
+      "The recipient list is not used."
+     ]
+    },
+    {
+     "h2": "Why use it",
+     "body": [
+      "It lets you see the email before the real recipients do. Live preview shows real numbers from the last completed period without sending, while this sends an actual email.",
+      "Download the preview file saves the Excel workbook as it would be sent."
+     ]
+    },
+    {
+     "h2": "Know this",
+     "body": [
+      "Because the list on On the list is not used, nobody on it gets the test. Check the result, then use Save.",
+      "Test emails are marked as a test."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Who gets a test?",
+     "a": "Yourself or up to five addresses."
+    },
+    {
+     "q": "Is the recipient list used?",
+     "a": "No. The recipient list is not used."
+    }
+   ]
+  }
+ },
+ "application-status-reports": {
+  "_module": {
+   "sections": [
+    {
+     "h2": "What this module does",
+     "body": [
+      "Application status reports sends management email about applications. It is split into Configuration, which holds everything that is sent, and Report history, which lists every email with the delivery status of each address. These two sides are described in Configuration and history.",
+      "Everything is set in one place: Report contents holds the application status report and activation tracking."
+     ]
+    },
+    {
+     "h2": "The pieces",
+     "body": [
+      "Recipients are the management addresses that receive every email here. Status report on / off turns the daily report on or off, and Application status report says what it includes. Activation tracking follows applications registered the same day, and Activation progress shows each registration day. Delivery time sets the one daily time and time zone.",
+      "Save, test, preview covers Save settings, Send test email and Preview email, which stay at the top while you scroll."
+     ]
+    },
+    {
+     "h2": "Checking results",
+     "body": [
+      "Report history lists every report and test email and lets you open one to see each address's delivery status. Failed ones are retried, and delivered ones are never sent twice."
+     ]
+    }
+   ]
+  },
+  "configuration-and-history": {
+   "sections": [
+    {
+     "h2": "Two sides",
+     "body": [
+      "Configuration holds everything that is sent. Report history lists every email with the delivery status of each address. So you set things up in one place and check results in the other.",
+      "Configuration is where you decide what goes out and who receives it. History is where you confirm what happened."
+     ]
+    },
+    {
+     "h2": "What is in Configuration",
+     "body": [
+      "Recipients, Report contents, Delivery time and the buttons in Save, test, preview all belong to configuration. These decide who gets what, and when.",
+      "Report contents includes Status report on / off, Application status report and Activation tracking."
+     ]
+    },
+    {
+     "h2": "What is in history",
+     "body": [
+      "Report history is the record of sent emails, including tests. Open one to see each address's delivery status.",
+      "Activation progress shows how each registration day is going."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does Configuration hold?",
+     "a": "Everything that is sent."
+    },
+    {
+     "q": "What does Report history list?",
+     "a": "Every email with the delivery status of each address."
+    }
+   ]
+  },
+  "save-test-preview": {
+   "sections": [
+    {
+     "h2": "Three actions",
+     "body": [
+      "Save settings keeps the form. Send test email sends it now to the addresses on screen. Preview email shows it without sending.",
+      "They stay at the top while you scroll, so you can reach them from any part of the form."
+     ]
+    },
+    {
+     "h2": "When to use each",
+     "body": [
+      "Use Preview email to look at the email without sending. Use Send test email to see it arrive. Use Save settings to keep what you entered.",
+      "Next send and last send are shown under Status report on / off."
+     ]
+    },
+    {
+     "h2": "Related",
+     "body": [
+      "Test emails appear in Report history. Recipients and CC decide who the test goes to, as the addresses on screen.",
+      "Next reports shows the next three sends at the time on screen."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does Preview email send anything?",
+     "a": "No. It shows the email without sending."
+    },
+    {
+     "q": "Where are the buttons?",
+     "a": "They stay at the top while you scroll."
+    }
+   ]
+  },
+  "recipients": {
+   "sections": [
+    {
+     "h2": "Management addresses",
+     "body": [
+      "Recipients are the management addresses that receive every email here. They are separate from every customer and team recipient list.",
+      "You can add several at once by pasting them."
+     ]
+    },
+    {
+     "h2": "Optional copies",
+     "body": [
+      "CC adds optional addresses copied on the same email.",
+      "Recipients are used for the status report and the activation tracking emails described in Report contents."
+     ]
+    },
+    {
+     "h2": "Checking delivery",
+     "body": [
+      "Report history shows the delivery status of each address.",
+      "Save settings keeps the list."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Are these the same as customer lists?",
+     "a": "No. They are separate from every customer and team recipient list."
+    },
+    {
+     "q": "Can I add several addresses at once?",
+     "a": "Yes, by pasting them."
+    }
+   ]
+  },
+  "report-contents": {
+   "sections": [
+    {
+     "h2": "One place",
+     "body": [
+      "Report contents is the one place to set what is sent: the application status report and activation tracking.",
+      "It sits within Configuration."
+     ]
+    },
+    {
+     "h2": "Two parts",
+     "body": [
+      "Application status report covers the daily status report, and Activation tracking covers applications registered the same day. Status report on / off switches the daily report.",
+      "Delivery time sets when they go."
+     ]
+    },
+    {
+     "h2": "Related",
+     "body": [
+      "Recipients decide who gets them. Report history shows the results.",
+      "Save settings keeps your changes."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does Report contents set?",
+     "a": "What is sent: the application status report and activation tracking."
+    }
+   ]
+  },
+  "status-report-on-off": {
+   "sections": [
+    {
+     "h2": "Switching the report",
+     "body": [
+      "Status report on / off switches the daily status report on or off.",
+      "Its next and last send are shown right under it."
+     ]
+    },
+    {
+     "h2": "Context",
+     "body": [
+      "What the report holds is described in Application status report. The time it is sent comes from Delivery time.",
+      "Next reports shows the next three sends."
+     ]
+    },
+    {
+     "h2": "Check",
+     "body": [
+      "After switching, use Save settings. Report history shows what was sent.",
+      "Activation tracking has its own switches for each email."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Where do I see the next send?",
+     "a": "Right under the switch."
+    }
+   ]
+  },
+  "application-status-report": {
+   "sections": [
+    {
+     "h2": "What the daily report includes",
+     "body": [
+      "Application status report is the setting for what the daily status report includes.",
+      "Every date comes from Servexa's records."
+     ]
+    },
+    {
+     "h2": "Missing dates",
+     "body": [
+      "One it never recorded shows as Not recorded.",
+      "So a gap means no record, not an error."
+     ]
+    },
+    {
+     "h2": "Related",
+     "body": [
+      "Turn it on with Status report on / off, set the time in Delivery time, and use Preview email to see it.",
+      "Recipients get it."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Where do the dates come from?",
+     "a": "Servexa's records."
+    },
+    {
+     "q": "What does Not recorded mean?",
+     "a": "A date Servexa never recorded."
+    }
+   ]
+  },
+  "activation-tracking": {
+   "sections": [
+    {
+     "h2": "Tracking by day",
+     "body": [
+      "Activation tracking follows applications registered the same day together.",
+      "It has a report at the end of that day, a daily reminder while any still awaits its first activation, and one completion email when all are active."
+     ]
+    },
+    {
+     "h2": "Switches",
+     "body": [
+      "Each email can be switched off.",
+      "Activation progress shows each registration day with activated and pending counts."
+     ]
+    },
+    {
+     "h2": "Related",
+     "body": [
+      "Delivery time sets the time for the registration-day report and the reminders. Report history lists them.",
+      "Recipients get them."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What emails does it send?",
+     "a": "A report at the end of the day, a daily reminder, and one completion email when all are active."
+    },
+    {
+     "q": "Can they be switched off?",
+     "a": "Yes. Each email can be switched off."
+    }
+   ]
+  },
+  "delivery-time": {
+   "sections": [
+    {
+     "h2": "One time",
+     "body": [
+      "Delivery time is the one daily time and time zone for everything on this page.",
+      "India Standard Time is the default."
+     ]
+    },
+    {
+     "h2": "What it covers",
+     "body": [
+      "It covers the status report, the registration-day report and the reminders.",
+      "Next reports shows the next three sends at the time on screen."
+     ]
+    },
+    {
+     "h2": "Related",
+     "body": [
+      "See Status report on / off and Activation tracking.",
+      "Save settings keeps it."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is the default time zone?",
+     "a": "India Standard Time."
+    }
+   ]
+  },
+  "activation-progress": {
+   "sections": [
+    {
+     "h2": "Progress by day",
+     "body": [
+      "Activation progress shows each registration day with its applications, how many are activated and how many still pending.",
+      "It supports Activation tracking."
+     ]
+    },
+    {
+     "h2": "Reading",
+     "body": [
+      "Pending ones keep the daily reminder going. When all are active, one completion email is sent.",
+      "Report history shows the emails."
+     ]
+    },
+    {
+     "h2": "Related",
+     "body": [
+      "Delivery time sets timing.",
+      "Report contents holds the tracking settings."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does it show?",
+     "a": "Each registration day with its applications, how many are activated and how many still pending."
+    }
+   ]
+  },
+  "report-history": {
+   "sections": [
+    {
+     "h2": "Every email",
+     "body": [
+      "Report history lists every report and test email.",
+      "Open one to see each address's delivery status."
+     ]
+    },
+    {
+     "h2": "Retries",
+     "body": [
+      "Failed ones are retried, and delivered ones are never sent twice.",
+      "So you can trust that nobody receives duplicates."
+     ]
+    },
+    {
+     "h2": "Related",
+     "body": [
+      "Configuration and history describes the two sides. Send test email adds entries here.",
+      "Recipients are the addresses shown."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Are delivered emails sent again?",
+     "a": "No. Delivered ones are never sent twice."
+    },
+    {
+     "q": "What happens to failed ones?",
+     "a": "They are retried."
+    }
+   ]
+  }
+ }
+}

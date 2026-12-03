@@ -1,0 +1,1768 @@
+{
+ "working-with-tables": {
+  "_module": {
+   "sections": [
+    {
+     "h2": "One table pattern across Servexa",
+     "body": [
+      "Most lists in Servexa are tables, and they share the same controls. Once you know how to shape one table, you know how to shape the rest. This module covers the three table topics, Customize Columns, Select rows and Pages and totals, along with the filters and row actions that sit around them.",
+      "Customize Columns decides what you see: which columns show, in what order and which are pinned. Your choice is remembered for the table you set it on, so you do not need to repeat it each visit."
+     ]
+    },
+    {
+     "h2": "Narrowing and acting",
+     "body": [
+      "Filters let you narrow the list by any column, such as status, person or dates. Each applied filter appears as a chip you can remove, and because the filters stay in the address, sharing the link shares the same view with a colleague.",
+      "Select rows is for working on several records at once. Tick individual rows, or use the box in the header for the whole page, then export just those rows or act on them from the bar that appears. For a single record, the menu at the end of each row holds what you may do with it: open it, edit it, change its state or remove it."
+     ]
+    },
+    {
+     "h2": "Finding your place",
+     "body": [
+      "Pages and totals tells you where you are in a long list. You choose how many rows a page shows, jump between pages and see the total for the current filters. Together these controls let you shape a table to the job in front of you: filter to the records that matter, arrange the columns, select what you need and move through the pages."
+     ]
+    }
+   ]
+  },
+  "customize-columns": {
+   "sections": [
+    {
+     "h2": "What column settings control",
+     "body": [
+      "Customize Columns lets you decide how a table looks for you. You choose which columns show, the order they appear in and which ones are pinned. Nothing about the underlying records changes; this only affects what is displayed in front of you.",
+      "Your choice is remembered for this table, so the layout you set up is the layout you find the next time you open it."
+     ]
+    },
+    {
+     "h2": "Using it alongside the other table tools",
+     "body": [
+      "Column choices pair naturally with the rest of the Working with tables module. Once the columns you care about are visible, you can use filters to narrow the list, then use Select rows to tick the records you want to export or act on.",
+      "Because the layout is remembered for each table, you can give one table a compact set of columns and another a broader one, according to what each list is used for."
+     ]
+    },
+    {
+     "h2": "Before you change anything",
+     "body": [
+      "The setting applies to the table you are working in. Other tables keep their own arrangement, so adjust each one where you need it.",
+      "If a column you expect is missing, it has likely been switched off in Customize Columns, and you can bring it back there. Pinning is useful when you want certain information to stay in view while you work through the rest of the row."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is my column layout saved?",
+     "a": "Yes. Your choice is remembered for this table."
+    },
+    {
+     "q": "What can I change with Customize Columns?",
+     "a": "You can choose which columns show, their order and what is pinned."
+    }
+   ]
+  },
+  "select-rows": {
+   "sections": [
+    {
+     "h2": "Choosing the rows you want",
+     "body": [
+      "Select rows lets you work with more than one record at a time. Tick the rows you want, or tick the box in the header to take the whole page. A bar appears once you have a selection, and that bar is where you act on the chosen rows.",
+      "It is useful when a table is long and you only need some of it, because you can export just the selected rows instead of everything."
+     ]
+    },
+    {
+     "h2": "How it relates to the rest of the table",
+     "body": [
+      "The header box covers the page you are looking at, so the number of rows on a page matters. You can adjust that in Pages and totals. Filters, described in the Working with tables overview, narrow the list first, so what you select comes from what you have already filtered.",
+      "For one record only, the row actions menu at the end of the row is the quicker route. Select rows is for several at once."
+     ]
+    },
+    {
+     "h2": "What to keep in mind",
+     "body": [
+      "Selecting is simply ticking: nothing happens to the rows until you use the bar that appears. The whole-page box applies to the current page, not to every page of the list.",
+      "If you only want to remove a selection, untick the rows. Pair this with Customize Columns when you want the visible columns to match the information you are about to export."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How do I select every row on the page?",
+     "a": "Tick the box in the header."
+    },
+    {
+     "q": "What can I do after selecting rows?",
+     "a": "You can export just those rows or act on several at once from the bar that appears."
+    }
+   ]
+  },
+  "pages-and-totals": {
+   "sections": [
+    {
+     "h2": "Moving through a long list",
+     "body": [
+      "Pages and totals gives you control over how much of a list you see at once. You pick how many rows a page shows, and you can jump between pages to reach the rest of the records.",
+      "It also shows the total for the current filters, so you know how many records match what you are looking at."
+     ]
+    },
+    {
+     "h2": "Working with filters and selection",
+     "body": [
+      "The total follows your filters. When you apply a filter and the list narrows, the total reflects that narrower view. Filters appear as chips you can remove, so removing one widens the list again.",
+      "The rows per page also set how much the header box in Select rows takes in. A smaller page means a smaller whole-page selection. Customize Columns affects how each row looks, not how many rows there are."
+     ]
+    },
+    {
+     "h2": "Good to know",
+     "body": [
+      "Because the filters stay in the address, a link to a filtered table shares the same view with a colleague, which makes the total a handy reference when you are discussing a list together.",
+      "If you cannot see a record you expect, check the page you are on and the filters applied, since both affect what is on screen. The total tells you how many matches exist overall for the current filters."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does the total show?",
+     "a": "The total for the current filters."
+    },
+    {
+     "q": "Can I choose how many rows appear per page?",
+     "a": "Yes. You pick how many rows a page shows."
+    }
+   ]
+  }
+ },
+ "teams-people": {
+  "_module": {
+   "sections": [
+    {
+     "h2": "Teams, staff and the people around them",
+     "body": [
+      "Teams & People brings together the pages where you see and shape who handles support work. It covers staff, teams, team leaders, managers and admins, each with their own detail pages. Every list has a Refresh button that reloads the live availability and workload figures.",
+      "Day-to-day, two topics matter most for routing. Set availability lets you mark a person Active, Away or On break so tickets and chats are routed around them. Edit routing profile chooses what the person handles, through support level, skills and capacity."
+     ]
+    },
+    {
+     "h2": "The structure behind it",
+     "body": [
+      "The chain, shown as Project to manager to team leader to members, with each person's current workload when you may see it, explains how people relate. The Your teams page shows one card per team so you see the whole structure without opening each one, and a team's name opens its detail page.",
+      "On a team leader page, At a glance gives the creation date, last activity and how many teams and projects they have, while Account status says whether the account is active and since when. Only a Super Admin can suspend or reactivate a team leader."
+     ]
+    },
+    {
+     "h2": "Bringing people in",
+     "body": [
+      "Invitations run through this module too. Pending invitation shows an invitation still in flight, and View Invitation opens it in the Invitations list. Invitation status lists every team leader invitation ever sent for the team, with Resend and Cancel where they apply. You can also invite with Invite User, add a team member by email, or create a support account directly with New staff member."
+     ]
+    }
+   ]
+  },
+  "set-availability": {
+   "sections": [
+    {
+     "h2": "Marking someone available or not",
+     "body": [
+      "On a staff row you can mark the person Active, Away or On break. You can optionally add a note and an end time. The point is routing: tickets and chats are routed around people who are not Active.",
+      "This gives you a quick way to reflect real life, such as someone stepping away, without changing anything else about their account."
+     ]
+    },
+    {
+     "h2": "How it fits with routing",
+     "body": [
+      "Availability works together with Edit routing profile. The routing profile decides what a person handles, through support level, skills and capacity, while availability decides whether work is sent their way right now.",
+      "The Refresh button on the staff list reloads the live availability and workload figures, so you can confirm a change took effect."
+     ]
+    },
+    {
+     "h2": "Before you set it",
+     "body": [
+      "Adding a note and an end time is optional, but it helps others understand why someone is not Active and when to expect them back.",
+      "Because availability only affects who gets routed work, it is a lighter action than changing a role or deactivating an account. If you want to see how busy people are, the staff list shows live workload alongside availability."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Which availability states can I choose?",
+     "a": "Active, Away or On break."
+    },
+    {
+     "q": "What does marking someone Away do?",
+     "a": "Tickets and chats are routed around them."
+    },
+    {
+     "q": "Can I add a note?",
+     "a": "Yes, optionally with a note and an end time."
+    }
+   ]
+  },
+  "edit-routing-profile": {
+   "sections": [
+    {
+     "h2": "What a routing profile holds",
+     "body": [
+      "A routing profile describes what a person handles. You choose their support level, skills and capacity. Those choices decide what the routing engine hands them.",
+      "It is the place to go when someone should take a different kind of work, or a different amount of it."
+     ]
+    },
+    {
+     "h2": "Connection to other staff pages",
+     "body": [
+      "Routing profile and Set availability do different jobs. The profile sets what the person is suited to handle, while availability marks whether they are Active, Away or On break right now.",
+      "When you create a support account with New staff member, you give it a role, team and routing profile together, so the profile is part of setting up a person from the start."
+     ]
+    },
+    {
+     "h2": "Things to know",
+     "body": [
+      "Changes here affect what the routing engine sends the person, so review support level, skills and capacity together.",
+      "The staff list's Refresh button reloads the live availability and workload figures, which helps you judge whether capacity matches the real load."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does a routing profile include?",
+     "a": "Support level, skills and capacity."
+    },
+    {
+     "q": "What does it decide?",
+     "a": "What the routing engine hands the person."
+    }
+   ]
+  },
+  "the-chain": {
+   "sections": [
+    {
+     "h2": "Reading the hierarchy",
+     "body": [
+      "The chain shows how people are connected: Project to manager to team leader to members. It reads from the top of the structure down to the people doing the day-to-day work.",
+      "Where you are allowed to see it, each person's current workload appears next to them."
+     ]
+    },
+    {
+     "h2": "Where you meet it",
+     "body": [
+      "The same hierarchy appears on a team's detail page under Hierarchy, and the Team Leader and Add member entries on that page let you invite or reassign who leads the work and who joins it. Manager pages show Assigned projects, which lists every project a manager covers.",
+      "Your teams gives you one card per team, so you can see the overall structure before opening a specific one."
+     ]
+    },
+    {
+     "h2": "What to remember",
+     "body": [
+      "Workload is shown only when you may see it, so the chain can look different for different roles.",
+      "Use Refresh to reload live workload figures. To change how work reaches a person, use Edit routing profile or Set availability."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What order does the chain follow?",
+     "a": "Project to manager to team leader to members."
+    },
+    {
+     "q": "Will I always see workloads?",
+     "a": "Only when you may see them."
+    }
+   ]
+  },
+  "at-a-glance": {
+   "sections": [
+    {
+     "h2": "A quick summary of a team leader",
+     "body": [
+      "At a glance gives a short profile in three facts: when the account was created, the last activity, and how many teams and projects the person has.",
+      "It helps you judge at a look how established and active a team leader is."
+     ]
+    },
+    {
+     "h2": "Next to the other team leader details",
+     "body": [
+      "On the team leader page, The team leader shows name, email, the team and the project they lead, while Team members lists everyone on the team. Account status tells you whether the account is active and since when.",
+      "Pending invitation and Invitation status cover invitations for the same team."
+     ]
+    },
+    {
+     "h2": "Keep in mind",
+     "body": [
+      "Admins have a similar At a glance summary, but with the number of projects they own, so the figures describe the role.",
+      "These are summary facts rather than controls. To change something, use the relevant action on the page, such as reassigning the Team Leader."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does At a glance show?",
+     "a": "When the account was created, the last activity, and how many teams and projects they have."
+    }
+   ]
+  },
+  "pending-invitation": {
+   "sections": [
+    {
+     "h2": "An invitation still open",
+     "body": [
+      "Pending invitation appears when an invitation is still in flight. It means the person has been invited but the invitation has not yet been resolved.",
+      "View Invitation opens it in the Invitations list, where you can see it with the others."
+     ]
+    },
+    {
+     "h2": "Related invitation pages",
+     "body": [
+      "Invitation status, on the same team leader page, lists every team leader invitation ever sent for the team, with Resend and Cancel where they apply. Pending invitation is the quick pointer; Invitation status is the full record.",
+      "On an admin page, a pending invitation to become Admin that is still open can be resent."
+     ]
+    },
+    {
+     "h2": "What to know",
+     "body": [
+      "People join once they accept, so a pending invitation means the role is not yet in effect. The person receiving it sees it in their own Invitations area.",
+      "If you need to move things along, use View Invitation to open it, or Resend where it is offered."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does View Invitation do?",
+     "a": "It opens the invitation in the Invitations list."
+    },
+    {
+     "q": "What is a pending invitation?",
+     "a": "An invitation still in flight."
+    }
+   ]
+  },
+  "account-status": {
+   "sections": [
+    {
+     "h2": "Is the account active",
+     "body": [
+      "Account status tells you whether a team leader's account is active and since when. It is a short statement of the account's current state.",
+      "It sits alongside the other facts on the team leader page, such as The team leader and At a glance."
+     ]
+    },
+    {
+     "h2": "Who can change it",
+     "body": [
+      "Only a Super Admin can suspend or reactivate a team leader. If you are not a Super Admin you can read the status but not change it.",
+      "Managers and admins have their own Activate / Deactivate or Deactivate / Reactivate actions, which stop or restore access."
+     ]
+    },
+    {
+     "h2": "Before relying on it",
+     "body": [
+      "For a manager, deactivating stops access but everything they did or own stays, which is a useful way to think about status changes in general.",
+      "If a team leader is not receiving work, check Account status together with Set availability, since the two are different things."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Who can suspend or reactivate a team leader?",
+     "a": "Only a Super Admin."
+    },
+    {
+     "q": "What does Account status show?",
+     "a": "Whether the account is active and since when."
+    }
+   ]
+  },
+  "invitation-status": {
+   "sections": [
+    {
+     "h2": "The record of team leader invitations",
+     "body": [
+      "Invitation status lists every team leader invitation ever sent for this team. That gives you a complete record rather than only what is currently open.",
+      "Resend and Cancel appear where they apply, so you can act on an invitation directly from the list."
+     ]
+    },
+    {
+     "h2": "How it connects",
+     "body": [
+      "Pending invitation points to an invitation still in flight, and View Invitation opens it in the Invitations list. Invitation status is the team-wide history.",
+      "Inviting a new Team Leader is done with Invite User, where you can attach a project now or assign one after they accept."
+     ]
+    },
+    {
+     "h2": "What to expect",
+     "body": [
+      "Resend and Cancel show only where they make sense, so not every row has both.",
+      "People take their role as soon as they accept, so an invitation you see here that is still open means the person has not yet joined."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What can I do with an invitation here?",
+     "a": "Resend and Cancel, where they apply."
+    },
+    {
+     "q": "Which invitations are listed?",
+     "a": "Every team leader invitation ever sent for this team."
+    }
+   ]
+  }
+ },
+ "invitations": {
+  "_module": {
+   "sections": [
+    {
+     "h2": "Answering invitations",
+     "body": [
+      "The Invitations page is where you respond when someone invites you into a role. When nobody has invited you, the page shows the No invitations message, and new invitations appear there by themselves, so you do not need to reload.",
+      "Invitations that are waiting show as cards under Waiting for you. Each card says who invited you, in which role and when it expires, which is the information you need to decide."
+     ]
+    },
+    {
+     "h2": "Accept or decline",
+     "body": [
+      "Accept takes the role, and it applies as soon as you accept. Decline turns the invitation down, and the person who sent it is told.",
+      "Past invitations keeps the ones you already answered or that expired, and it is searchable like any list, so you can look back at what you were offered and when."
+     ]
+    },
+    {
+     "h2": "The sender's side",
+     "body": [
+      "Invitations are sent from the team pages in Teams & People. A team leader, manager or admin invitation shows there as pending until it is answered, and View Invitation opens it in this list. Because a role applies only once the person accepts, a pending invitation does not yet give anyone access."
+     ]
+    }
+   ]
+  },
+  "no-invitations": {
+   "sections": [
+    {
+     "h2": "What an empty page means",
+     "body": [
+      "No invitations is what you see when nobody has invited you. It is a normal state rather than a problem, and nothing needs fixing.",
+      "The page does not need to be reloaded to catch new ones. New invitations appear here by themselves."
+     ]
+    },
+    {
+     "h2": "What appears when something arrives",
+     "body": [
+      "Once someone invites you, the page shows it under Waiting for you. Each card says who invited you, in which role and when it expires.",
+      "From there you can Accept, which takes the role as soon as you accept, or Decline, which turns it down and tells the sender."
+     ]
+    },
+    {
+     "h2": "Looking back",
+     "body": [
+      "Past invitations holds the ones you already answered or that expired, and it is searchable like any list. So an empty Waiting for you area does not mean you have never been invited.",
+      "If you expected an invitation, check Past invitations in case it has already expired, or ask the person who sent it."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do I need to refresh to see a new invitation?",
+     "a": "No. New ones appear here by themselves."
+    },
+    {
+     "q": "Where do answered invitations go?",
+     "a": "Past invitations holds the ones you already answered or that expired."
+    }
+   ]
+  }
+ },
+ "feature-flags": {
+  "_module": {
+   "sections": [
+    {
+     "h2": "Switches for code paths",
+     "body": [
+      "Feature flags are switches that control whether a code path is active. The Flags list shows every flag with its key, whether it is built in or custom, and its state.",
+      "Use New flag to create a flag for a new code path. Its key is what the code checks, so the key is the link between the flag you see and the behaviour it controls."
+     ]
+    },
+    {
+     "h2": "Changing a flag",
+     "body": [
+      "Enable / disable is the main action. Flip the switch and it changes for everyone online at once. A flag locked on by design cannot be turned off.",
+      "Because a change reaches everyone online straight away, treat the switch as a live control."
+     ]
+    },
+    {
+     "h2": "Built-in and custom flags",
+     "body": [
+      "Built-in flags and custom flags are treated differently when it comes to removal. Delete is available for custom flags but not for built-in ones. Code that checks a deleted flag treats it as enabled, so deleting a flag is not the same as switching it off.",
+      "Menus can also name a feature flag, as seen in Menus & Portals, where each menu is listed with its sub-menus, route and feature flag."
+     ]
+    }
+   ]
+  },
+  "enable-disable": {
+   "sections": [
+    {
+     "h2": "The switch",
+     "body": [
+      "Enable / disable is a switch on each flag. Flip it and the change applies to everyone online at once, rather than waiting for a later session.",
+      "The Flags list shows each flag's key, whether it is built in or custom, and its state, so you can see the current position before you change it."
+     ]
+    },
+    {
+     "h2": "Locked flags",
+     "body": [
+      "A flag locked on by design cannot be turned off. If you cannot disable a flag, this is the explanation.",
+      "Deleting is a separate action. Custom flags can be deleted but built-in flags cannot, and code that checks a deleted flag treats it as enabled."
+     ]
+    },
+    {
+     "h2": "Before you flip it",
+     "body": [
+      "Because the change is immediate for people who are online, consider who is using the platform at that moment.",
+      "If you are setting up something new, New flag creates a flag for a new code path, and its key is what the code checks. Disabling is the way to turn a flag off, not deleting it."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Who sees the change when I flip a flag?",
+     "a": "It changes for everyone online at once."
+    },
+    {
+     "q": "Why can't I turn a flag off?",
+     "a": "A flag locked on by design cannot be turned off."
+    },
+    {
+     "q": "Does deleting a flag turn it off?",
+     "a": "No. Code that checks a deleted flag treats it as enabled."
+    }
+   ]
+  }
+ },
+ "customer-feedback": {
+  "_module": {
+   "sections": [
+    {
+     "h2": "Customer ratings in one place",
+     "body": [
+      "The Customer feedback page shows the ratings and comments customers left after a ticket or chat ended. It is a view of how customers rated the support they received.",
+      "Four Insight cards describe the period, whatever tab the table shows. Satisfaction is the share of Good or Best responses, with the change against the period before. Ratings puts Best, Good and Bad in one bar with the counts."
+     ]
+    },
+    {
+     "h2": "Trends and people",
+     "body": [
+      "Satisfaction trend shows how satisfaction moved over the period, by day or week. By agent lists the agents with the most responses and their satisfaction.",
+      "Together the cards give you a picture of the period before you read individual responses."
+     ]
+    },
+    {
+     "h2": "From summary to response",
+     "body": [
+      "Tabs switch the table between All responses, or only Bad, Good, Best or the ones that need a follow-up, each with its count. The Responses table then lists one row per response; click a row for the full response, and use Follow up to mark it and open the ticket or chat.",
+      "Export downloads every response that matches the period and filters as a CSV file."
+     ]
+    }
+   ]
+  },
+  "responses": {
+   "sections": [
+    {
+     "h2": "One row per response",
+     "body": [
+      "Responses is the table at the heart of the Customer feedback page. It has one row per response, so you read customer feedback one reply at a time.",
+      "Click a row to see the full response."
+     ]
+    },
+    {
+     "h2": "Following up",
+     "body": [
+      "The Follow up button marks the response and opens the ticket or chat it came from. This links the customer's rating back to the conversation behind it.",
+      "The Tabs let you narrow the table to the ones that need a follow-up, as well as Bad, Good or Best, each with its count."
+     ]
+    },
+    {
+     "h2": "Using it with the rest of the page",
+     "body": [
+      "The Insight cards above describe the period no matter which tab you view, so you can read the overall Satisfaction and Ratings and then use Responses to look at particular cases.",
+      "Export downloads every response that matches the period and filters as a CSV file, which is useful when you want the data outside the page."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does Follow up do?",
+     "a": "It marks the response and opens the ticket or chat."
+    },
+    {
+     "q": "How do I see the full response?",
+     "a": "Click a row."
+    }
+   ]
+  }
+ },
+ "roles-permissions": {
+  "_module": {
+   "sections": [
+    {
+     "h2": "Roles and what they may do",
+     "body": [
+      "Roles & Permissions is where you decide what each role can do. A role page opens with The role, which gives the name, whether it is built in or custom, active or not, and what it is for. Granted shows how many permissions the role holds right now.",
+      "The core of the page is The permission matrix, where rows are menus and sub-menus and columns are actions. Ticking a box grants that action on that menu."
+     ]
+    },
+    {
+     "h2": "Working in the matrix",
+     "body": [
+      "Several tools help you move through it. Search the matrix narrows the rows when you type a menu, sub-menu or action. Expand, collapse, select opens or closes every menu at once and ticks or clears everything the role may hold. Open a menu uses the arrow to reveal sub-menus, and All / None grants or clears every action of a menu or sub-menu in one click.",
+      "The Legend explains the box states: granted, inherited from the menu level, or not applicable. Scope chips show how far a granted action reaches."
+     ]
+    },
+    {
+     "h2": "Saving and limits",
+     "body": [
+      "Save or discard appears once you change something, and Back to roles asks first if you have unsaved changes. Locked or view only explains when you cannot edit: the Super Admin role is locked, and without the Manage permission you can only look.",
+      "The menus themselves are defined under Menus & Portals, and this module is where roles are granted actions on them."
+     ]
+    }
+   ]
+  },
+  "the-role": {
+   "sections": [
+    {
+     "h2": "The header of a role",
+     "body": [
+      "The role section tells you what you are looking at. It gives the role's name, whether it is built in or custom, whether it is active or not, and what it is for.",
+      "Reading it first tells you whether you are about to edit a standard role or one created for your own use."
+     ]
+    },
+    {
+     "h2": "Where it sits in the page",
+     "body": [
+      "Below it sits The permission matrix, where the actual grants are made. Granted shows how many permissions the role holds right now, so you can compare the description with its reach.",
+      "Back to roles returns you to the list, asking first if you changed something unsaved."
+     ]
+    },
+    {
+     "h2": "Before editing",
+     "body": [
+      "Check the role's state and purpose before changing permissions. Locked or view only describes cases where you cannot edit: the Super Admin role is locked, and without the Manage permission you can only look.",
+      "Active or inactive status is part of what the page tells you, so confirm it matches what you expect."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does The role section show?",
+     "a": "The name, whether it is built in or custom, active or not, and what it is for."
+    },
+    {
+     "q": "How do I leave without losing changes?",
+     "a": "Back to roles asks you first if you changed something unsaved."
+    }
+   ]
+  },
+  "locked-or-view-only": {
+   "sections": [
+    {
+     "h2": "When editing is unavailable",
+     "body": [
+      "Some roles cannot be changed by you. The Super Admin role is locked, so its permissions cannot be edited. And if you do not hold the Manage permission, you can only look.",
+      "This explains why boxes in the matrix may not respond when you click them."
+     ]
+    },
+    {
+     "h2": "What you can still do",
+     "body": [
+      "View only still lets you read. You can use Search the matrix, open menus with Open a menu, and check the Legend and Granted count to understand the role.",
+      "Expand, collapse, select applies to editing, so it matters only when you are allowed to change things."
+     ]
+    },
+    {
+     "h2": "Getting editing access",
+     "body": [
+      "Manage is what separates looking from changing, so if you need to edit a role, that permission is the thing to ask about.",
+      "Save or discard appears once you change something, which is not available when the page is view only."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Why can't I edit the Super Admin role?",
+     "a": "The Super Admin role is locked."
+    },
+    {
+     "q": "What can I do without the Manage permission?",
+     "a": "You can only look."
+    }
+   ]
+  },
+  "expand-collapse-select": {
+   "sections": [
+    {
+     "h2": "Bulk controls for the matrix",
+     "body": [
+      "Expand, collapse, select gives you page-wide controls. You can open or close every menu at once, or tick or clear everything this role may hold.",
+      "It saves time when the matrix is long and you want either a full view or a clean starting point."
+     ]
+    },
+    {
+     "h2": "Smaller controls nearby",
+     "body": [
+      "For a single menu, Open a menu uses the arrow to open sub-menus, and All / None grants or clears every action of a menu or sub-menu in one click. Expand, collapse, select works across the whole role.",
+      "Search the matrix narrows the rows when you type a menu, sub-menu or action."
+     ]
+    },
+    {
+     "h2": "Be careful with select",
+     "body": [
+      "Ticking or clearing everything changes the role's grants broadly. Granted shows how many permissions the role holds, so you can check the effect.",
+      "Changes are not final until you use Save or discard, which appears once you change something, so you can discard if you went too far."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I open every menu at once?",
+     "a": "Yes, Expand, collapse, select does that."
+    },
+    {
+     "q": "How do I undo a broad change?",
+     "a": "Use Save or discard to discard the change before saving."
+    }
+   ]
+  },
+  "the-permission-matrix": {
+   "sections": [
+    {
+     "h2": "Rows and columns",
+     "body": [
+      "The permission matrix lays out menus and sub-menus as rows and actions as columns. Tick a box to grant that action on that menu.",
+      "The Legend describes the box states: granted, inherited from the menu level, or not applicable to this role."
+     ]
+    },
+    {
+     "h2": "Tools that help",
+     "body": [
+      "Search the matrix narrows rows by menu, sub-menu or action. Open a menu opens sub-menus, which can be granted one by one. All / None grants or clears every action of a menu or sub-menu in one click.",
+      "On menus that act on records, a Scope chip says how far a granted action reaches, for example only your own records, or your team's. Scope guide opens the full list of scopes."
+     ]
+    },
+    {
+     "h2": "Saving",
+     "body": [
+      "Once you change something, Save or discard appears so you can save the new permissions or discard the change. Granted shows how many permissions the role holds.",
+      "If The role or Locked or view only says you cannot edit, the matrix is read-only for you."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What do the rows and columns mean?",
+     "a": "Rows are menus and sub-menus, columns are actions."
+    },
+    {
+     "q": "What does Scope mean?",
+     "a": "It says how far a granted action reaches, for example only your own records, or your team's."
+    },
+    {
+     "q": "Where is the full list of scopes?",
+     "a": "Scope guide opens it."
+    }
+   ]
+  }
+ },
+ "sla-policies": {
+  "_module": {
+   "sections": [
+    {
+     "h2": "Keeping an eye on targets",
+     "body": [
+      "SLA policies is where you watch service targets and define them. SLA at a glance shows open tickets by SLA state and how the last 30 days went. Click At risk or Breached to filter the list below.",
+      "Tickets needing attention lists tickets approaching or past a target. Refresh reads the summary and the list again now."
+     ]
+    },
+    {
+     "h2": "Defining the rules",
+     "body": [
+      "New policy is where you choose which tickets it matches, set the response and resolution targets, the warning threshold, who is escalated to and when the clock pauses.",
+      "New calendar sets the weekly hours and timezone, adds holidays, or makes it round-the-clock. A policy uses its own calendar, else the client's, else the default."
+     ]
+    },
+    {
+     "h2": "How the topics connect",
+     "body": [
+      "Calendars feed policies, and policies feed what you see in SLA at a glance and Tickets needing attention. Charts in Reports & Analytics can show an SLA breach line with Show SLA breaches. SLA policies also appear among the Workspace and Email pages in the settings sidebar, as described in Menus & Portals."
+     ]
+    }
+   ]
+  },
+  "sla-at-a-glance": {
+   "sections": [
+    {
+     "h2": "The summary",
+     "body": [
+      "SLA at a glance shows open tickets by SLA state and how the last 30 days went. It is the first view of whether targets are being met.",
+      "Click At risk or Breached to filter the list below, which is the list covered in Tickets needing attention."
+     ]
+    },
+    {
+     "h2": "Connecting to the policies",
+     "body": [
+      "The states you see depend on the targets set in New policy and the hours defined in New calendar. Those decide response and resolution targets, the warning threshold and when the clock pauses.",
+      "Refresh reads the summary and the list again now."
+     ]
+    },
+    {
+     "h2": "Reading it",
+     "body": [
+      "The summary covers open tickets and the last 30 days, so it combines the live position with recent history.",
+      "Use At risk and Breached as filters rather than scanning the list by eye. For deeper charts of breaches over time, see Show SLA breaches in the reports."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does SLA at a glance cover?",
+     "a": "Open tickets by SLA state and how the last 30 days went."
+    },
+    {
+     "q": "How do I filter the list?",
+     "a": "Click At risk or Breached."
+    }
+   ]
+  },
+  "tickets-needing-attention": {
+   "sections": [
+    {
+     "h2": "Tickets near or past a target",
+     "body": [
+      "Tickets needing attention lists tickets approaching or past a target. It is the working list behind the summary.",
+      "Open a ticket's SLA to see its clocks and history."
+     ]
+    },
+    {
+     "h2": "Exempting or extending",
+     "body": [
+      "From a ticket's SLA you can exempt or extend it, with a reason, if you are allowed to. The reason is part of the action.",
+      "Whether the options appear depends on your permission."
+     ]
+    },
+    {
+     "h2": "With the rest of the module",
+     "body": [
+      "SLA at a glance lets you filter this list by clicking At risk or Breached. The clocks themselves follow what is set in New policy and New calendar.",
+      "Refresh reads the summary and the list again now, which is useful before you decide what to act on."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What can I do from a ticket's SLA?",
+     "a": "See its clocks and history, and exempt or extend it, with a reason, if you are allowed to."
+    }
+   ]
+  },
+  "new-policy": {
+   "sections": [
+    {
+     "h2": "What a policy defines",
+     "body": [
+      "New policy is where you build a service rule. You choose which tickets it matches, set the response and resolution targets, the warning threshold, who is escalated to and when the clock pauses.",
+      "That covers both what the target is and what happens as it nears."
+     ]
+    },
+    {
+     "h2": "Calendars",
+     "body": [
+      "A policy relies on a calendar for working time. It uses its own calendar, else the client's, else the default. New calendar is where you set weekly hours and timezone, add holidays, or make it round-the-clock.",
+      "Pausing the clock is also part of the policy."
+     ]
+    },
+    {
+     "h2": "Seeing the effect",
+     "body": [
+      "Once policies exist, SLA at a glance shows open tickets by SLA state, and Tickets needing attention lists those approaching or past a target.",
+      "Think through the matching rule, since it decides which tickets the targets apply to."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What can I set in a new policy?",
+     "a": "Which tickets it matches, response and resolution targets, the warning threshold, who is escalated to and when the clock pauses."
+    },
+    {
+     "q": "Which calendar does a policy use?",
+     "a": "Its own, else the client's, else the default."
+    }
+   ]
+  },
+  "new-calendar": {
+   "sections": [
+    {
+     "h2": "Working hours and timezone",
+     "body": [
+      "New calendar sets the weekly hours and timezone, adds holidays, or makes it round-the-clock.",
+      "It defines when time counts toward a target."
+     ]
+    },
+    {
+     "h2": "How a policy picks a calendar",
+     "body": [
+      "A policy uses its own calendar, else the client's, else the default. So a calendar you create can be attached to a policy, or serve a client.",
+      "New policy is where the targets themselves are set."
+     ]
+    },
+    {
+     "h2": "What to check",
+     "body": [
+      "Confirm the timezone and holidays, as they shape when response and resolution time counts.",
+      "Results show in SLA at a glance and Tickets needing attention."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can a calendar be round-the-clock?",
+     "a": "Yes."
+    },
+    {
+     "q": "What if a policy has no calendar of its own?",
+     "a": "It uses the client's, else the default."
+    }
+   ]
+  }
+ },
+ "platform-health": {
+  "_module": {
+   "sections": [
+    {
+     "h2": "A health page written for people",
+     "body": [
+      "Platform Health answers one question first: are customers affected? Green means everything works. Red says in one sentence what customers are feeling and which part to fix first, and the button takes you there. The page checks by itself every 30 seconds, and Refresh checks again right away.",
+      "Working well lists the parts of Servexa that are fine, each with one number, and there is nothing to do there."
+     ]
+    },
+    {
+     "h2": "When something needs you",
+     "body": [
+      "Needs fixing now appears only while something is broken, most important first. Worth a look covers things that are not broken but someone should check, such as tickets past their deadline, and appears only when there are some. Open a part opens the details of any part on the right: what it does, how it is doing and its numbers.",
+      "For your developer holds the raw numbers, such as uptime, version, error rate and response times, folded away until needed."
+     ]
+    },
+    {
+     "h2": "The job queue",
+     "body": [
+      "Background work has its own view. The queue shows how many jobs are waiting, running, failed and trying again, or gave up. Show jobs filters by All, Waiting, Running or Needs attention, and Jobs lists every job with its attempts, next run and last error.",
+      "Jobs that gave up appears while jobs have used all their attempts, and By job type gives one row per job type with its counters."
+     ]
+    }
+   ]
+  },
+  "are-customers-affected": {
+   "sections": [
+    {
+     "h2": "The first answer",
+     "body": [
+      "Are customers affected? is the headline of the page. Green means everything works. Red tells you, in one sentence, what customers are feeling and which part to fix first.",
+      "The button takes you there, so you go straight to the part that matters."
+     ]
+    },
+    {
+     "h2": "What follows it",
+     "body": [
+      "If red, Needs fixing now lists what is broken, most important first. Worth a look shows items that are not broken. Working well lists the parts that are fine.",
+      "You can also select a part with Open a part to read its details."
+     ]
+    },
+    {
+     "h2": "Staying current",
+     "body": [
+      "The page checks by itself every 30 seconds, and the line beside Refresh says when it last did. Refresh checks again right away.",
+      "The raw numbers for your developer are kept in For your developer, so this headline stays readable for everyone."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does green mean?",
+     "a": "Everything works."
+    },
+    {
+     "q": "How often does the page check?",
+     "a": "By itself every 30 seconds."
+    }
+   ]
+  },
+  "open-a-part": {
+   "sections": [
+    {
+     "h2": "Details for one part",
+     "body": [
+      "Open a part: select a part to open its details on the right. You see what it does, how it is doing right now and its numbers.",
+      "It turns a name on the page into an understandable explanation."
+     ]
+    },
+    {
+     "h2": "Where the parts come from",
+     "body": [
+      "Working well lists the parts of Servexa that are fine, each with one number. Needs fixing now lists those that are broken. Selecting a part from either view gives the detail panel.",
+      "Worth a look lists things that are not broken but need a check."
+     ]
+    },
+    {
+     "h2": "Going further",
+     "body": [
+      "If your developer needs the raw data, For your developer holds uptime, version, error rate and response times.",
+      "The panel shows how a part is doing right now, so use Refresh if you want to check again immediately."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does the panel show?",
+     "a": "What the part does, how it is doing right now and its numbers."
+    }
+   ]
+  },
+  "worth-a-look": {
+   "sections": [
+    {
+     "h2": "Not broken, but check",
+     "body": [
+      "Worth a look holds things that are not broken but someone should check, such as tickets past their deadline.",
+      "It is for early attention, before something turns into a problem."
+     ]
+    },
+    {
+     "h2": "When it appears",
+     "body": [
+      "It is shown only when there are some items. If the section is missing, there is nothing to check.",
+      "Needs fixing now is the counterpart for things that are broken."
+     ]
+    },
+    {
+     "h2": "Following up",
+     "body": [
+      "You can select a part with Open a part for more detail. Tickets past their deadline relate to the targets in SLA policies, where SLA at a glance and Tickets needing attention track them.",
+      "Refresh checks again right away if you have made a change."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is Worth a look always visible?",
+     "a": "No, only when there are some."
+    },
+    {
+     "q": "Give an example.",
+     "a": "Tickets past their deadline."
+    }
+   ]
+  },
+  "needs-fixing-now": {
+   "sections": [
+    {
+     "h2": "What is broken",
+     "body": [
+      "Needs fixing now is shown only while something is broken, with the most important first. Each item says what is wrong, what it means for people and the steps to take.",
+      "This keeps the page practical, since each item comes with its next steps."
+     ]
+    },
+    {
+     "h2": "The technical side",
+     "body": [
+      "The raw error for your developer is under Technical details. You can hand it over without reading it yourself.",
+      "For your developer also holds the raw numbers such as uptime and error rate."
+     ]
+    },
+    {
+     "h2": "Links to the headline",
+     "body": [
+      "The Are customers affected? headline points you at the first part to fix, and its button takes you there.",
+      "When nothing is broken, this section is not shown, and Worth a look or Working well carry the rest."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "When is this section shown?",
+     "a": "Only while something is broken."
+    },
+    {
+     "q": "Where is the raw error?",
+     "a": "Under Technical details."
+    }
+   ]
+  },
+  "for-your-developer": {
+   "sections": [
+    {
+     "h2": "The raw numbers",
+     "body": [
+      "For your developer holds uptime, version, error rate and response times. They are folded away until someone needs them.",
+      "The rest of the page avoids jargon, so this is where the technical figures go."
+     ]
+    },
+    {
+     "h2": "Related places",
+     "body": [
+      "Needs fixing now keeps the raw error under Technical details. Open a part shows a part's numbers.",
+      "The queue figures sit lower, covering waiting, running, failed and gave-up jobs."
+     ]
+    },
+    {
+     "h2": "Usage",
+     "body": [
+      "Open it when a developer asks for specifics, and leave it folded otherwise.",
+      "Refresh checks again right away, and the page also checks every 30 seconds."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is in this section?",
+     "a": "Uptime, version, error rate and response times."
+    },
+    {
+     "q": "Is it open by default?",
+     "a": "No, it is folded away until needed."
+    }
+   ]
+  },
+  "jobs-that-gave-up": {
+   "sections": [
+    {
+     "h2": "Jobs out of attempts",
+     "body": [
+      "Jobs that gave up is shown while jobs have used all their attempts. It lists those jobs so you can fix the cause and requeue them.",
+      "It matters because these jobs will not retry by themselves."
+     ]
+    },
+    {
+     "h2": "In the queue overview",
+     "body": [
+      "The queue counts jobs waiting, running, failed and trying again, or gave up. Show jobs with Needs attention narrows the list, and Jobs shows each job's attempts, next run and last error.",
+      "By job type breaks the counters down by type."
+     ]
+    },
+    {
+     "h2": "What to do",
+     "body": [
+      "Use the last error to find the cause, fix it, then requeue.",
+      "Refresh reloads the queue numbers and the job list."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "When does this section appear?",
+     "a": "While jobs have used all their attempts."
+    },
+    {
+     "q": "What can I do there?",
+     "a": "Fix the cause and requeue the jobs."
+    }
+   ]
+  },
+  "by-job-type": {
+   "sections": [
+    {
+     "h2": "One row per type",
+     "body": [
+      "By job type opens to one row per job type with its counters. A type name filters the list below.",
+      "It is a way to see which kinds of work are healthy."
+     ]
+    },
+    {
+     "h2": "With the queue",
+     "body": [
+      "The queue gives overall numbers: waiting, running, failed and trying again, or gave up. By job type splits them.",
+      "Show jobs filters by All, Waiting, Running or Needs attention, and Jobs lists attempts, next run and last error."
+     ]
+    },
+    {
+     "h2": "Using it",
+     "body": [
+      "Select a type name to filter the Jobs list to that type.",
+      "Jobs that gave up shows when jobs have run out of attempts, and Refresh reloads the numbers."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does clicking a type name do?",
+     "a": "It filters the list below."
+    }
+   ]
+  }
+ },
+ "menus-portals": {
+  "_module": {
+   "sections": [
+    {
+     "h2": "How navigation is built",
+     "body": [
+      "Menus & Portals covers what appears in the sidebar and who can reach it. Settings in the sidebar has its own section, with personal settings (Profile, Appearance) first, then the Workspace and Email pages for people allowed to change them.",
+      "The sidebar is edited per portal. Portal picks the one you want, and Portals lists each portal's name, base path and the user types that land in it."
+     ]
+    },
+    {
+     "h2": "Entries and groups",
+     "body": [
+      "What an entry does explains that an entry is shown only to people who hold View on its page. Sidebar groups are the headings entries sit under, in the order the sidebar shows them. Add entry, Add group and Add portal create each piece.",
+      "Hiding or editing an entry never grants or removes access."
+     ]
+    },
+    {
+     "h2": "Pages and permissions",
+     "body": [
+      "Menus and sub-menus lists each menu with its sub-menus, route and feature flag. How a page opens says a page opens for a user who holds the action on the menu or sub-menu named. Add page key, Add menu, Actions and Add action define these pieces, while grants are edited per role under Roles & Permissions."
+     ]
+    }
+   ]
+  },
+  "settings-in-the-sidebar": {
+   "sections": [
+    {
+     "h2": "Where settings live",
+     "body": [
+      "Settings has its own section in the sidebar. Personal settings, Profile and Appearance, come first.",
+      "The Workspace and Email pages follow for people allowed to change them."
+     ]
+    },
+    {
+     "h2": "What those pages include",
+     "body": [
+      "They cover canned replies, SLA policies, menus, integrations, email and more. SLA policies, for example, is described in its own module.",
+      "Menus is covered in this module."
+     ]
+    },
+    {
+     "h2": "Who sees what",
+     "body": [
+      "Not everyone sees every page. What an entry does explains that an entry is shown only to people who hold View on its page.",
+      "Sidebar groups set the heading order."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What comes first in Settings?",
+     "a": "Personal settings: Profile and Appearance."
+    },
+    {
+     "q": "Who sees the Workspace and Email pages?",
+     "a": "The people allowed to change them."
+    }
+   ]
+  },
+  "what-an-entry-does": {
+   "sections": [
+    {
+     "h2": "Who sees an entry",
+     "body": [
+      "An entry is shown only to people who hold View on its page. Add entry adds a link to a page in a portal's sidebar, where you choose its group, page and order.",
+      "It therefore controls what appears, not what is allowed."
+     ]
+    },
+    {
+     "h2": "Not an access control",
+     "body": [
+      "Hiding or editing an entry never grants or removes access. Access comes from permissions.",
+      "How a page opens explains the rule: the user must hold the action on the menu or sub-menu."
+     ]
+    },
+    {
+     "h2": "Related topics",
+     "body": [
+      "Sidebar groups decide which heading an entry sits under, and grants are edited per role under Roles & Permissions.",
+      "Use Portal to pick which sidebar you are editing."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does hiding an entry remove access?",
+     "a": "No. It never grants or removes access."
+    },
+    {
+     "q": "Who sees an entry?",
+     "a": "People who hold View on its page."
+    }
+   ]
+  },
+  "sidebar-groups": {
+   "sections": [
+    {
+     "h2": "Headings in order",
+     "body": [
+      "Sidebar groups are the headings entries sit under, in the order the sidebar shows them.",
+      "A switched-off group is listed last."
+     ]
+    },
+    {
+     "h2": "Creating groups",
+     "body": [
+      "Add group creates a new heading. Its code is fixed once created.",
+      "Add entry then places a link under a group, with a page and order."
+     ]
+    },
+    {
+     "h2": "Context",
+     "body": [
+      "Entries only show to those who hold View, as explained in What an entry does. Groups are per portal, chosen with Portal.",
+      "Portals list the navigation each user type lands in."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Where do switched-off groups appear?",
+     "a": "They are listed last."
+    },
+    {
+     "q": "Can I change a group's code?",
+     "a": "No, its code is fixed once created."
+    }
+   ]
+  },
+  "portals": {
+   "sections": [
+    {
+     "h2": "What a portal is here",
+     "body": [
+      "Portals lists each portal's name, base path and the user types that land in it.",
+      "Add portal configures the navigation of another portal and which user types land in it."
+     ]
+    },
+    {
+     "h2": "Navigation only",
+     "body": [
+      "Adding one configures its navigation only; its pages are application code. So a portal entry does not create pages.",
+      "Portal picks the portal whose sidebar you want to edit."
+     ]
+    },
+    {
+     "h2": "Connections",
+     "body": [
+      "Sidebar groups and entries are edited per portal. Permissions still decide who can open pages, as in How a page opens.",
+      "Settings in the sidebar is an example of navigation within a portal."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does adding a portal create pages?",
+     "a": "No. Its pages are application code."
+    },
+    {
+     "q": "What does Portals show?",
+     "a": "Each portal's name, base path and the user types that land in it."
+    }
+   ]
+  },
+  "how-a-page-opens": {
+   "sections": [
+    {
+     "h2": "The rule",
+     "body": [
+      "A page opens for a user who holds the action on the menu or sub-menu named here.",
+      "Add page key registers a page and chooses the permission and action it requires."
+     ]
+    },
+    {
+     "h2": "Where grants happen",
+     "body": [
+      "Grants themselves are edited per role under Roles & Permissions, in The permission matrix.",
+      "Actions are the things a role can be allowed to do, View, Edit, Manage and so on, and Add action creates a new one."
+     ]
+    },
+    {
+     "h2": "Relation to entries",
+     "body": [
+      "An entry is shown only to people who hold View on its page, so sidebar visibility and page access line up.",
+      "Hiding or editing an entry never grants or removes access."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Where are grants edited?",
+     "a": "Per role under Roles & Permissions."
+    },
+    {
+     "q": "What opens a page?",
+     "a": "Holding the action on the menu or sub-menu named."
+    }
+   ]
+  },
+  "menus-and-sub-menus": {
+   "sections": [
+    {
+     "h2": "The list",
+     "body": [
+      "Menus and sub-menus shows each menu with its sub-menus, route and feature flag.",
+      "Add menu creates a menu, and sub-menus are added from the row's Add sub-menu button."
+     ]
+    },
+    {
+     "h2": "Removal and grants",
+     "body": [
+      "A row that is in use is deactivated rather than deleted. Creating one grants nothing to anybody.",
+      "Access is given in Roles & Permissions."
+     ]
+    },
+    {
+     "h2": "Connections",
+     "body": [
+      "The feature flag shown ties to the Feature Flags module, where Enable / disable changes it for everyone online.",
+      "How a page opens explains how these menus gate pages."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What happens to a menu in use?",
+     "a": "It is deactivated rather than deleted."
+    },
+    {
+     "q": "Does creating a menu grant access?",
+     "a": "No, it grants nothing to anybody."
+    }
+   ]
+  }
+ },
+ "reports-analytics": {
+  "_module": {
+   "sections": [
+    {
+     "h2": "Reports at the top level",
+     "body": [
+      "Reports & Analytics starts with All reports, the full list of individual reports, each with its own filters and exports. Grid or list shows them as cards or as a compact list, and your choice is remembered. My exports opens your list of CSV exports with their progress and a download button.",
+      "Open a report to work with it: Reports explains how to filter by date, application, client, team or person and to group rows."
+     ]
+    },
+    {
+     "h2": "Inside a report",
+     "body": [
+      "Filters pick a date range and narrow by application, client, team or person. The address keeps your choices, so you can share the link. Period offers Today, yesterday, this week, this month, this year, or Custom. Headline numbers give totals for the choice, Charts show trends and breakdowns, and The data lists one row per group or ticket. Group by regroups the breakdown, and Show SLA breaches adds the breach line to the chart.",
+      "Refresh runs the report again with the current filters."
+     ]
+    },
+    {
+     "h2": "Getting data out",
+     "body": [
+      "Export downloads a report as CSV or PDF with the period and filters written on it. Export CSV asks for the whole report as a CSV, prepared in the background, and Your exports shows each export's state.",
+      "Customer feedback, with Report filters, Feedback summary and Feedback responses, is the part of the reports that covers customer ratings; the dedicated Customer feedback page covers the same ground in more detail."
+     ]
+    }
+   ]
+  },
+  "report-filters": {
+   "sections": [
+    {
+     "h2": "Narrowing a report",
+     "body": [
+      "Report filters narrow the report by application, client, team or agent. Active filters show as chips you can remove.",
+      "Removing a chip widens the report again."
+     ]
+    },
+    {
+     "h2": "Related controls",
+     "body": [
+      "Date choices come from Period or Date range, where you pick a quick range or Custom for exact dates. Group by regroups the breakdown.",
+      "Filters in a report also keep your choices in the address, so you can share the link."
+     ]
+    },
+    {
+     "h2": "Where it applies",
+     "body": [
+      "The same filters shape the Customer feedback figures, including Feedback summary and Feedback responses.",
+      "Exports carry the period and filters written on them."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What can I filter by?",
+     "a": "Application, client, team or agent."
+    },
+    {
+     "q": "How do I remove a filter?",
+     "a": "Active filters show as chips you can remove."
+    }
+   ]
+  },
+  "customer-feedback": {
+   "sections": [
+    {
+     "h2": "Ratings in reports",
+     "body": [
+      "Customer feedback shows the ratings customers gave after a ticket or chat ended, for the period and filters above.",
+      "It follows the Report filters you chose."
+     ]
+    },
+    {
+     "h2": "Its parts",
+     "body": [
+      "Feedback summary gives the counts and satisfaction, and Feedback responses lists one row per response.",
+      "The separate Customer feedback module goes into the insight cards and tabs."
+     ]
+    },
+    {
+     "h2": "Using it",
+     "body": [
+      "Change the period or filters to change what is shown.",
+      "Exports of the report carry the period and filters written on them."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does it show?",
+     "a": "The ratings customers gave after a ticket or chat ended."
+    },
+    {
+     "q": "Which range does it cover?",
+     "a": "The period and filters above."
+    }
+   ]
+  },
+  "feedback-summary": {
+   "sections": [
+    {
+     "h2": "The numbers",
+     "body": [
+      "Feedback summary shows responses, satisfaction (Good or Best), the Bad, Good and Best counts and how many came with a comment.",
+      "It condenses the period into a few figures."
+     ]
+    },
+    {
+     "h2": "Reading satisfaction",
+     "body": [
+      "Satisfaction counts Good or Best ratings. The three counts show how responses split across Bad, Good and Best.",
+      "Feedback responses lists the individual rows behind these counts."
+     ]
+    },
+    {
+     "h2": "Context",
+     "body": [
+      "It reflects the Report filters and period you set, under Customer feedback.",
+      "The Customer feedback module has Satisfaction and Ratings cards along similar lines."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How is satisfaction defined?",
+     "a": "As Good or Best."
+    },
+    {
+     "q": "Does it show comments?",
+     "a": "It shows how many responses came with a comment."
+    }
+   ]
+  },
+  "feedback-responses": {
+   "sections": [
+    {
+     "h2": "One row each",
+     "body": [
+      "Feedback responses has one row per response, with the customer, rating, comment, ticket or chat and agent.",
+      "Open a row for the full response."
+     ]
+    },
+    {
+     "h2": "Relation to the summary",
+     "body": [
+      "Feedback summary gives the totals, and Feedback responses is the detail behind them.",
+      "Both follow Report filters."
+     ]
+    },
+    {
+     "h2": "Details",
+     "body": [
+      "Each row ties a rating to the ticket or chat and the agent involved.",
+      "The Customer feedback module's Responses topic adds the Follow up button."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does each row include?",
+     "a": "Customer, rating, comment, ticket or chat and agent."
+    },
+    {
+     "q": "How do I see more?",
+     "a": "Open a row for the full response."
+    }
+   ]
+  },
+  "reports": {
+   "sections": [
+    {
+     "h2": "Open a report",
+     "body": [
+      "Reports: open one to filter it by date, application, client, team or person and to group its rows.",
+      "All reports lists them, each with its own filters and exports."
+     ]
+    },
+    {
+     "h2": "Controls",
+     "body": [
+      "Period and Date range set time. Group by regroups the breakdown, and the list depends on the report. Refresh runs it again.",
+      "Grid or list changes the layout, and your choice is remembered."
+     ]
+    },
+    {
+     "h2": "Output",
+     "body": [
+      "Export downloads CSV or PDF with the period and filters written on it. Export CSV and Your exports handle large ones.",
+      "The address keeps your choices, so you can share the link."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I share a filtered report?",
+     "a": "Yes. The address keeps your choices, so you can share the link."
+    },
+    {
+     "q": "Is the Group by list the same everywhere?",
+     "a": "No, it depends on the report."
+    }
+   ]
+  },
+  "export-csv": {
+   "sections": [
+    {
+     "h2": "Whole report as CSV",
+     "body": [
+      "Export CSV asks for the whole report as a CSV. It is prepared in the background and you are notified when it is ready to download.",
+      "You do not need to wait on the page."
+     ]
+    },
+    {
+     "h2": "Follow its progress",
+     "body": [
+      "My exports opens your list of CSV exports with their progress and a download button. Your exports shows each export's state.",
+      "The list updates by itself while exports are being prepared."
+     ]
+    },
+    {
+     "h2": "Related",
+     "body": [
+      "Export can also download a report as CSV or PDF with the period and filters written on it.",
+      "Customer feedback has its own Export of matching responses."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do I wait for the export?",
+     "a": "No. It is prepared in the background and you are notified."
+    },
+    {
+     "q": "Where do I find it?",
+     "a": "In My exports."
+    }
+   ]
+  },
+  "charts": {
+   "sections": [
+    {
+     "h2": "Trends and breakdowns",
+     "body": [
+      "Charts show trends and breakdowns. Hover a line, or use the arrow keys, to read exact values.",
+      "The table below has every row."
+     ]
+    },
+    {
+     "h2": "SLA line",
+     "body": [
+      "Show SLA breaches adds the breach line to the chart, so you can see when targets were missed.",
+      "Group by regroups the breakdown."
+     ]
+    },
+    {
+     "h2": "Context",
+     "body": [
+      "Headline numbers give totals and The data lists rows.",
+      "Filters and Period change what the chart draws."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How do I read exact values?",
+     "a": "Hover a line, or use the arrow keys."
+    },
+    {
+     "q": "Where are all rows?",
+     "a": "In the table below."
+    }
+   ]
+  },
+  "the-data": {
+   "sections": [
+    {
+     "h2": "The rows",
+     "body": [
+      "The data gives one row per group or ticket.",
+      "Rows with an id link straight to the ticket, article or the filtered ticket list."
+     ]
+    },
+    {
+     "h2": "Regrouping",
+     "body": [
+      "Group by regroups the breakdown, and Charts draw from the same figures.",
+      "Headline numbers give the totals."
+     ]
+    },
+    {
+     "h2": "Using it",
+     "body": [
+      "Filters and Period decide what rows appear. Refresh runs it again.",
+      "Export downloads it as CSV or PDF."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does a row represent?",
+     "a": "One group or ticket."
+    },
+    {
+     "q": "Can rows link out?",
+     "a": "Rows with an id link to the ticket, article or filtered ticket list."
+    }
+   ]
+  },
+  "your-exports": {
+   "sections": [
+    {
+     "h2": "Export states",
+     "body": [
+      "Your exports shows each export's state: queued, generating, ready or failed.",
+      "A failed one says why."
+     ]
+    },
+    {
+     "h2": "Downloading",
+     "body": [
+      "A ready one can be downloaded until it expires.",
+      "My exports opens this list with a download button."
+     ]
+    },
+    {
+     "h2": "Keeping up",
+     "body": [
+      "Refresh reloads the list, and it also updates by itself while exports are being prepared.",
+      "Export CSV starts one."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What states can an export have?",
+     "a": "Queued, generating, ready or failed."
+    },
+    {
+     "q": "Can I download forever?",
+     "a": "A ready one can be downloaded until it expires."
+    }
+   ]
+  }
+ }
+}

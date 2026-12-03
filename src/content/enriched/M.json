@@ -1,0 +1,1018 @@
+{
+ "platform": {
+  "sections": [
+   {
+    "h2": "Applications as the unit of support",
+    "body": [
+     "In Servexa, each connected product is an application. Registering one generates its code and a ticket prefix, and shows a one-time integration key straight after. An application page then brings together its overview, integration, team, users, support tickets, feature suggestions, ownership, development access, activity and settings.",
+     "Every application has an assigned Manager, and every ticket and feature suggestion from that application routes to them. A team leader can be assigned or reassigned from the application, and teams still waiting for a leader are listed so nothing is left unowned."
+    ]
+   },
+   {
+    "h2": "Clients and their support terms",
+    "body": [
+     "Beyond applications, Servexa groups work under clients. A client record holds its profile, contacts, documents, support plan, escalation rules and custom instructions that agents should read before working that client's tickets.",
+     "The Effective SLA view shows the response and resolution targets that actually apply to a client by priority, including the calendar and escalation steps. The Applications and Clients guides describe these screens in detail."
+    ]
+   },
+   {
+    "h2": "A knowledge base beside the queue",
+    "body": [
+     "The Knowledge Center keeps articles, an FAQ, Common Issues and RCA entries, and Release Notes. Everyone can read and search it, while only the owning team and administrators add or change articles.",
+     "Articles can be limited to staff or opened to customers of a chosen application once published. The Knowledge Base guide also covers how the section is doing, including views, searches and how often suggestions shown while someone writes a ticket were opened.",
+     "Servexa also records who owns each application. Profile and ownership lists the primary support owner, backup agents and team, support readiness and category routing, which says which team takes which kind of ticket. It then covers modules, environments, dependencies, documentation and contacts, and configuration notes, each list with its own Save where you may edit.",
+     "Tables across the platform behave consistently, with chosen columns, row selection for export and page totals for the current filters."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is an application in Servexa?",
+    "a": "An application is a registered external product. Servexa generates its code and ticket prefix, and shows a one-time integration key after registration."
+   },
+   {
+    "q": "Who receives tickets from a connected application?",
+    "a": "Every ticket and feature from an application routes to its assigned Manager, then flows down to team leaders and members."
+   },
+   {
+    "q": "Can customers read the knowledge base?",
+    "a": "An article can be visible to staff only, or also to customers of the chosen application once it is published."
+   }
+  ]
+ },
+ "how-it-works": {
+  "sections": [
+   {
+    "h2": "What happens when you register a product",
+    "body": [
+     "Registering an application creates its code and ticket prefix and shows the integration key once. The connection then moves through a lifecycle: pending, active, rejected or revoked. Connection status is the most important fact on the Integration tab, and approving or rejecting a request, or generating the first API key, happens there.",
+     "Once the connection is active, the application may submit support tickets and feature suggestions. Servexa also gives each application a Base URL and a widget address to copy into the product."
+    ]
+   },
+   {
+    "h2": "Routing follows people and availability",
+    "body": [
+     "Routing reads a routing profile for each person: support level, skills and capacity. Staff can be marked Active, Away or On break, optionally with a note and an end time, so tickets and chats are routed around them.",
+     "The chain in Teams & People runs from project to manager to team leader to members, with each person's current workload shown where you may see it."
+    ]
+   },
+   {
+    "h2": "Closing the loop",
+    "body": [
+     "When a ticket or chat ends, customers rate it. The ratings feed Reports & Analytics, where you can filter by application, client, team or agent. If a connected application needs to know about changes, an outbound webhook can be called whenever a ticket or feature suggestion changes status, with deliveries logged and failed ones retried by hand once the receiving end is fixed.",
+     "Developers have a path of their own. After an application is registered, its developer can be invited by email to the Developer Workspace, and the Claude plugin reads the live integration contract against the active version.",
+     "Public issue reporting adds an entry point for people who cannot sign in. A public code lets visitors report sign-in or sign-up problems, and it can be regenerated if it leaked. Requests reach Servexa whether the customer is signed in or not."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What states can a connection be in?",
+    "a": "The Integration tab shows pending, active, rejected or revoked."
+   },
+   {
+    "q": "How are people marked unavailable?",
+    "a": "Staff can be set to Active, Away or On break, with an optional note and end time, and routing works around them."
+   },
+   {
+    "q": "Can a connected product be notified of status changes?",
+    "a": "Yes. An outbound webhook address can be saved per application, and Servexa calls it whenever a ticket or feature suggestion changes status."
+   }
+  ]
+ },
+ "features/ticket-workflow": {
+  "sections": [
+   {
+    "h2": "Working the list",
+    "body": [
+     "Servexa's tables share the same controls everywhere. Customize Columns lets you choose which columns show, their order and what is pinned, and the choice is remembered for that table. You can tick rows, or the header box for a page, to export just those or act on several at once.",
+     "On an application or client page, tickets appear with number, title, status and who it is with, while priority and type are available through Customize Columns. Search by number, title or words, and narrow with filters shown as removable chips."
+    ]
+   },
+   {
+    "h2": "Handoff notes that travel with the ticket",
+    "body": [
+     "Agents insert checklists into Troubleshooting performed when they transfer a ticket or chat, or send a ticket to Development. Inserting adds the steps, fills in the details and leaves blanks for the agent, so the next person sees what was already tried.",
+     "Administrators edit the wording of these checklists and of the emails the platform sends. Placeholders in the text are filled in by the application for each recipient."
+    ]
+   },
+   {
+    "h2": "Customer-side visibility",
+    "body": [
+     "Customers who report an issue from a connected product receive a verification link by email. Opening it while signed in lets them follow the ticket and chat with the Support team about it. If that email cannot be sent, the report is still saved and the ticket number lets them quote it when contacting Support.",
+     "Users linked to an application see its tickets, chats and feature suggestions in their portal.",
+     "The Knowledge Center can suggest articles while someone writes a ticket, and the knowledge base reports how often those suggestions were opened and found helpful afterwards. That deflection signal shows whether published guidance is answering questions before they become tickets.",
+     "Articles that explain a root cause, impact, resolution and prevention can be linked to the tickets they were written for."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can I export tickets from a list?",
+    "a": "Yes. Tick rows, or the header box for the page, to export just those or to act on several at once."
+   },
+   {
+    "q": "What if the verification email cannot be sent?",
+    "a": "The report is still saved. The customer keeps the ticket number and quotes it when contacting Support."
+   },
+   {
+    "q": "Do column choices carry over between tables?",
+    "a": "No. Your column choice is remembered for the table where you made it."
+   }
+  ]
+ },
+ "features/sla-management": {
+  "sections": [
+   {
+    "h2": "Building a policy",
+    "body": [
+     "A new policy starts with which tickets it matches. You then set the response and resolution targets, the warning threshold, who is escalated to and when the clock pauses. The most specific active policy that matches a ticket applies.",
+     "Clients can have escalation rules that say who is notified at what share of the resolution target. With none, the SLA policy's default ladder applies."
+    ]
+   },
+   {
+    "h2": "Calendars and time zones",
+    "body": [
+     "A calendar sets the weekly hours and timezone, lets you add holidays, or can be made round-the-clock. A policy uses its own calendar, otherwise the client's, otherwise the default.",
+     "The Effective SLA view on a client shows the targets that actually apply by priority, with the calendar, escalation steps and any application-specific policies."
+    ]
+   },
+   {
+    "h2": "Watching tickets that need attention",
+    "body": [
+     "The SLA page shows open tickets by SLA state and how the last 30 days went. Clicking At risk or Breached filters the list below. Tickets approaching or past a target are listed, and opening one shows its clocks and history.",
+     "Where you are allowed, you can exempt or extend a ticket's SLA, and a reason is required. The SLA Policies & Performance guide covers each of these screens.",
+     "Each policy also decides when the clock pauses, which matters for tickets waiting on the customer. Ticket clocks and history are visible on the ticket's own SLA view, so a lead can see why a ticket became at risk.",
+     "Because policies, calendars and client escalation rules are separate pieces, an organisation can start with a default calendar and refine it for individual clients and applications as their agreements require."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Which policy applies when several match?",
+    "a": "The most specific active policy that matches the ticket applies."
+   },
+   {
+    "q": "Can an SLA be extended on a single ticket?",
+    "a": "Where you are allowed, you can exempt or extend it, with a reason."
+   },
+   {
+    "q": "What if a policy has no calendar?",
+    "a": "It falls back to the client's calendar, then to the default."
+   }
+  ]
+ },
+ "features/smart-assignment": {
+  "sections": [
+   {
+    "h2": "The routing profile",
+    "body": [
+     "Each person has a routing profile where you choose what they handle: support level, skills and capacity. This decides what the routing engine hands them. L1 and L2 are both Support Agents, and a level can be set apart from the role.",
+     "Availability is set on a staff row as Active, Away or On break, with an optional note and end time."
+    ]
+   },
+   {
+    "h2": "Checking that someone can serve a project",
+    "body": [
+     "When an administrator approves a project that nobody can be assigned to, Servexa shows a warning with a link to Teams. The Routing indicator in Integration Settings states whether someone can be assigned that project's chats and tickets.",
+     "Chat availability also matters. If connected applications are told chat is unavailable, the page says why, usually that no valid Chat Widget URL is in effect."
+    ]
+   },
+   {
+    "h2": "Teams with no leader yet",
+    "body": [
+     "Teams linked to an application that have neither a leader nor a pending invitation are listed as awaiting a leader, so ownership gaps are visible. Each team's invitations show their status, with Resend and Cancel where they apply.",
+     "The Teams & People guide explains the chain from project to manager to team leader to members, along with current workload where you may see it.",
+     "A person's page also shows when the account was created, the last activity and how many teams and projects they have, which helps when deciding who should carry more work.",
+     "Where routing needs a human, the pieces are already in place. A team leader can assign when the team's mode requires it, and an administrator can resolve a project warning before requests start arriving."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What does a routing profile contain?",
+    "a": "Support level, skills and capacity for the person."
+   },
+   {
+    "q": "What happens if I approve a project nobody can serve?",
+    "a": "Servexa shows a warning with a link to Teams."
+   },
+   {
+    "q": "How do teams without a leader show up?",
+    "a": "They are listed as teams awaiting a leader, when they have neither a leader nor a pending invitation."
+   }
+  ]
+ },
+ "features/live-chat": {
+  "sections": [
+   {
+    "h2": "Setting up the widget",
+    "body": [
+     "Chat depends on two addresses in Integration Settings. The Servexa API address is entered without /api/v1 and must use https. The Chat Widget URL is the exact address of servexa-chat-widget.js on the web host, not the API host, and connected applications load the chat from it.",
+     "Test widget URL fetches the address and checks that it really serves the chat widget. Nothing is saved by the test. Saved addresses apply without a rebuild, and other servers pick them up within about half a minute."
+    ]
+   },
+   {
+    "h2": "Chats in the client record",
+    "body": [
+     "On a client page, Chats & communication lists each chat with who it was with, the application, its state and when it started. Click a row to read the conversation.",
+     "Clients also keep a full history that places tickets, chats and other records together, newest first."
+    ]
+   },
+   {
+    "h2": "Private conversations between staff",
+    "body": [
+     "Chat in Servexa covers live conversations with customers and private conversations between staff. Different kinds of events, such as a new chat, a team message or an escalation, can each be given their own sound.",
+     "Administrators set default sounds by event type and role, and everyone can still choose their own in Profile.",
+     "Chat and tickets share the same people, so availability and capacity set in the routing profile apply here too. Staff marked Away or On break are routed around.",
+     "Remove saved addresses falls back to the server configuration, and a blank field uses the server configuration as well. Chat availability notices explain when connected applications are told chat is unavailable."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Where does the chat widget load from?",
+    "a": "From the Chat Widget URL, the address of servexa-chat-widget.js on the web host."
+   },
+   {
+    "q": "Can I check the widget address before saving?",
+    "a": "Yes. Test widget URL checks the address and saves nothing."
+   },
+   {
+    "q": "Are staff conversations visible to customers?",
+    "a": "No. Conversations between staff are private from customers."
+   }
+  ]
+ },
+ "features/feature-suggestions": {
+  "sections": [
+   {
+    "h2": "Reviewing a suggestion",
+    "body": [
+     "Each suggestion shows its number, title and status, the description, the stated business need and, once rejected, the reason. During review you can approve or reject it, ask for clarification, or move it through its next status.",
+     "For a suggestion that came from a connected product, Servexa also records the product's own reference and reporter."
+    ]
+   },
+   {
+    "h2": "Submitting an idea",
+    "body": [
+     "Under What would you like to see?, you choose the application, give the suggestion a short title, describe what you want and optionally say why you need it. Screenshots or mock-ups can be attached as images, PDF, text, CSV, JSON, Office files or zip, up to 10 MB each.",
+     "Once submitted, you can follow it in Servexa."
+    ]
+   },
+   {
+    "h2": "Suggestions inside the rating flow",
+    "body": [
+     "After a customer picks a rating, they can choose from that rating's active suggestions, and each pick is added to their comment. Administrators see how many active and inactive suggestions each rating has, and a rating with none shows customers only the comment box.",
+     "Release notes then close the loop. A release lists each feature, improvement, bug fix and known limitation with links to the ticket or article behind it. See the Feature Suggestions and Release Notes guides.",
+     "Administrators decide what customers see during rating. Suggestions per rating are active or inactive, and the counts show how many of each exist. Changes apply to the next customer, so a team can refine the prompts without affecting anyone mid-way.",
+     "Suggestions can also be raised by staff for their own applications, and Servexa shows the status each one has reached so submitters know where it stands in review."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What can be attached to a suggestion?",
+    "a": "Images, PDF, text, CSV, JSON, Office files or zip, up to 10 MB each."
+   },
+   {
+    "q": "What is recorded for suggestions from connected products?",
+    "a": "The product's own reference and the reporter."
+   },
+   {
+    "q": "Is a reason recorded when a suggestion is rejected?",
+    "a": "Yes. The suggestion shows the reason once it is rejected."
+   }
+  ]
+ },
+ "features/role-based-access": {
+  "sections": [
+   {
+    "h2": "The permission matrix",
+    "body": [
+     "Roles & Permissions shows rows for menus and sub-menus and columns for actions. Ticking a box grants that action on that menu. A role has a name, is built in or custom, active or not, and states what it is for.",
+     "The Super Admin role is locked, and without the Manage permission you can only look. You can open or close every menu at once, or tick or clear everything a role may hold."
+    ]
+   },
+   {
+    "h2": "Menus, portals and what people see",
+    "body": [
+     "An entry in a sidebar is shown only to people who hold View on its page. Hiding or editing an entry never grants or removes access. A page opens for a user who holds the action on the named menu or sub-menu, and grants are edited per role.",
+     "Portals have a name, a base path and the user types that land in them. Adding one configures its navigation only, and its pages are application code. A menu that is in use is deactivated rather than deleted, and creating one grants nothing to anybody."
+    ]
+   },
+   {
+    "h2": "Canned reply access as an example",
+    "body": [
+     "Access can be set finely. For canned replies, each role has three switches: Use, Create private and Manage public. A person can have their own setting too, and Reset returns them to follow their role. Changes apply from the person's next request.",
+     "Roles & Permissions is the single place where grants are edited, and Menus & Portals decides how entries are organised. Sidebar groups are the headings entries sit under, in the order the sidebar shows them, with a switched-off group listed last.",
+     "Settings has its own section in the sidebar. Personal settings such as Profile and Appearance come first, and the Workspace and Email pages follow for the people allowed to change them."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does hiding a menu entry remove access?",
+    "a": "No. Hiding or editing an entry never grants or removes access."
+   },
+   {
+    "q": "Can the Super Admin role be edited?",
+    "a": "No. It is locked."
+   },
+   {
+    "q": "How quickly do permission changes apply?",
+    "a": "For canned reply access, a change applies from the person's next request."
+   }
+  ]
+ },
+ "features/reports-analytics": {
+  "sections": [
+   {
+    "h2": "Filters, charts and rows",
+    "body": [
+     "Reports can be narrowed by application, client, team or agent, and active filters show as chips you can remove. Open a report to filter it by date or person and to group its rows.",
+     "Charts show trends and breakdowns. Hover a line, or use the arrow keys, to read exact values. The table below has every row, and rows with an id link straight to the ticket, article or filtered ticket list."
+    ]
+   },
+   {
+    "h2": "Exports",
+    "body": [
+     "Export CSV asks for the whole report, which is prepared in the background, and you are notified when it is ready. Each export shows its state: queued, generating, ready or failed. A failed one says why, and a ready one can be downloaded until it expires."
+    ]
+   },
+   {
+    "h2": "Scheduled reports",
+    "body": [
+     "A new schedule asks what you want to send: a custom report or a ready-made one. It then runs through four steps: what is in it, who gets it, when, and format and delivery. Frequency is daily, weekly or monthly, and each email covers the closed period before it.",
+     "Options let you attach files or send a link, compare with the previous period, and skip a period when nothing happened. Send a test sends what is on screen to yourself or up to five addresses. Sent history records each email, its result and every recipient's outcome. See the Scheduled Reports guide.",
+     "Knowledge base figures cover published articles, views, the helpful ratio, searches and searches with no result, while rankings list most viewed articles and top searches. Together with customer feedback, these let a team see where its guidance helps.",
+     "Every scheduled email starts with the summary board, and the parts that follow are ticked by topic. The numbers are the ones on the Reports page, and each recipient gets their own copy with a link to stop the emails."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How do CSV exports work?",
+    "a": "They are prepared in the background and you are notified when ready. A ready export can be downloaded until it expires."
+   },
+   {
+    "q": "How often can a schedule send?",
+    "a": "Daily, weekly or monthly."
+   },
+   {
+    "q": "Can I preview a scheduled report?",
+    "a": "Yes. Send a test delivers the on-screen report, marked as a test, to yourself or up to five addresses."
+   }
+  ]
+ },
+ "features/customer-ratings": {
+  "sections": [
+   {
+    "h2": "Reading the feedback",
+    "body": [
+     "The Customer Feedback view lists ratings customers gave after a ticket or chat ended, for the selected period and filters. A summary shows responses, satisfaction (Good or Best), the Bad, Good and Best counts and how many came with a comment.",
+     "Each response is a row with the customer, rating, comment, ticket or chat and agent."
+    ]
+   },
+   {
+    "h2": "Following up",
+    "body": [
+     "Open a row for the full response. The Follow up button marks it and opens the ticket or chat, so a low rating leads back to the conversation behind it."
+    ]
+   },
+   {
+    "h2": "Suggestions that shape the comment",
+    "body": [
+     "After a customer chooses a rating, they can select from that rating's active suggestions, and each pick is added to their comment. Counts show how many active and inactive suggestions each rating has.",
+     "Changes apply to the next customer. A rating with no suggestions shows only the comment box. The Customer Feedback and Feature Suggestions guides describe this setup.",
+     "Ratings describe a ticket or chat after it ends, and the feedback responses table keeps them readable. Tables share page and total controls, and column choices can be remembered.",
+     "Administrators set the phrases customers can pick after rating, so the wording matches how the team wants to ask. The Customer Feedback guide describes the summary and responses views together."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What does the feedback summary show?",
+    "a": "Responses, satisfaction (Good or Best), the Bad, Good and Best counts and how many came with a comment."
+   },
+   {
+    "q": "Can I get from a response to its ticket?",
+    "a": "Yes. Follow up marks the response and opens the ticket or chat."
+   },
+   {
+    "q": "When do suggestion changes apply?",
+    "a": "They apply to the next customer."
+   }
+  ]
+ },
+ "features/engineering-handoff": {
+  "sections": [
+   {
+    "h2": "Development access per application",
+    "body": [
+     "Development access lists who may work on an application in the Developer Workspace. Each grant lets a developer, QA tester or team work on the whole application or on chosen modules, and grants can be added or removed.",
+     "From an application, you can invite its developer by email, resend or change the invitation, or open its Developer Workspace, which shows the development board filtered to that application."
+    ]
+   },
+   {
+    "h2": "Building against the contract",
+    "body": [
+     "The Claude plugin guide explains how a developer connects an application to Servexa with the Servexa Claude plugin, against the active version. The plugin reads the live contract, so nothing is downloaded or replaced by hand.",
+     "After a one-time setup per machine, regular use checks whether a repository is current and applies changes on a branch when a new version is released. Commit the two .servexa files the plugin writes, and never paste the guide token into a chat."
+    ]
+   },
+   {
+    "h2": "Versions and change checklists",
+    "body": [
+     "Each version shows its state, when it became active and a summary of changes. You can compare two versions, and by default it is the previous version against the active one.",
+     "For an application, a checklist has one item per change, with breaking changes marked. Recording that an application is integrated notes what a person confirmed, and Servexa does not verify it.",
+     "An application's page offers Developer Workspace as a shortcut, and its Support tickets tab lists tickets for the application with status and who each is with.",
+     "Feature suggestions that reach engineering have already been through review, and release notes close the loop afterwards. A release lists changes with links to the ticket or article behind each one."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the guide token for?",
+    "a": "It is a read-only token for integration documentation, used by the Claude plugin and the update check. It cannot submit tickets."
+   },
+   {
+    "q": "Does Servexa verify that an integration is complete?",
+    "a": "No. Marking it integrated records what a person confirmed."
+   },
+   {
+    "q": "Can developers be limited to parts of an application?",
+    "a": "Yes. A grant can cover the whole application or chosen modules."
+   }
+  ]
+ },
+ "features/canned-replies": {
+  "sections": [
+   {
+    "h2": "Writing a reply",
+    "body": [
+     "A reply has a name, keywords and a message. Keywords start with a slash and are what an agent types to find it. Placeholders in square brackets, such as [customer name] and [agent name], are filled in when the reply is used.",
+     "A public reply is shared with everyone who may use canned replies, while a private one is yours alone. The type cannot change after the reply is added."
+    ]
+   },
+   {
+    "h2": "Using the picker",
+    "body": [
+     "Type / in a chat or ticket box to find a reply by any keyword, insert it, edit it and send it. Nothing is sent automatically.",
+     "A reply can be switched off. It is kept but no longer offered in the chat and ticket boxes, and only replies you may change have the switch."
+    ]
+   },
+   {
+    "h2": "Who may do what",
+    "body": [
+     "A table has one row per role with three switches: Use, Create private and Manage public. Support levels can be set apart from the role as Always on, Always off, or follow the role.",
+     "People with their own setting are listed, where you can change their three switches, see the result, or reset them to follow their role. See the Canned Replies guide.",
+     "The library tells you how many replies you can see, and Learn more explains the picker. Replies can be edited after they are added, except for their type.",
+     "Because access is set per role and per person, a team can let agents use replies while keeping edits to the shared library with the people who maintain it. L1 and L2 agents are both Support Agents, and their level can be set apart from their role."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Are replies sent automatically?",
+    "a": "No. You find, insert and edit a reply, then send it yourself."
+   },
+   {
+    "q": "Can a public reply be made private later?",
+    "a": "No. The type cannot change after the reply is added."
+   },
+   {
+    "q": "What happens to a switched-off reply?",
+    "a": "It is kept but not offered in the chat and ticket boxes."
+   }
+  ]
+ },
+ "features/audit-trail": {
+  "sections": [
+   {
+    "h2": "The health view",
+    "body": [
+     "Platform health starts with one question: are customers affected? Green means everything works. Red says in one sentence what customers are feeling and which part to fix first.",
+     "Select a part to see what it does, how it is doing and its numbers. Needs fixing now appears only while something is broken, with what is wrong, what it means and the steps to take. Worth a look lists things that are not broken, such as tickets past their deadline."
+    ]
+   },
+   {
+    "h2": "Jobs and developer detail",
+    "body": [
+     "Jobs that gave up appear while jobs have used all their attempts, so you can fix the cause and requeue them. A by-job-type view gives one row per type with its counters.",
+     "The raw numbers, such as uptime, version, error rate and response times, are folded away under a developer section until needed."
+    ]
+   },
+   {
+    "h2": "Feature flags and change history",
+    "body": [
+     "A feature flag change applies to everyone online at once, and a flag locked on by design cannot be turned off. Email delivery keeps a configuration history of the latest 100 changes, tests and failover events, showing when, what and who, or System for automatic events. Passwords are never shown.",
+     "Applications also keep an event delivery log of webhook deliveries with attempts and timing, and Maintenance Mode keeps its past windows for 90 days.",
+     "Applications keep an Activity tab, clients keep a full history of tickets, chats and other records newest first, and Application Status Reports keeps report history with each address's delivery status.",
+     "Failed report emails are retried, and delivered ones are never sent twice. The access log for central platforms lists every call to the gateway, answered or refused, filterable by platform or refused only."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What does a red health status tell me?",
+    "a": "It says in one sentence what customers are feeling and which part to fix first."
+   },
+   {
+    "q": "Can a feature flag be turned off for one person?",
+    "a": "The source says a flag change applies to everyone online at once."
+   },
+   {
+    "q": "Are passwords visible in the history?",
+    "a": "No. Passwords are never shown."
+   }
+  ]
+ },
+ "features/project-connections": {
+  "sections": [
+   {
+    "h2": "The integration key",
+    "body": [
+     "The credential shows a masked API key and who the credentials email went to. You can regenerate it, resend the email, change its recipient or revoke the key. The key itself is shown only once.",
+     "Connection information gives the Base URL and widget address to copy into the application, when the key was generated and last used, and any note sent with the connection request."
+    ]
+   },
+   {
+    "h2": "Webhooks and issue reporting",
+    "body": [
+     "Save an outbound webhook address and Servexa calls it with an event whenever a ticket or feature suggestion from the application changes status. Every delivery is signed with a signing secret so the application can check it came from Servexa. Rotating the secret stops the old one at once.",
+     "Public issue reporting uses a public code that lets visitors who cannot sign in report sign-in or sign-up problems. Copy it, or regenerate it if it leaked."
+    ]
+   },
+   {
+    "h2": "Central platforms and the gateway",
+    "body": [
+     "For central platforms, each key is shown masked with what it may read, its limits, last use and status. Disable pauses a key and can be undone, while Revoke ends it for good and the platform gets a 401 until given a new key.",
+     "The gateway page shows whether it answers, its version and when the hourly job last ran, plus an access log of every call, answered or refused. See the Central Platforms guide.",
+     "Approvals are explicit. External projects request a connection, and an administrator approves or rejects, singly or by ticking several requests together.",
+     "Application status reports can also tell management what is happening. Registrations on the same day are tracked together, with a report at the end of that day, a daily reminder while any application awaits first activation and a completion email when all are active."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can I see the API key again after it is generated?",
+    "a": "No. The key is shown only once, though you can regenerate it."
+   },
+   {
+    "q": "How do I tell a webhook came from Servexa?",
+    "a": "Every delivery is signed with a signing secret."
+   },
+   {
+    "q": "What is the difference between disable and revoke?",
+    "a": "Disable pauses a key and can be undone. Revoke ends it for good."
+   }
+  ]
+ },
+ "features/email-notifications": {
+  "sections": [
+   {
+    "h2": "How sending works",
+    "body": [
+     "Accounts are tried in order. A refused recipient is never retried elsewhere, and a message whose delivery is uncertain is never sent twice. A failure moves to the next account only when the message certainly was not accepted.",
+     "An at-a-glance view shows how many accounts are enabled, whether the Primary connects, the last delivery and failure, and whether failover is protecting you. With only one enabled account, a notice explains that nothing can take over when it is down."
+    ]
+   },
+   {
+    "h2": "Accounts and policy",
+    "body": [
+     "Adding an account takes host, port, security, login, sender address and name. The password is stored encrypted and never shown again. The account menu holds Edit, Send test email, Enable or Disable, Move up or down, and Delete.",
+     "The failover policy covers timeouts, a time budget per email, how many failures make an account unhealthy and its cooldown. After every account has failed, the server's own SMTP settings can be tried once as a last resort, which is off by default. Saving the policy needs the Manage SMTP failover permission."
+    ]
+   },
+   {
+    "h2": "Senders and templates",
+    "body": [
+     "The support team sender sets the From address customers see, its display name and Reply-To. Template wording covers subject, preview text, heading, message and button label, in plain text where a blank line starts a paragraph and **text** is bold. Links, codes and keys are always generated by the application.",
+     "Delivered means accepted by an SMTP server, not proof of inbox delivery.",
+     "A general notification sound can be picked, previewed or uploaded, and only the person hears their choice. Event sounds can differ for a new chat, a team message or an escalation.",
+     "Administrators can switch on an alert whenever work in one of their applications is assigned to someone on their team. A rule for a role wins over the rule for every role."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is an email resent when its delivery is uncertain?",
+    "a": "No. Uncertain emails are never sent again."
+   },
+   {
+    "q": "Can I edit every email?",
+    "a": "Template wording is editable, but links, codes and keys are always generated by the application."
+   },
+   {
+    "q": "What permission edits the failover policy?",
+    "a": "Manage SMTP failover. Without it the page is view-only."
+   }
+  ]
+ },
+ "features/account-security": {
+  "sections": [
+   {
+    "h2": "Changing a password",
+    "body": [
+     "Enter your current password, and Servexa emails a 6-digit code. Enter it, then choose the new password. Nothing changes until the last step. Passwords on sign-up pages must be at least 8 and at most 16 characters and include a special character."
+    ]
+   },
+   {
+    "h2": "Two-factor authentication and sessions",
+    "body": [
+     "Two-factor authentication adds a second step at sign-in with an authenticator app. Once on, you can regenerate your recovery codes or switch it off, and both ask for your password. At sign-in, a recovery code can be used instead.",
+     "Where you are signed in lists every browser or device. Sign out one you do not recognise, or sign out everywhere. Account details such as name, email, role and user ID are read-only, so ask an administrator if something is wrong."
+    ]
+   },
+   {
+    "h2": "Running a maintenance window",
+    "body": [
+     "Off, the form covers whether it is planned or unexpected, now or later, the notice, how long, who cannot get in and when they are warned. Scheduled windows can be changed, started now or cancelled.",
+     "While on, you can change the notice, add time, post updates and reopen. Times are shown in each reader's own zone. Past maintenance lists every window of the last 90 days and whether it was reopened by hand, ended on its own or cancelled before it started.",
+     "Public reports are accepted without an account, and the follow-up verification link ties a report to an account when the customer opens it while signed in.",
+     "If the platform is in maintenance, the sign-in page says only staff can sign in until it is over. Administrators can warn people before a window begins and post updates while it runs."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How is a password change confirmed?",
+    "a": "A 6-digit code is emailed to you, and nothing changes until you enter it and choose the new password."
+   },
+   {
+    "q": "What if I do not recognise a signed-in device?",
+    "a": "Sign out that session, or sign out everywhere."
+   },
+   {
+    "q": "How long is maintenance history kept?",
+    "a": "Past maintenance lists every window of the last 90 days."
+   }
+  ]
+ },
+ "roles/manager": {
+  "sections": [
+   {
+    "h2": "Applications you oversee",
+    "body": [
+     "Each application has an assigned Manager, and every ticket and feature from it routes to them. The application page shows open tickets, pending feature suggestions and team members at a glance, and a live status breakdown where each count opens the ticket list already filtered.",
+     "A pending manager invitation shows on the application, with Resend or Retry for administrators."
+    ]
+   },
+   {
+    "h2": "Reviewing feature suggestions",
+    "body": [
+     "On a suggestion under review, you can approve or reject it, ask for clarification, or move it through its next status. A rejected suggestion shows the reason. The stated business need helps in that decision.",
+     "Approving opens the gate to development, and a suggestion that came from a connected product keeps the product's own reference and reporter."
+    ]
+   },
+   {
+    "h2": "Clients and reporting",
+    "body": [
+     "Client pages show headline numbers for applications, open, resolved and total tickets, requests and chats, each counted through your own access. Sections cover support and SLA, tickets, requests, chats, history and activity.",
+     "In Reports, filters narrow by application, client, team or agent. Scheduled reports can send the summary board by email on a daily, weekly or monthly schedule.",
+     "Reports give managers the broader view, including SLA at a glance with open tickets by state and how the last 30 days went. Tickets needing attention list those approaching or past a target.",
+     "The core of the role remains routing, review and oversight of how each application is served."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Where do an application's tickets go first?",
+    "a": "To its assigned Manager."
+   },
+   {
+    "q": "Can a manager ask for more detail on a suggestion?",
+    "a": "Yes. Review includes asking for clarification."
+   },
+   {
+    "q": "Are client numbers the same for everyone?",
+    "a": "No. Each is counted through your own access."
+   }
+  ]
+ },
+ "roles/team-leader": {
+  "sections": [
+   {
+    "h2": "Your teams and invitations",
+    "body": [
+     "A team page shows every team leader invitation ever sent for it, with status and Resend and Cancel where they apply. A pending invitation can be opened from the Invitations list, and new ones appear there by themselves.",
+     "Account status shows whether an account is active and since when. Only a Super Admin can suspend or reactivate a team leader."
+    ]
+   },
+   {
+    "h2": "Availability and routing profiles",
+    "body": [
+     "Staff can be marked Active, Away or On break, with an optional note and end time, so tickets and chats are routed around them. A routing profile sets what each person handles: support level, skills and capacity.",
+     "At a glance, a person's page shows when the account was created, last activity, and how many teams and projects they have."
+    ]
+   },
+   {
+    "h2": "Seeing your people",
+    "body": [
+     "The chain of project, manager, team leader and members shows each person's current workload when you may see it. If a team has no members yet, the page prompts you to add one to get started.",
+     "Team leaders also appear on application pages with their email, members and invitation status, and each team opens from its row.",
+     "Tickets on an application page can be opened from a status count, and the Teams awaiting a leader list tells you where leadership is missing.",
+     "With team-leader assignment mode, the leader decides who takes a ticket from someone who is away. Other modes choose the lowest workload automatically or open the ticket to a free teammate."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Who can suspend a team leader?",
+    "a": "Only a Super Admin can suspend or reactivate a team leader."
+   },
+   {
+    "q": "How do I set someone as away?",
+    "a": "On a staff row, mark them Active, Away or On break, with an optional note and end time."
+   },
+   {
+    "q": "Where do I find pending invitations?",
+    "a": "In the Invitations list, which also updates by itself with new ones."
+   }
+  ]
+ },
+ "roles/team-member": {
+  "sections": [
+   {
+    "h2": "Support levels and capacity",
+    "body": [
+     "L1 and L2 are both Support Agents, and a level can be set apart from the role. Your routing profile holds your level, skills and capacity, which decides what the routing engine hands you.",
+     "When you are away or on a break, your status and optional note let routing work around you."
+    ]
+   },
+   {
+    "h2": "Replying with saved text",
+    "body": [
+     "Type / in a chat or ticket box to find a canned reply by any keyword, then insert, edit and send it. Placeholders such as [customer name] and [agent name] are filled in when it is used.",
+     "You can keep private replies of your own if your role allows Create private."
+    ]
+   },
+   {
+    "h2": "Transfers and your own settings",
+    "body": [
+     "When you transfer a ticket or chat, you can insert a checklist into Troubleshooting performed. Your profile covers your account, password, two-factor authentication and the list of sessions where you are signed in.",
+     "Notification sounds can be picked in Profile, with a general sound plus a different sound for specific events such as a new chat, a team message or an escalation. Only you hear your choice. Appearance choices, such as theme, font, density and sizes, are saved on that browser.",
+     "Tickets approaching or past a target are highlighted, and for chats the first-response clock starts the moment the customer opens chat.",
+     "An L1 or L2 setting, plus skills and capacity, decides what routing sends you, and it is changed from your routing profile."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can I choose my own notification sound?",
+    "a": "Yes. You can pick, preview or upload a sound in Profile, and only you hear it."
+   },
+   {
+    "q": "Are canned replies sent for me?",
+    "a": "No. Nothing is sent automatically."
+   },
+   {
+    "q": "Are appearance choices saved to my account?",
+    "a": "They are saved on this browser only."
+   }
+  ]
+ },
+ "roles/engineering": {
+  "sections": [
+   {
+    "h2": "The Developer Workspace",
+    "body": [
+     "The Developer Workspace shows a development board that can be filtered to a single application. An application's page offers a button to open it, and an administrator can invite the application's developer by email.",
+     "Development access grants cover the whole application or chosen modules for a developer, QA tester or team."
+    ]
+   },
+   {
+    "h2": "Release notes",
+    "body": [
+     "Release notes record a version, what shipped and who should read it. Each lists features, improvements, bug fixes and known limitations, with links to the ticket or article behind it. A version can be published once per application.",
+     "Publishing notifies the audience and locks the release, after which it can only be archived."
+    ]
+   },
+   {
+    "h2": "Staying current with the integration guide",
+    "body": [
+     "For a connected application, a brief and download can be copied or saved as Markdown and given to its developers or their coding agent. A checklist lists one item per change, with breaking changes marked.",
+     "The Check your own files tool searches project files you choose or paste for lines that mention changed contract terms, in your browser only, and nothing is uploaded. Servexa cannot see your application's code. See the Claude Plugin Guide.",
+     "Suggestions arrive with number, title, status, description and stated business need, and tickets sent to Development carry a Troubleshooting performed checklist.",
+     "QA testers verify against the original request before shipping. Release notes list each change with links to the ticket or article behind it, so what was tested can be traced."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Are my project files uploaded when I check them?",
+    "a": "No. They are searched in your browser only."
+   },
+   {
+    "q": "Can a version be published twice?",
+    "a": "A version can be published once per application."
+   },
+   {
+    "q": "Can a developer be limited to certain modules?",
+    "a": "Yes. Development access can cover the whole application or chosen modules."
+   }
+  ]
+ },
+ "about": {
+  "sections": [
+   {
+    "h2": "Who the platform serves",
+    "body": [
+     "Servexa covers several kinds of people. Sign-in portals exist for managers, team leaders, team members, engineering, knowledge base publishers, customers and administrators. Clients, applications, teams and people can all be set up in the platform.",
+     "Administrators manage the people who run support: users and staff, their invitations and availability, teams and roles."
+    ]
+   },
+   {
+    "h2": "Operated by administrators, in the open",
+    "body": [
+     "Platform health tells administrators in plain language whether customers are affected. Settings include canned replies, SLA policies, menus, integrations, email and email templates for the people allowed to change them.",
+     "Maintenance windows, email delivery and feature flags are managed from the same place."
+    ]
+   },
+   {
+    "h2": "Documentation inside the product",
+    "body": [
+     "Servexa carries guidance for its own screens, with guides for topics such as SLA Policies & Performance, Canned Replies, Reports & Analytics, Scheduled Reports, Knowledge Base, Release Notes and the Claude Plugin Guide. The pages on this site draw on that same guidance.",
+     "Integration settings hold the API address and chat widget URL every connected project is given, and email delivery and templates control how mail goes out.",
+     "Super Admin tools include scheduled management email about every registered application and maintenance windows."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Which portals does Servexa have?",
+    "a": "Portals for managers, team leaders, team members, engineering, knowledge base publishers, customers and administrators."
+   },
+   {
+    "q": "Who manages users and teams?",
+    "a": "Administrators manage users and staff, invitations, availability, teams and roles."
+   },
+   {
+    "q": "Does Servexa have built-in guidance?",
+    "a": "Yes. Its screens carry guides covering topics such as SLA policies, reports and release notes."
+   }
+  ]
+ },
+ "contact": {
+  "sections": [
+   {
+    "h2": "What the booking page lets you do",
+    "body": [
+     "The sales booking page offers visitors available times to pick, call lengths to choose from, a default length and start times spaced a set distance apart. Notice, booking window and capacity limits apply.",
+     "Working hours are set per day, and days off such as holidays are blocked so nobody can book them."
+    ]
+   },
+   {
+    "h2": "After you book",
+    "body": [
+     "Visitors receive emails signed with a sender name and a reply-to address. The sales team is also emailed when a call is booked. The wording of both sets of emails can be edited, previewed and reset to the default.",
+     "If Google Meet is connected, Meet links can be created for calls. If it is not connected, bookings still work, but no Meet links are created."
+    ]
+   },
+   {
+    "h2": "Reaching support as a customer",
+    "body": [
+     "A customer who cannot sign in can report a problem through a public issue form, with no account needed. After submitting, the customer is told the support team will reach out at the email given, and a verification link lets them follow the ticket from their account.",
+     "Servexa is under maintenance at times, and only staff can sign in until it is over.",
+     "Bookings are managed by the Servexa team in an Availability area. Working hours, call lengths, days off and sender details are set there, and a warning appears if upcoming bookings fall outside new hours. Those bookings are kept.",
+     "At a glance, the team sees calls today and this week, Meet-now calls and no-shows of the last 30 days."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do bookings work without Google Meet?",
+    "a": "Yes, bookings still work, but no Meet links are created."
+   },
+   {
+    "q": "Can I report a sign-in problem without an account?",
+    "a": "Yes. The issue form says no account is needed."
+   },
+   {
+    "q": "Who is told when a call is booked?",
+    "a": "The sales team recipients configured in Servexa are emailed."
+   }
+  ]
+ },
+ "home": {
+  "sections": [
+   {
+    "h2": "Beyond the queue",
+    "body": [
+     "Servexa also carries the things around a ticket. Clients bring together applications, support plans, tickets and activity. A knowledge base holds articles, an FAQ and Common Issues and RCA entries. Release notes record what shipped.",
+     "Together, these keep the people who answer requests, the people who build the product and the people who read the results working from the same record."
+    ]
+   },
+   {
+    "h2": "Administration you can see",
+    "body": [
+     "Platform health reports in plain language whether customers are affected and what to fix first. Email delivery tracks SMTP accounts with failover, and maintenance mode lets a Super Admin close Servexa now or schedule a window.",
+     "Administrators also manage roles, permissions, menus and portals, so each person sees only what their role and applications allow."
+    ]
+   },
+   {
+    "h2": "Connected products on both sides",
+    "body": [
+     "Each product is registered with a code and ticket prefix, then connected with its own key. Outbound webhooks tell it when a ticket or feature suggestion changes status, and its customers can follow tickets, chats and suggestions in a portal once linked.",
+     "Appearance settings cover theme, font, density and text size with a live preview, and changes are saved on that browser. Notification sounds can be personal.",
+     "Public reporting lets customers describe an issue without an account and receive confirmation that support will reach out."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does Servexa include a knowledge base?",
+    "a": "Yes. The Knowledge Center has articles, an FAQ, Common Issues and RCA entries, and release notes."
+   },
+   {
+    "q": "How can administrators see platform status?",
+    "a": "Platform health shows whether customers are affected and which part to fix first."
+   },
+   {
+    "q": "Can connected products be told about changes?",
+    "a": "Yes, through an outbound webhook called when a ticket or feature suggestion changes status."
+   }
+  ]
+ },
+ "features": {
+  "sections": [
+   {
+    "h2": "Capabilities beyond the headline list",
+    "body": [
+     "Alongside tickets, chat and SLAs, Servexa covers the surrounding controls. Teams and people hold availability and routing profiles, roles and permissions set what each person can open, and menus and portals shape navigation.",
+     "Applications, clients and central platforms cover what is connected, who it belongs to and who may read its data through the gateway."
+    ]
+   },
+   {
+    "h2": "Communication and content",
+    "body": [
+     "Email delivery, email templates and notification sounds control how the platform speaks to people. A knowledge base holds articles with review before publishing, and release notes announce what shipped.",
+     "Canned replies, scheduled reports and customer feedback keep daily work and reporting consistent."
+    ]
+   },
+   {
+    "h2": "Tools for admins and developers",
+    "body": [
+     "Platform health, feature flags and maintenance mode help administrators keep Servexa running. The Claude plugin guide helps developers connect an application against the active version of the integration contract.",
+     "Table behaviour is consistent across these areas. Choose columns, select rows to export or act on several at once, and pick how many rows a page shows to see the total for the current filters.",
+     "Each area has a matching guide inside the product, so a team can learn a screen in the place where it is used."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Where can I read about each screen?",
+    "a": "Servexa carries guides for its own screens, with topics such as SLA Policies & Performance and Canned Replies."
+   },
+   {
+    "q": "Is there a review step for knowledge base articles?",
+    "a": "Yes. An article can be submitted for review, and a reviewer publishes it or requests changes."
+   },
+   {
+    "q": "Who can manage feature flags?",
+    "a": "Feature flags appear in platform health, which is for administrators."
+   }
+  ]
+ },
+ "roles": {
+  "sections": [
+   {
+    "h2": "One chain, different views",
+    "body": [
+     "The chain from project to manager to team leader to members shows each person's workload where you may see it. Managers receive an application's requests first, team leaders oversee their teams, and members work what is assigned.",
+     "Engineering has Developer, Senior Developer and QA Tester roles."
+    ]
+   },
+   {
+    "h2": "Invitations and availability",
+    "body": [
+     "Invitations bring people in, and the Invitations list shows those in flight. Staff are marked Active, Away or On break so routing works around them, and routing profiles set support level, skills and capacity.",
+     "Account status shows whether an account is active, and only a Super Admin can suspend or reactivate a team leader."
+    ]
+   },
+   {
+    "h2": "Permissions per role",
+    "body": [
+     "Each role has a permission matrix of menus and actions. The Super Admin role is locked. Administrators can create custom roles alongside built-in ones. Canned reply access, notification sounds and portal landing pages can differ by role, and the Roles & Permissions and Menus & Portals guides cover each.",
+     "A menu entry shows only for people who hold View on its page, and a page opens for users who hold the action on the menu or sub-menu named.",
+     "The Roles & Permissions guide explains the matrix behind each role."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can custom roles exist alongside built-in ones?",
+    "a": "Yes. A role is shown as built in or custom."
+   },
+   {
+    "q": "Who can edit the Super Admin role?",
+    "a": "No one. It is locked."
+   },
+   {
+    "q": "Which engineering roles exist?",
+    "a": "Developer, Senior Developer and QA Tester."
+   }
+  ]
+ }
+}

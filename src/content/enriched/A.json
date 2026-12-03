@@ -1,0 +1,1367 @@
+{
+ "applications": {
+  "_module": {
+   "sections": [
+    {
+     "h2": "What the Applications module covers",
+     "body": [
+      "The Applications module is where you work with external applications connected to Servexa. My applications lists the ones you have development access to, and Register application adds a new one, generating its code and ticket prefix and showing its one-time integration key.",
+      "Once you open an application, The application shows its identity and status, Numbers and actions gives counts and the menu, and Application sections lists the tabs you may open."
+     ]
+    },
+    {
+     "h2": "The Overview and Integration tabs",
+     "body": [
+      "On the Overview, Project metadata, Manager, Team Leader and Tickets summary describe who and what is behind the application. On the Integration tab, Credential, Lifecycle, Webhook introduces Connection status, What is enabled, Integration credential, Connection information, Public issue reporting, Guide token, Developer Workspace, Integration lifecycle, Outbound webhook, Signing secret and Event delivery log."
+     ]
+    },
+    {
+     "h2": "People, work and settings",
+     "body": [
+      "Team Leaders, Teams awaiting a leader, Add project user and Linked users cover people. Support tickets, Status filter and Feature suggestions cover the work. Profile & ownership, Development access and Project settings cover ownership, access and configuration."
+     ]
+    }
+   ]
+  },
+  "my-applications": {
+   "sections": [
+    {
+     "h2": "The applications you can reach",
+     "body": [
+      "My applications lists the applications you have development access to. It is the starting point when you work as a developer: instead of showing every application Servexa knows about, it narrows the view to the ones you have been given access to. If an application you expect is missing, that tells you something about your access rather than about the application itself."
+     ]
+    },
+    {
+     "h2": "Who decides what appears",
+     "body": [
+      "Your administrator manages this list. You do not add applications to it yourself, and you do not remove them. Access is granted elsewhere in the module, under Development access, where each grant lets a developer, QA tester or team work on a whole application or on chosen modules. Once a grant exists for you, the application is part of your list and you can go on to see its details, starting with The application."
+     ]
+    },
+    {
+     "h2": "What to know before you rely on it",
+     "body": [
+      "Treat this list as a reflection of your permissions. If you need to work on an application that is not shown, ask your administrator. If you need to add a brand new external application, that is a separate action described in Register application. Keeping the two ideas apart helps: this page is about applications you can already work on, and registration is about bringing a new one into Servexa."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Who manages the list in My applications?",
+     "a": "Your administrator manages this list."
+    },
+    {
+     "q": "What does the list contain?",
+     "a": "The applications you have development access to."
+    }
+   ]
+  },
+  "register-application": {
+   "sections": [
+    {
+     "h2": "Adding an external application",
+     "body": [
+      "Register application is how you add a new external application to Servexa. Once you register it, Servexa generates two identifiers for you: the application's code and its ticket prefix. You do not have to invent either of them by hand, which keeps naming consistent across everything that is later raised against the application."
+     ]
+    },
+    {
+     "h2": "The one-time integration key",
+     "body": [
+      "Right after registration, Servexa shows the application's integration key. It is shown one time only, so copy it and store it safely at that moment. If you lose it later, the Integration credential topic explains that the key can be regenerated, but the original value will not be shown again. The key belongs to the connection described in Connection status and Integration credential."
+     ]
+    },
+    {
+     "h2": "What to expect afterwards",
+     "body": [
+      "A newly registered application appears with its code and ticket prefix, which you can read on The application. The ticket prefix matters later: Project settings notes that the prefix is locked once the application has tickets, because it is part of every ticket number. Registration is therefore worth doing carefully, since the generated prefix will appear in every ticket number for that application."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does Servexa generate when I register an application?",
+     "a": "It generates the application's code and ticket prefix, and shows its one-time integration key right after."
+    },
+    {
+     "q": "Can I see the integration key again?",
+     "a": "The text says the key is shown one time, right after registration. The Integration credential topic notes you can regenerate it."
+    }
+   ]
+  },
+  "the-application": {
+   "sections": [
+    {
+     "h2": "The header of an application",
+     "body": [
+      "The application page opens with the facts that identify it: its code and ticket prefix, its name, its client and its description. Together they tell you which application you are looking at and who it belongs to, before you go into any detail."
+     ]
+    },
+    {
+     "h2": "Two status pills",
+     "body": [
+      "Beside those identifiers sit two status pills. One is the application's own status. The other shows whether its integration is connected. They answer different questions: the first is about the application as a record in Servexa, and the second is about the live connection, which is explained in Connection status and Integration lifecycle."
+     ]
+    },
+    {
+     "h2": "How to use it",
+     "body": [
+      "Read the header first when you land on an application, then move to Numbers and actions for the counts and the menu, or to Application sections to see which tabs are open to you. Project settings is where status, code and ticket-number prefix are edited, so if a pill or an identifier looks wrong, that is the place to look."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What identifies an application at the top?",
+     "a": "Its code and ticket prefix, name, client and description."
+    },
+    {
+     "q": "What do the two status pills show?",
+     "a": "The application's own status and whether its integration is connected."
+    }
+   ]
+  },
+  "numbers-and-actions": {
+   "sections": [
+    {
+     "h2": "Counts at a glance",
+     "body": [
+      "Numbers and actions gives you three counts for the application: open tickets, pending feature suggestions and team members. They let you judge how busy the application is without opening a list. For a detailed breakdown by status, the Tickets summary topic goes further."
+     ]
+    },
+    {
+     "h2": "Developer Workspace and the menu",
+     "body": [
+      "The Developer Workspace button opens the development board filtered to this application, so you land directly on the work that concerns it. The menu beside it lets you edit the application, activate or deactivate it, or delete it, where you manage it. Those options depend on your rights, so you may not see all of them."
+     ]
+    },
+    {
+     "h2": "What to keep in mind",
+     "body": [
+      "Deleting is part of the menu, so use it with care and only where you are meant to manage the application. For changes to status, code or prefix you can also use Project settings. For everyday work, the Developer Workspace button is the quickest route, and the Developer Workspace topic on the Integration tab covers inviting the application's developer."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What three counts are shown?",
+     "a": "Open tickets, pending feature suggestions and team members."
+    },
+    {
+     "q": "What does Developer Workspace do here?",
+     "a": "It opens the development board filtered to this application."
+    },
+    {
+     "q": "Can everyone delete an application?",
+     "a": "The menu can edit, activate or deactivate, or delete it where you manage it, so it depends on your rights."
+    }
+   ]
+  },
+  "application-sections": {
+   "sections": [
+    {
+     "h2": "The tabs of an application",
+     "body": [
+      "An application is divided into sections: Overview, Integration, Team, Users, Support tickets, Feature suggestions, Profile & ownership, Development access, Activity and Settings. Each one groups a different kind of information, from the connection to the people and from the tickets to the audit trail."
+     ]
+    },
+    {
+     "h2": "Only the ones you may open",
+     "body": [
+      "You see only the sections you are allowed to open, so your list may be shorter than the one above. This is normal and follows your access rather than any fault in the application. If you need a section that is not shown, your administrator is the person to ask."
+     ]
+    },
+    {
+     "h2": "Guided tour",
+     "body": [
+      "The text notes that you can open another tab and take the tour again to hear about it. In other words, each tab has its own explanation, so moving to a new tab and restarting the tour is how you learn what that tab contains. The sibling topics in this module, such as Project settings and Development access, follow the same tab layout."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Which sections can an application have?",
+     "a": "Overview, Integration, Team, Users, Support tickets, Feature suggestions, Profile & ownership, Development access, Activity and Settings."
+    },
+    {
+     "q": "Why do I see fewer tabs?",
+     "a": "You see the ones you may open."
+    },
+    {
+     "q": "How do I learn about another tab?",
+     "a": "Open that tab and take the tour again."
+    }
+   ]
+  },
+  "project-metadata": {
+   "sections": [
+    {
+     "h2": "Background facts",
+     "body": [
+      "Project metadata collects the background facts of the application: the company, the project address, when it was created and how many teams and people are linked to it. It is reference information, useful for context rather than for daily action."
+     ]
+    },
+    {
+     "h2": "Linked teams and people",
+     "body": [
+      "The counts of linked teams and people give a quick sense of how the application is staffed. To see the people in detail, move to Linked users, and to see the teams and their leaders, move to Team Leaders. Both lists sit on other tabs and show who stands behind those totals."
+     ]
+    },
+    {
+     "h2": "Where it fits",
+     "body": [
+      "Use the metadata when you need to confirm which company or address an application belongs to, or when it was created. It sits near The application header on the Overview, so a quick read of both gives you the full picture of what the application is and who is connected to it."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does Project metadata show?",
+     "a": "Company, project address, when it was created and how many teams and people are linked to it."
+    },
+    {
+     "q": "Where can I see the linked people themselves?",
+     "a": "Linked users lists each person linked to the application."
+    }
+   ]
+  },
+  "manager": {
+   "sections": [
+    {
+     "h2": "The application's Manager",
+     "body": [
+      "Manager shows the person assigned as the application's Manager. The important fact is routing: every ticket and feature from this application goes to them. This makes the Manager the first point of contact for what the application raises."
+     ]
+    },
+    {
+     "h2": "Pending invitations",
+     "body": [
+      "If the Manager has been invited but has not yet joined, the pending invitation is shown in this place. Administrators see Resend or Retry there, so an invitation that stalled can be sent again. Others can read the status but not act on it."
+     ]
+    },
+    {
+     "h2": "Relation to the Team Leader",
+     "body": [
+      "The Manager is a separate role from the Team Leader, who leads the application's team and is covered in its own topic. Reading the two side by side tells you who receives the application's tickets and features, and who leads the team behind it."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does the Manager receive?",
+     "a": "Every ticket and feature from this application routes to them."
+    },
+    {
+     "q": "Who can resend a pending invitation?",
+     "a": "Administrators see Resend or Retry."
+    }
+   ]
+  },
+  "team-leader": {
+   "sections": [
+    {
+     "h2": "Leader of the team",
+     "body": [
+      "Team Leader shows the leader of the application's team. It is the person who leads the group working on the application, and the card makes that visible on the Overview without opening the Team tab."
+     ]
+    },
+    {
+     "h2": "Assign or reassign",
+     "body": [
+      "A button lets you assign a leader or reassign a different one, or create the team first if none exists, where you may. The button follows your permissions, so you may only see the card as information."
+     ]
+    },
+    {
+     "h2": "Related views",
+     "body": [
+      "The Manager card sits beside it and answers a different question: who tickets and features route to. For all linked teams with their leaders, emails, members and invitation status, use Team Leaders on the Team tab. Teams that still have no leader are listed in Teams awaiting a leader."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What can I do from the Team Leader card?",
+     "a": "Assign or reassign a leader, or create the team first, where you may."
+    },
+    {
+     "q": "How is this different from the Manager?",
+     "a": "The Manager is the person every ticket and feature routes to."
+    }
+   ]
+  },
+  "tickets-summary": {
+   "sections": [
+    {
+     "h2": "Live status breakdown",
+     "body": [
+      "Tickets summary shows a live breakdown of this application's tickets by status. Because it is live, the counts reflect the present state rather than a past snapshot."
+     ]
+    },
+    {
+     "h2": "Click through to the list",
+     "body": [
+      "Click a count and Servexa opens the Support tickets tab already filtered to that status. You skip the step of choosing the filter yourself. When you arrive, the Status filter topic explains that you can clear it to see everything again."
+     ]
+    },
+    {
+     "h2": "Companion summary",
+     "body": [
+      "A matching Feature suggestions summary gives the same breakdown for feature ideas. Together the two summaries let you judge workload on the Overview, while Numbers and actions gives the headline counts for open tickets and pending suggestions."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is the Tickets summary live?",
+     "a": "Yes, it is a live status breakdown."
+    },
+    {
+     "q": "What happens when I click a count?",
+     "a": "The Support tickets tab opens already filtered to that status."
+    }
+   ]
+  },
+  "credential-lifecycle-webhook": {
+   "sections": [
+    {
+     "h2": "Three parts of the Integration tab",
+     "body": [
+      "The Integration tab is organised around three ideas: Credential, Lifecycle and Webhook. Credential is the connection and its key. Lifecycle is the steps the connection went through. Webhook is the address Servexa calls when a ticket or suggestion changes."
+     ]
+    },
+    {
+     "h2": "How the three relate",
+     "body": [
+      "Credential is about what lets the application talk to Servexa, covered by Connection status and Integration credential. Lifecycle records how the connection progressed, covered by Integration lifecycle. Webhook works in the other direction, as Servexa notifying the application, covered by Outbound webhook and Signing secret."
+     ]
+    },
+    {
+     "h2": "Using this overview",
+     "body": [
+      "Start here if the tab feels crowded. Read the three descriptions, then jump to the topic that matches your question: connection state, key handling, history or event delivery. The Event delivery log shows the deliveries that the webhook has sent."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is Credential?",
+     "a": "The connection and its key."
+    },
+    {
+     "q": "What is Lifecycle?",
+     "a": "The steps the connection went through."
+    },
+    {
+     "q": "What is Webhook?",
+     "a": "The address Servexa calls when a ticket or suggestion changes."
+    }
+   ]
+  },
+  "connection-status": {
+   "sections": [
+    {
+     "h2": "The most important fact",
+     "body": [
+      "Connection status is called the most important fact on the Integration tab. It is one of four states: pending, active, rejected or revoked. Before reading anything else, check which of these applies."
+     ]
+    },
+    {
+     "h2": "Actions from here",
+     "body": [
+      "From this spot you can approve or reject a request, or generate the first API key. These are the steps that move a connection forward, so this is where an administrator acts when an application is waiting for a decision."
+     ]
+    },
+    {
+     "h2": "What the state means for the application",
+     "body": [
+      "Once the connection is active, What is enabled explains that the application may submit Support tickets and Feature suggestions. The Integration lifecycle shows how the connection arrived at its present state, and Integration credential covers the key."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Which states can a connection have?",
+     "a": "Pending, active, rejected or revoked."
+    },
+    {
+     "q": "What can I do from Connection status?",
+     "a": "Approve or reject a request, or generate the first API key."
+    }
+   ]
+  },
+  "what-is-enabled": {
+   "sections": [
+    {
+     "h2": "Permissions of an active connection",
+     "body": [
+      "What is enabled states what the application gains once its connection is active: it may submit Support tickets and Feature suggestions. Those are the two things it can send into Servexa."
+     ]
+    },
+    {
+     "h2": "Depends on the connection",
+     "body": [
+      "The word once matters. Until Connection status shows active, the application is not yet in this position. If a connection is rejected or revoked, you should not expect it to be enabled."
+     ]
+    },
+    {
+     "h2": "Where the submissions go",
+     "body": [
+      "What the application submits shows up on the Support tickets and Feature suggestions tabs, and every ticket and feature routes to the application's Manager. The Tickets summary then counts them by status."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What may an active application submit?",
+     "a": "Support tickets and Feature suggestions."
+    },
+    {
+     "q": "When does this apply?",
+     "a": "Once the connection is active."
+    }
+   ]
+  },
+  "integration-credential": {
+   "sections": [
+    {
+     "h2": "The key and its recipient",
+     "body": [
+      "Integration credential shows the masked API key and who the credentials email went to. The key is masked, so you see enough to recognise it but not its full value."
+     ]
+    },
+    {
+     "h2": "What you can do",
+     "body": [
+      "You can regenerate the key, resend the email, change its recipient or revoke the key. The key itself is shown only once, so copy it when it appears. Revoking stops the connection from using it, and Connection status reflects such a state."
+     ]
+    },
+    {
+     "h2": "Related topics",
+     "body": [
+      "Register application also shows an integration key one time after registration. Connection information holds the Base URL and widget address that go with the key, and Guide token is a separate, read-only token that cannot submit tickets."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is the full key always visible?",
+     "a": "No, the key is masked and shown only once."
+    },
+    {
+     "q": "What actions exist on the credential?",
+     "a": "Regenerate it, resend the email, change its recipient or revoke the key."
+    }
+   ]
+  },
+  "connection-information": {
+   "sections": [
+    {
+     "h2": "Details to copy into the application",
+     "body": [
+      "Connection information provides the Base URL and the widget address. You copy these into the application so it knows where to connect."
+     ]
+    },
+    {
+     "h2": "History and notes",
+     "body": [
+      "The topic also shows when the key was generated and when it was last used, and any note sent with the connection request. The dates help you judge whether a connection is actually in use."
+     ]
+    },
+    {
+     "h2": "Pairing with the credential",
+     "body": [
+      "These addresses go together with the key in Integration credential. Check Connection status to confirm the connection is active, and see Public issue reporting for the separate public code."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What addresses are shown?",
+     "a": "The Base URL and the widget address."
+    },
+    {
+     "q": "What else appears here?",
+     "a": "When the key was generated and last used, and any note sent with the request."
+    }
+   ]
+  },
+  "public-issue-reporting": {
+   "sections": [
+    {
+     "h2": "Reporting without signing in",
+     "body": [
+      "Public issue reporting centres on a public code. It lets visitors who cannot sign in report sign-in or sign-up problems. This covers the case where the usual route is blocked by the very problem being reported."
+     ]
+    },
+    {
+     "h2": "Copy or regenerate",
+     "body": [
+      "You can copy the code, or regenerate it if it leaked. Regenerating is the response to exposure."
+     ]
+    },
+    {
+     "h2": "How it differs from other credentials",
+     "body": [
+      "It is a different thing from the API key in Integration credential and the token in Guide token. Think of it as a code meant for visitors, found beside Connection information."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Who is the public code for?",
+     "a": "Visitors who cannot sign in, to report sign-in or sign-up problems."
+    },
+    {
+     "q": "What if it leaked?",
+     "a": "Regenerate it."
+    }
+   ]
+  },
+  "guide-token": {
+   "sections": [
+    {
+     "h2": "A read-only token",
+     "body": [
+      "Guide token is a read-only token for the integration documentation. It is used by the Claude plugin and the automatic guide-update check."
+     ]
+    },
+    {
+     "h2": "Cannot submit tickets",
+     "body": [
+      "It cannot submit tickets, which separates it from the key in Integration credential."
+     ]
+    },
+    {
+     "h2": "Managing it",
+     "body": [
+      "You can create, rotate or revoke it here. Rotate it if you want a fresh value, and revoke it to stop its use. See Connection information for the addresses used by the application."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is the Guide token used for?",
+     "a": "The integration documentation, by the Claude plugin and the automatic guide-update check."
+    },
+    {
+     "q": "Can it submit tickets?",
+     "a": "No."
+    },
+    {
+     "q": "What can I do with it?",
+     "a": "Create, rotate or revoke it."
+    }
+   ]
+  },
+  "developer-workspace": {
+   "sections": [
+    {
+     "h2": "Inviting the developer",
+     "body": [
+      "Developer Workspace on the Integration tab lets you invite the application's developer by email. You can also resend or change the invitation."
+     ]
+    },
+    {
+     "h2": "Opening the workspace",
+     "body": [
+      "You can open its Developer Workspace from here. The Numbers and actions button opens the development board for this application."
+     ]
+    },
+    {
+     "h2": "Related access",
+     "body": [
+      "For who may work on the application and on which modules, see Development access. My applications lists the applications you already have access to."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What can I do with an invitation?",
+     "a": "Invite by email, resend it or change it."
+    },
+    {
+     "q": "Can I open the workspace here?",
+     "a": "Yes."
+    }
+   ]
+  },
+  "integration-lifecycle": {
+   "sections": [
+    {
+     "h2": "The path of the connection",
+     "body": [
+      "Integration lifecycle shows where the connection stands on its way from registered to connected, or rejected and revoked."
+     ]
+    },
+    {
+     "h2": "Reading it",
+     "body": [
+      "It is a record of the steps, so you can see how the present state was reached. Connection status gives the current state in the same four terms."
+     ]
+    },
+    {
+     "h2": "Context",
+     "body": [
+      "Registration begins the path, as described in Register application. The key is handled in Integration credential."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does the lifecycle show?",
+     "a": "Where the connection stands from registered to connected, or rejected and revoked."
+    }
+   ]
+  },
+  "outbound-webhook": {
+   "sections": [
+    {
+     "h2": "Servexa calls your address",
+     "body": [
+      "Outbound webhook is the address Servexa calls with an event whenever a ticket or feature suggestion from this application changes status. You save the address here."
+     ]
+    },
+    {
+     "h2": "Securing and checking it",
+     "body": [
+      "Each delivery is signed, as explained in Signing secret. The Event delivery log lists what was sent."
+     ]
+    },
+    {
+     "h2": "Place in the tab",
+     "body": [
+      "It is the Webhook part of Credential, Lifecycle, Webhook. Unlike the credential, it points from Servexa to the application."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "When does Servexa call the webhook?",
+     "a": "Whenever a ticket or feature suggestion from the application changes status."
+    },
+    {
+     "q": "Where do I save the address?",
+     "a": "Here, in Outbound webhook."
+    }
+   ]
+  },
+  "signing-secret": {
+   "sections": [
+    {
+     "h2": "Proving where deliveries come from",
+     "body": [
+      "Every delivery is signed with the signing secret so the application can check it really came from Servexa."
+     ]
+    },
+    {
+     "h2": "Generate or rotate",
+     "body": [
+      "You can generate it, or rotate it. When rotated, the old one stops working at once, so update the receiving end promptly."
+     ]
+    },
+    {
+     "h2": "Related",
+     "body": [
+      "It protects deliveries from the Outbound webhook, and failed ones appear in the Event delivery log."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does the signing secret do?",
+     "a": "It signs every delivery so the application can verify it came from Servexa."
+    },
+    {
+     "q": "What happens to the old secret on rotation?",
+     "a": "It stops working at once."
+    }
+   ]
+  },
+  "team-leaders": {
+   "sections": [
+    {
+     "h2": "Teams and their leaders",
+     "body": [
+      "Team Leaders lists each linked team with its leader, the leader's email, members and invitation status."
+     ]
+    },
+    {
+     "h2": "Open a team",
+     "body": [
+      "Open a team from its row."
+     ]
+    },
+    {
+     "h2": "Related",
+     "body": [
+      "Teams awaiting a leader lists those without one. The Team Leader card on the Overview shows the application's own team leader."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does each row show?",
+     "a": "The team, its leader, the leader's email, members and invitation status."
+    }
+   ]
+  },
+  "teams-awaiting-a-leader": {
+   "sections": [
+    {
+     "h2": "Teams without a leader",
+     "body": [
+      "Teams awaiting a leader lists teams linked to this application that have neither a leader nor a pending invitation yet."
+     ]
+    },
+    {
+     "h2": "What it means",
+     "body": [
+      "These teams have no one leading them and no invitation outstanding. A team with a pending invitation is not listed here."
+     ]
+    },
+    {
+     "h2": "Next step",
+     "body": [
+      "Assign a leader as described under Team Leader, and see Team Leaders for the full list."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Which teams are listed?",
+     "a": "Teams with neither a leader nor a pending invitation."
+    }
+   ]
+  },
+  "add-project-user": {
+   "sections": [
+    {
+     "h2": "Adding a customer-side user",
+     "body": [
+      "Add project user lets you pick a customer-side user who is not linked yet and add them to this application."
+     ]
+    },
+    {
+     "h2": "What they see",
+     "body": [
+      "They see its tickets, chats and feature suggestions in their portal."
+     ]
+    },
+    {
+     "h2": "After adding",
+     "body": [
+      "They appear in Linked users, where a link can be removed later."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Who can I add?",
+     "a": "A customer-side user who is not linked yet."
+    },
+    {
+     "q": "What do they see after being added?",
+     "a": "The application's tickets, chats and feature suggestions in their portal."
+    }
+   ]
+  },
+  "status-filter": {
+   "sections": [
+    {
+     "h2": "Arriving already filtered",
+     "body": [
+      "You get to the Support tickets tab already filtered to a status when you click a count on the Overview tab."
+     ]
+    },
+    {
+     "h2": "Clearing it",
+     "body": [
+      "Clear it to see everything again."
+     ]
+    },
+    {
+     "h2": "Where it comes from",
+     "body": [
+      "The counts are in Tickets summary."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Why is my list filtered?",
+     "a": "Because you clicked a count on the Overview tab."
+    },
+    {
+     "q": "How do I see everything?",
+     "a": "Clear the filter."
+    }
+   ]
+  },
+  "linked-users": {
+   "sections": [
+    {
+     "h2": "People linked to the application",
+     "body": [
+      "Linked users shows each person linked to this application by name. With Customize Columns you can also see their email and when they were linked."
+     ]
+    },
+    {
+     "h2": "Removing a link",
+     "body": [
+      "Remove a link from the row menu. Their account itself is not deleted."
+     ]
+    },
+    {
+     "h2": "Adding",
+     "body": [
+      "Use Add project user to link more people."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is the account deleted when I remove a link?",
+     "a": "No, only the link is removed."
+    },
+    {
+     "q": "How do I see email and link date?",
+     "a": "Through Customize Columns."
+    }
+   ]
+  },
+  "support-tickets": {
+   "sections": [
+    {
+     "h2": "Tickets for this application",
+     "body": [
+      "Each row is a ticket raised for this application, with number, title, status and who it is with. Priority and type are in Customize Columns."
+     ]
+    },
+    {
+     "h2": "Opening and managing",
+     "body": [
+      "Click a row to open it. The row menu can also rename or delete it where you may."
+     ]
+    },
+    {
+     "h2": "Related",
+     "body": [
+      "Tickets summary links here by status, and Status filter explains the filtered view."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What columns are shown by default?",
+     "a": "Number, title, status and who it is with."
+    },
+    {
+     "q": "Where are priority and type?",
+     "a": "In Customize Columns."
+    }
+   ]
+  },
+  "feature-suggestions": {
+   "sections": [
+    {
+     "h2": "Feature ideas",
+     "body": [
+      "Each row is a feature idea submitted for this application, with its number, title and where it stands in the review."
+     ]
+    },
+    {
+     "h2": "Opening",
+     "body": [
+      "Click a row to open it."
+     ]
+    },
+    {
+     "h2": "Related",
+     "body": [
+      "The Feature suggestions summary on the Overview gives the status breakdown. An active connection lets the application submit them, per What is enabled."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does each row show?",
+     "a": "Its number, title and where it stands in the review."
+    }
+   ]
+  },
+  "event-delivery-log": {
+   "sections": [
+    {
+     "h2": "Latest webhook deliveries",
+     "body": [
+      "Event delivery log shows the latest webhook deliveries: the event, whether it arrived, the attempts and when."
+     ]
+    },
+    {
+     "h2": "Retrying",
+     "body": [
+      "Retry a failed one once the receiving end is fixed."
+     ]
+    },
+    {
+     "h2": "Related",
+     "body": [
+      "Deliveries come from the Outbound webhook and carry the Signing secret signature."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does the log show?",
+     "a": "The event, whether it arrived, the attempts and when."
+    },
+    {
+     "q": "When should I retry?",
+     "a": "Once the receiving end is fixed."
+    }
+   ]
+  },
+  "profile-and-ownership": {
+   "sections": [
+    {
+     "h2": "Who owns and what it is made of",
+     "body": [
+      "Profile & ownership covers who owns the application and what it is made of: ownership (primary support owner, backup agents and team), support readiness, category routing (which team takes which kind of ticket), modules, then environments, dependencies, documentation and contacts, configuration notes and the related configuration."
+     ]
+    },
+    {
+     "h2": "Saving",
+     "body": [
+      "Each list has its own Save where you may edit."
+     ]
+    },
+    {
+     "h2": "Related",
+     "body": [
+      "Development access can limit work to chosen modules. The Manager is shown on the Overview."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does each list save separately?",
+     "a": "Yes, each list has its own Save where you may edit."
+    },
+    {
+     "q": "What is category routing?",
+     "a": "Which team takes which kind of ticket."
+    }
+   ]
+  },
+  "development-access": {
+   "sections": [
+    {
+     "h2": "Who may develop",
+     "body": [
+      "Development access shows who may work on this application in the Developer Workspace."
+     ]
+    },
+    {
+     "h2": "Grants",
+     "body": [
+      "Each grant lets a developer, QA tester or team work on the whole application or on chosen modules. Add one, or remove one."
+     ]
+    },
+    {
+     "h2": "Related",
+     "body": [
+      "My applications reflects the grants a person has. Developer Workspace covers the invitation."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Who can be granted access?",
+     "a": "A developer, QA tester or team."
+    },
+    {
+     "q": "How broad can a grant be?",
+     "a": "The whole application or chosen modules."
+    }
+   ]
+  },
+  "project-settings": {
+   "sections": [
+    {
+     "h2": "Status, code and prefix",
+     "body": [
+      "Project settings holds status, code and ticket-number prefix. Edit project settings opens the form."
+     ]
+    },
+    {
+     "h2": "The locked prefix",
+     "body": [
+      "The prefix is locked once the application has tickets, because it is part of every ticket number."
+     ]
+    },
+    {
+     "h2": "Related",
+     "body": [
+      "Register application generates the code and prefix first. The header on The application shows them."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "When is the prefix locked?",
+     "a": "Once the application has tickets."
+    },
+    {
+     "q": "Why?",
+     "a": "It is part of every ticket number."
+    }
+   ]
+  }
+ },
+ "sales-booking": {
+  "_module": {
+   "sections": [
+    {
+     "h2": "How Sales booking fits together",
+     "body": [
+      "Sales booking is the area for calls booked by visitors. Google Meet is not connected explains what happens without Meet, and At a glance gives the counts of calls and no-shows."
+     ]
+    },
+    {
+     "h2": "Availability and emails",
+     "body": [
+      "Availability brings together Working hours, Call lengths and Days off. Sending, Sales team recipients and Email templates cover the emails."
+     ]
+    },
+    {
+     "h2": "Google Meet",
+     "body": [
+      "Connection and Set up cover linking the Google account and the calendar that holds the calls."
+     ]
+    }
+   ]
+  },
+  "google-meet-is-not-connected": {
+   "sections": [
+    {
+     "h2": "What the notice means",
+     "body": [
+      "This notice appears when Google Meet is not connected. Bookings still work, but no Meet links are created and Meet now is off."
+     ]
+    },
+    {
+     "h2": "Fixing it",
+     "body": [
+      "Connect opens the Google Meet tab, where the Connection and Set up topics describe the steps."
+     ]
+    },
+    {
+     "h2": "What carries on",
+     "body": [
+      "Visitors can still book calls. What is missing is the Meet link and the Meet now option."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do bookings still work without Google Meet?",
+     "a": "Yes, but no Meet links are created."
+    },
+    {
+     "q": "What does Connect do?",
+     "a": "It opens the Google Meet tab."
+    }
+   ]
+  },
+  "at-a-glance": {
+   "sections": [
+    {
+     "h2": "Four tiles",
+     "body": [
+      "At a glance shows calls today and this week, Meet-now calls and no-shows of the last 30 days."
+     ]
+    },
+    {
+     "h2": "Filtering",
+     "body": [
+      "Click a tile to filter the list to it."
+     ]
+    },
+    {
+     "h2": "Context",
+     "body": [
+      "Meet-now depends on Google Meet being connected, see Google Meet is not connected."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does At a glance show?",
+     "a": "Calls today and this week, Meet-now calls and no-shows of the last 30 days."
+    },
+    {
+     "q": "What does clicking a tile do?",
+     "a": "It filters the list to it."
+    }
+   ]
+  },
+  "availability": {
+   "sections": [
+    {
+     "h2": "What decides bookable times",
+     "body": [
+      "Availability is everything that decides which times visitors can pick. It brings together Working hours, Call lengths and Days off."
+     ]
+    },
+    {
+     "h2": "Warning",
+     "body": [
+      "A warning appears if upcoming bookings fall outside new hours. They are kept."
+     ]
+    },
+    {
+     "h2": "Related",
+     "body": [
+      "The Business time zone note says which zone hours and days off are read in."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What happens to bookings outside new hours?",
+     "a": "They are kept, and a warning appears."
+    }
+   ]
+  },
+  "working-hours": {
+   "sections": [
+    {
+     "h2": "Days and hours",
+     "body": [
+      "Tick the days you take calls and set the hours for each."
+     ]
+    },
+    {
+     "h2": "Copy Monday",
+     "body": [
+      "Copy Monday applies the same hours to the other days."
+     ]
+    },
+    {
+     "h2": "Related",
+     "body": [
+      "Days off covers exceptions; Business time zone gives the zone."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How do I reuse Monday's hours?",
+     "a": "Use Copy Monday."
+    }
+   ]
+  },
+  "call-lengths": {
+   "sections": [
+    {
+     "h2": "Lengths and spacing",
+     "body": [
+      "Call lengths covers the lengths visitors can choose, the default length and how far apart start times are."
+     ]
+    },
+    {
+     "h2": "Limits",
+     "body": [
+      "It also covers the notice, window and capacity limits."
+     ]
+    },
+    {
+     "h2": "Related",
+     "body": [
+      "See Working hours and Availability."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What can be set here?",
+     "a": "Lengths, default length, start spacing, and notice, window and capacity limits."
+    }
+   ]
+  },
+  "days-off": {
+   "sections": [
+    {
+     "h2": "No-booking days",
+     "body": [
+      "Days off are holidays and other days when nobody can book."
+     ]
+    },
+    {
+     "h2": "Adding",
+     "body": [
+      "Add a day or a range; upcoming and past ones are listed."
+     ]
+    },
+    {
+     "h2": "Related",
+     "body": [
+      "See Working hours and Availability."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I add a range?",
+     "a": "Yes, a day or a range."
+    }
+   ]
+  },
+  "sending": {
+   "sections": [
+    {
+     "h2": "Sender details",
+     "body": [
+      "Sending sets the sender name that signs visitor emails and the reply-to address shown in them."
+     ]
+    },
+    {
+     "h2": "Mail settings",
+     "body": [
+      "Emails go through the application's own mail settings."
+     ]
+    },
+    {
+     "h2": "Related",
+     "body": [
+      "See Email templates and Sales team recipients."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Which mail settings are used?",
+     "a": "The application's own mail settings."
+    }
+   ]
+  },
+  "sales-team-recipients": {
+   "sections": [
+    {
+     "h2": "Who is notified",
+     "body": [
+      "Sales team recipients are who is emailed when a call is booked."
+     ]
+    },
+    {
+     "h2": "Managing",
+     "body": [
+      "Add a recipient, edit one, or remove one. Add at least one so new bookings reach someone."
+     ]
+    },
+    {
+     "h2": "Related",
+     "body": [
+      "See Email templates and Sending."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Why add a recipient?",
+     "a": "So new bookings reach someone."
+    }
+   ]
+  },
+  "email-templates": {
+   "sections": [
+    {
+     "h2": "Emails sent",
+     "body": [
+      "Email templates are the emails visitors and the sales team receive."
+     ]
+    },
+    {
+     "h2": "Editing",
+     "body": [
+      "Edit the subject and body of each, preview it, reset it to the default, and switch optional ones on or off."
+     ]
+    },
+    {
+     "h2": "Related",
+     "body": [
+      "Send test email sends a sample to your own address. See Sending."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I reset a template?",
+     "a": "Yes, to the default."
+    },
+    {
+     "q": "Can I switch emails off?",
+     "a": "Optional ones, yes."
+    }
+   ]
+  },
+  "connection": {
+   "sections": [
+    {
+     "h2": "Account and calendar",
+     "body": [
+      "Connection shows whether a Google account is connected and which calendar holds the calls."
+     ]
+    },
+    {
+     "h2": "Actions",
+     "body": [
+      "Test connection checks it; Disconnect removes it."
+     ]
+    },
+    {
+     "h2": "Related",
+     "body": [
+      "See Set up and Google Meet is not connected."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does Test connection do?",
+     "a": "It checks the connection."
+    },
+    {
+     "q": "What does Disconnect do?",
+     "a": "It removes it."
+    }
+   ]
+  },
+  "set-up": {
+   "sections": [
+    {
+     "h2": "Steps",
+     "body": [
+      "Create an OAuth client in Google Cloud, add the redirect address shown, paste the client ID and secret here, save, then connect the Google account."
+     ]
+    },
+    {
+     "h2": "Order",
+     "body": [
+      "Follow the steps in that order."
+     ]
+    },
+    {
+     "h2": "Related",
+     "body": [
+      "See Connection."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What do I paste here?",
+     "a": "The client ID and secret."
+    }
+   ]
+  }
+ }
+}

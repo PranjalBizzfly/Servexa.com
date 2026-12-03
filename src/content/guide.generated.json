@@ -1,0 +1,2469 @@
+{
+ "modules": [
+  {
+   "slug": "working-with-tables",
+   "name": "Working with Tables",
+   "topics": [
+    {
+     "slug": "customize-columns",
+     "id": "table-columns",
+     "title": "Customize Columns",
+     "text": "Choose which columns show, their order and what is pinned. Your choice is remembered for this table."
+    },
+    {
+     "slug": "select-rows",
+     "id": "table-select",
+     "title": "Select rows",
+     "text": "Tick rows - or the box in the header for the whole page - to export just those or to act on several at once from the bar that appears."
+    },
+    {
+     "slug": "pages-and-totals",
+     "id": "table-pager",
+     "title": "Pages and totals",
+     "text": "Pick how many rows a page shows, jump between pages and see the total for the current filters."
+    }
+   ],
+   "minor": [
+    {
+     "title": "Filters",
+     "text": "Narrow the list by any column - status, person, dates and more. Each applied filter shows as a chip you can remove, and the filters stay in the address so a link shares the same view."
+    },
+    {
+     "title": "Row actions",
+     "text": "The menu at the end of a row holds what you may do with that one: open it, edit it, change its state or remove it."
+    }
+   ]
+  },
+  {
+   "slug": "teams-people",
+   "name": "Teams & People",
+   "topics": [
+    {
+     "slug": "set-availability",
+     "id": "staff-set-availability",
+     "title": "Set availability",
+     "text": "On a staff row: mark the person Active, Away or On break - optionally with a note and an end time - so tickets and chats are routed around them."
+    },
+    {
+     "slug": "edit-routing-profile",
+     "id": "staff-edit-profile",
+     "title": "Edit routing profile",
+     "text": "Choose what this person handles - support level, skills and capacity - which decides what the routing engine hands them."
+    },
+    {
+     "slug": "the-chain",
+     "id": "teams-hierarchy-diagram",
+     "title": "The chain",
+     "text": "Project to manager to team leader to members, with each person’s current workload when you may see it."
+    },
+    {
+     "slug": "at-a-glance",
+     "id": "manager-detail-meta",
+     "title": "At a glance",
+     "text": "When the account was created, the last activity, and how many teams and projects they have."
+    },
+    {
+     "slug": "pending-invitation",
+     "id": "manager-detail-invitation",
+     "title": "Pending invitation",
+     "text": "An invitation still in flight; View Invitation opens it in the Invitations list."
+    },
+    {
+     "slug": "account-status",
+     "id": "team-leader-account",
+     "title": "Account status",
+     "text": "Whether the account is active and since when. Only a Super Admin can suspend or reactivate a team leader."
+    },
+    {
+     "slug": "invitation-status",
+     "id": "team-leader-invitations",
+     "title": "Invitation status",
+     "text": "Every team leader invitation ever sent for this team, with Resend and Cancel where they apply."
+    }
+   ],
+   "minor": [
+    {
+     "title": "Refresh",
+     "text": "Reload the list and the live availability and workload figures."
+    },
+    {
+     "title": "Refresh",
+     "text": "Reload the staff list and the live availability and workload figures."
+    },
+    {
+     "title": "Invite User",
+     "text": "Invite someone into a role you are allowed to give."
+    },
+    {
+     "title": "New staff member",
+     "text": "Create a support account directly, with its role, team and routing profile."
+    },
+    {
+     "title": "New team",
+     "text": "Create a team, link it to applications and give it a Team Leader."
+    },
+    {
+     "title": "Your teams",
+     "text": "One card per team, so you see the whole structure without opening each team."
+    },
+    {
+     "title": "Open a team",
+     "text": "The team’s name opens its detail page."
+    },
+    {
+     "title": "Invite User",
+     "text": "Invite a new Team Leader - you can attach a project now or assign one once they accept."
+    },
+    {
+     "title": "Add member",
+     "text": "Invite someone by email into one of your teams - they join once they accept."
+    },
+    {
+     "title": "Invite User",
+     "text": "Invite a new Admin - or another role - by name and email."
+    },
+    {
+     "title": "The team",
+     "text": "Its name, status, applications and description."
+    },
+    {
+     "title": "Team Leader",
+     "text": "Invite or reassign who leads this team’s day-to-day work."
+    },
+    {
+     "title": "Add member",
+     "text": "Invite someone by email into this team - they join once they accept."
+    },
+    {
+     "title": "Hierarchy",
+     "text": "Project to manager to team leader to members, with each person’s workload."
+    },
+    {
+     "title": "The manager",
+     "text": "Name, email and account status."
+    },
+    {
+     "title": "Deactivate / Reactivate",
+     "text": "Stop or restore this manager’s access. Everything they did or own stays."
+    },
+    {
+     "title": "Assigned projects",
+     "text": "Every project this manager covers; a row’s menu opens the project."
+    },
+    {
+     "title": "The admin",
+     "text": "Name, email and account status."
+    },
+    {
+     "title": "Edit",
+     "text": "Change the admin’s name or details."
+    },
+    {
+     "title": "Activate / Deactivate",
+     "text": "Stop or restore this admin’s access."
+    },
+    {
+     "title": "Delete",
+     "text": "Remove the admin from the platform - you are asked to confirm first."
+    },
+    {
+     "title": "At a glance",
+     "text": "Creation date, last activity and the number of projects they own."
+    },
+    {
+     "title": "Pending invitation",
+     "text": "An invitation to become Admin that is still open; you can resend it."
+    },
+    {
+     "title": "Projects",
+     "text": "The projects this admin owns; a row’s menu opens the project."
+    },
+    {
+     "title": "The team leader",
+     "text": "Name, email, the team and the project they lead."
+    },
+    {
+     "title": "Team members",
+     "text": "Everyone on this team, searchable like any list."
+    }
+   ]
+  },
+  {
+   "slug": "invitations",
+   "name": "Invitations",
+   "topics": [
+    {
+     "slug": "no-invitations",
+     "id": "invitation-empty",
+     "title": "No invitations",
+     "text": "When nobody has invited you, this is what you see. New ones appear here by themselves."
+    }
+   ],
+   "minor": [
+    {
+     "title": "Waiting for you",
+     "text": "Each card says who invited you, in which role and when it expires."
+    },
+    {
+     "title": "Accept",
+     "text": "Take the role - it applies as soon as you accept."
+    },
+    {
+     "title": "Decline",
+     "text": "Turn the invitation down; the person who sent it is told."
+    },
+    {
+     "title": "Past invitations",
+     "text": "The ones you already answered or that expired, searchable like any list."
+    }
+   ]
+  },
+  {
+   "slug": "roles-permissions",
+   "name": "Roles & Permissions",
+   "topics": [
+    {
+     "slug": "the-role",
+     "id": "roles-editor-header",
+     "title": "The role",
+     "text": "The role’s name, whether it is built in or custom, active or not, and what it is for."
+    },
+    {
+     "slug": "locked-or-view-only",
+     "id": "roles-editor-notice",
+     "title": "Locked or view only",
+     "text": "The Super Admin role is locked, and without the Manage permission you can only look."
+    },
+    {
+     "slug": "expand-collapse-select",
+     "id": "roles-matrix-tools",
+     "title": "Expand, collapse, select",
+     "text": "Open or close every menu at once, or tick or clear everything this role may hold."
+    },
+    {
+     "slug": "the-permission-matrix",
+     "id": "roles-matrix-table",
+     "title": "The permission matrix",
+     "text": "Rows are menus and sub-menus, columns are actions. Tick a box to grant that action on that menu."
+    }
+   ],
+   "minor": [
+    {
+     "title": "Back to roles",
+     "text": "Return to the list of roles. If you changed something unsaved, you are asked first."
+    },
+    {
+     "title": "Granted",
+     "text": "How many permissions this role holds right now."
+    },
+    {
+     "title": "Search the matrix",
+     "text": "Type a menu, sub-menu or action to narrow the rows."
+    },
+    {
+     "title": "Legend",
+     "text": "Granted, inherited from the menu level, or not applicable to this role."
+    },
+    {
+     "title": "Open a menu",
+     "text": "The arrow opens a menu’s sub-menus, which can be granted one by one."
+    },
+    {
+     "title": "All / None",
+     "text": "Grant or clear every action of a menu or sub-menu in one click."
+    },
+    {
+     "title": "Scope",
+     "text": "On menus that act on records, the chip says how far a granted action reaches - for example only your own records, or your team’s."
+    },
+    {
+     "title": "Save or discard",
+     "text": "Appears once you change something: save the new permissions, or discard the change."
+    },
+    {
+     "title": "Scope",
+     "text": "A short reminder of what scope means."
+    },
+    {
+     "title": "Scope guide",
+     "text": "Opens the full list of scopes with what each one covers."
+    }
+   ]
+  },
+  {
+   "slug": "platform-health",
+   "name": "Platform Health & Jobs",
+   "topics": [
+    {
+     "slug": "are-customers-affected",
+     "id": "ops-health-summary",
+     "title": "Are customers affected?",
+     "text": "Green means everything works. Red says in one sentence what customers are feeling and which part to fix first; the button takes you there."
+    },
+    {
+     "slug": "open-a-part",
+     "id": "ops-health-chips",
+     "title": "Open a part",
+     "text": "Select a part to open its details on the right: what it does, how it is doing right now and its numbers."
+    },
+    {
+     "slug": "worth-a-look",
+     "id": "ops-health-kpis",
+     "title": "Worth a look",
+     "text": "Things that are not broken but someone should check, such as tickets past their deadline. Shown only when there are some."
+    },
+    {
+     "slug": "needs-fixing-now",
+     "id": "ops-health-problem",
+     "title": "Needs fixing now",
+     "text": "Shown only while something is broken, most important first: what is wrong, what it means for people and the steps to take. The raw error for your developer is under Technical details."
+    },
+    {
+     "slug": "for-your-developer",
+     "id": "ops-health-technical",
+     "title": "For your developer",
+     "text": "The raw numbers - uptime, version, error rate, response times - folded away until someone needs them."
+    },
+    {
+     "slug": "jobs-that-gave-up",
+     "id": "ops-jobs-dead-letters",
+     "title": "Jobs that gave up",
+     "text": "Shown while jobs have used all their attempts: shows those jobs so you can fix the cause and requeue them."
+    },
+    {
+     "slug": "by-job-type",
+     "id": "ops-jobs-bytype",
+     "title": "By job type",
+     "text": "Open it for one row per job type with its counters; a type name filters the list below."
+    }
+   ],
+   "minor": [
+    {
+     "title": "Refresh",
+     "text": "Check again right away. The page also checks by itself every 30 seconds; the line beside the button says when it last did."
+    },
+    {
+     "title": "Working well",
+     "text": "The parts of Servexa that are fine, each with one number. Nothing to do here."
+    },
+    {
+     "title": "Refresh",
+     "text": "Reload the queue numbers and the job list."
+    },
+    {
+     "title": "The queue",
+     "text": "How many jobs are waiting, running, failed and trying again, or gave up."
+    },
+    {
+     "title": "Show jobs",
+     "text": "All, Waiting, Running or Needs attention, each with its count."
+    },
+    {
+     "title": "Jobs",
+     "text": "Every job with its attempts, next run and last error."
+    }
+   ]
+  },
+  {
+   "slug": "feature-flags",
+   "name": "Feature Flags",
+   "topics": [
+    {
+     "slug": "enable-disable",
+     "id": "flags-toggle",
+     "title": "Enable / disable",
+     "text": "Flip the switch and it changes for everyone online at once. A flag locked on by design cannot be turned off."
+    }
+   ],
+   "minor": [
+    {
+     "title": "New flag",
+     "text": "Create a flag for a new code path. Its key is what the code checks."
+    },
+    {
+     "title": "The flags",
+     "text": "Every flag with its key, whether it is built in or custom, and its state."
+    },
+    {
+     "title": "Delete",
+     "text": "Custom flags can be deleted; built-in flags cannot. Code that checks a deleted flag treats it as enabled."
+    }
+   ]
+  },
+  {
+   "slug": "reports-analytics",
+   "name": "Reports & Analytics",
+   "topics": [
+    {
+     "slug": "report-filters",
+     "id": "reports-analytics-filters",
+     "title": "Report filters",
+     "text": "Narrow the report by application, client, team or agent. Active filters show as chips you can remove."
+    },
+    {
+     "slug": "customer-feedback",
+     "id": "reports-analytics-feedback",
+     "title": "Customer feedback",
+     "text": "The ratings customers gave after a ticket or chat ended, for the period and filters above."
+    },
+    {
+     "slug": "feedback-summary",
+     "id": "reports-feedback-kpis",
+     "title": "Feedback summary",
+     "text": "Responses, satisfaction (Good or Best), the Bad, Good and Best counts and how many came with a comment."
+    },
+    {
+     "slug": "feedback-responses",
+     "id": "reports-feedback-table",
+     "title": "Feedback responses",
+     "text": "One row per response with the customer, rating, comment, ticket or chat and agent. Open a row for the full response."
+    },
+    {
+     "slug": "reports",
+     "id": "reports-catalog",
+     "title": "Reports",
+     "text": "Open one to filter it by date, application, client, team or person and to group its rows."
+    },
+    {
+     "slug": "export-csv",
+     "id": "report-export",
+     "title": "Export CSV",
+     "text": "Ask for the whole report as a CSV. It is prepared in the background and you are notified when it is ready to download."
+    },
+    {
+     "slug": "charts",
+     "id": "report-charts",
+     "title": "Charts",
+     "text": "Trends and breakdowns. Hover a line, or use the arrow keys, to read exact values; the table below has every row."
+    },
+    {
+     "slug": "the-data",
+     "id": "report-table",
+     "title": "The data",
+     "text": "One row per group or ticket. Rows with an id link straight to the ticket, article or the filtered ticket list."
+    },
+    {
+     "slug": "your-exports",
+     "id": "report-exports-list",
+     "title": "Your exports",
+     "text": "Each export shows its state - queued, generating, ready or failed. A failed one says why, and a ready one can be downloaded until it expires."
+    }
+   ],
+   "minor": [
+    {
+     "title": "Show SLA breaches",
+     "text": "Adds the breach line to the chart, so you can see when targets were missed."
+    },
+    {
+     "title": "Period",
+     "text": "Today, yesterday, this week, this month, this year - or Custom for one day or a from-to range."
+    },
+    {
+     "title": "Export",
+     "text": "Download this report as CSV or PDF, with the period and filters written on it."
+    },
+    {
+     "title": "All reports",
+     "text": "The full list of individual reports, with their own filters and exports."
+    },
+    {
+     "title": "Group by",
+     "text": "Regroup the breakdown - the list depends on the report."
+    },
+    {
+     "title": "My exports",
+     "text": "Opens your list of CSV exports, with their progress and a download button."
+    },
+    {
+     "title": "Grid or list",
+     "text": "Show the reports as cards or as a compact list; your choice is remembered."
+    },
+    {
+     "title": "Refresh",
+     "text": "Run the report again with the current filters."
+    },
+    {
+     "title": "My exports",
+     "text": "Your list of CSV exports and their downloads."
+    },
+    {
+     "title": "Filters",
+     "text": "Pick a date range, narrow by application, client, team or person, and choose how the rows are grouped. The address keeps your choices, so you can share the link."
+    },
+    {
+     "title": "Date range",
+     "text": "A quick range, or Custom for exact dates."
+    },
+    {
+     "title": "Headline numbers",
+     "text": "The totals for the period and filters you chose."
+    },
+    {
+     "title": "Refresh",
+     "text": "Reload the list; it also updates by itself while exports are being prepared."
+    }
+   ]
+  },
+  {
+   "slug": "sla-policies",
+   "name": "SLA Policies & Performance",
+   "topics": [
+    {
+     "slug": "sla-at-a-glance",
+     "id": "sla-kpis",
+     "title": "SLA at a glance",
+     "text": "Open tickets by SLA state and how the last 30 days went. Click At risk or Breached to filter the list below."
+    },
+    {
+     "slug": "tickets-needing-attention",
+     "id": "sla-at-risk",
+     "title": "Tickets needing attention",
+     "text": "Tickets approaching or past a target. Open one’s SLA to see its clocks and history - and to exempt or extend it, with a reason, if you are allowed to."
+    },
+    {
+     "slug": "new-policy",
+     "id": "sla-new-policy",
+     "title": "New policy",
+     "text": "Choose which tickets it matches, set the response and resolution targets, the warning threshold, who is escalated to and when the clock pauses."
+    },
+    {
+     "slug": "new-calendar",
+     "id": "sla-new-calendar",
+     "title": "New calendar",
+     "text": "Set the weekly hours and timezone, add holidays, or make it round-the-clock. A policy uses its own calendar, else the client’s, else the default."
+    }
+   ],
+   "minor": [
+    {
+     "title": "Refresh",
+     "text": "Read the summary and the list again now."
+    }
+   ]
+  },
+  {
+   "slug": "scheduled-reports",
+   "name": "Scheduled Reports",
+   "topics": [
+    {
+     "slug": "new-schedule",
+     "id": "scheduled-new",
+     "title": "New schedule",
+     "text": "Sits with the sub-tabs on every one of them. Opens “What do you want to send?”: a custom report, or a ready-made one to start from."
+    },
+    {
+     "slug": "your-scheduled-reports",
+     "id": "scheduled-list",
+     "title": "Your scheduled reports",
+     "text": "Each row shows the schedule, what it holds, who gets it, its next send and its last result."
+    },
+    {
+     "slug": "sent-history",
+     "id": "scheduled-history-table",
+     "title": "Sent history",
+     "text": "When each email went out, which report, the period it covers, the result, every recipient’s outcome and the files to download."
+    },
+    {
+     "slug": "four-steps",
+     "id": "sched-steps",
+     "title": "Four steps",
+     "text": "What’s in it, who gets it, when, and format & delivery. Each step says what to do under its title. Click a step to jump to it - a step with a problem is marked."
+    },
+    {
+     "slug": "the-open-step",
+     "id": "sched-step-body",
+     "title": "The open step",
+     "text": "The fields of the step you are on. Open the other steps and take the tour again to see theirs."
+    },
+    {
+     "slug": "what-should-it-show",
+     "id": "sched-parts",
+     "title": "What should it show?",
+     "text": "Every email starts with the summary board. Tick the parts that follow, grouped by topic - Tick all / Untick all does a whole group; the ⓘ says where a part comes from. The numbers are the ones on the Reports page."
+    },
+    {
+     "slug": "add-an-address",
+     "id": "sched-recipient-input",
+     "title": "Add an address",
+     "text": "Type an email address and press Enter or Add. Each person gets their own copy with a link to stop these emails."
+    },
+    {
+     "slug": "on-the-list",
+     "id": "sched-recipient-list",
+     "title": "On the list",
+     "text": "Everyone who will receive it; a crossed-out address stopped these emails. Remove an address with its x."
+    },
+    {
+     "slug": "how-often",
+     "id": "sched-cadence",
+     "title": "How often",
+     "text": "Daily, weekly or monthly. Each email covers the closed period before it: the day, the 7 days, or the month before."
+    },
+    {
+     "slug": "which-days",
+     "id": "sched-days",
+     "title": "Which days",
+     "text": "The weekday(s) it is sent, or - for a monthly report - the day of the month (a shorter month uses its last day)."
+    },
+    {
+     "slug": "options",
+     "id": "sched-options",
+     "title": "Options",
+     "text": "Attach the files or send a link, compare with the period before, and skip a period when nothing happened."
+    },
+    {
+     "slug": "send-a-test",
+     "id": "sched-test",
+     "title": "Send a test",
+     "text": "Send what is on screen, marked as a test, to yourself or up to five addresses. The recipient list is not used."
+    }
+   ],
+   "minor": [
+    {
+     "title": "Search",
+     "text": "Find a scheduled report by its name, subject or a recipient address."
+    },
+    {
+     "title": "Show",
+     "text": "Show all reports, only the ones that are on, or only the ones that are off."
+    },
+    {
+     "title": "How many",
+     "text": "The number of reports in the list and how many of them are on."
+    },
+    {
+     "title": "On / off",
+     "text": "Switch a report on or off in place; nothing is sent while it is off."
+    },
+    {
+     "title": "Open a report",
+     "text": "The name opens the builder to view or change it."
+    },
+    {
+     "title": "Next send and last result",
+     "text": "When it is sent next and how the last send went."
+    },
+    {
+     "title": "Row actions",
+     "text": "Edit or view, Send now, turn on or off, its sent history, or delete it (its sent history is kept)."
+    },
+    {
+     "title": "Pages",
+     "text": "Move through older emails."
+    },
+    {
+     "title": "Applications",
+     "text": "All the applications you cover, or just one."
+    },
+    {
+     "title": "Extra Excel sheets",
+     "text": "Optional sheets added to the Excel file only; one with people’s names says so."
+    },
+    {
+     "title": "Paste several",
+     "text": "Paste a list separated by commas, spaces or new lines."
+    },
+    {
+     "title": "Time",
+     "text": "The time of day it is sent, in the time zone shown above."
+    },
+    {
+     "title": "The next three sends",
+     "text": "Check the schedule before you save: these are the next three send times."
+    },
+    {
+     "title": "Name",
+     "text": "How you find this report in the list - asked here, once you know what is in it, directly above the subject."
+    },
+    {
+     "title": "Email subject",
+     "text": "What people see in their inbox. Leave it empty to use the name."
+    },
+    {
+     "title": "People will see",
+     "text": "The subject as it will read, with the date and time added on each send."
+    },
+    {
+     "title": "A note",
+     "text": "A short message shown at the top of the email."
+    },
+    {
+     "title": "Back and next",
+     "text": "Move through the four steps in order."
+    },
+    {
+     "title": "Live preview",
+     "text": "Real numbers from the last completed period. Nothing is sent."
+    },
+    {
+     "title": "Email, PDF, Excel",
+     "text": "Switch between the three things people get."
+    },
+    {
+     "title": "Download the preview file",
+     "text": "Save the Excel workbook as it would be sent."
+    },
+    {
+     "title": "Save bar",
+     "text": "Says whether the report is saved and on, has unsaved changes, or has something to fix."
+    },
+    {
+     "title": "Cancel",
+     "text": "Leave the builder; you are asked first if there are unsaved changes."
+    },
+    {
+     "title": "Save",
+     "text": "A new report is saved and turned on; an existing one keeps its state."
+    }
+   ]
+  },
+  {
+   "slug": "customer-feedback",
+   "name": "Customer Feedback",
+   "topics": [
+    {
+     "slug": "responses",
+     "id": "feedback-table",
+     "title": "Responses",
+     "text": "One row per response. Click a row for the full response; the Follow up button marks it and opens the ticket or chat."
+    }
+   ],
+   "minor": [
+    {
+     "title": "Customer feedback",
+     "text": "Ratings and comments customers left after a ticket or chat ended."
+    },
+    {
+     "title": "Export",
+     "text": "Download every response that matches the period and filters as a CSV file."
+    },
+    {
+     "title": "Insight cards",
+     "text": "Four cards that describe the period, whatever tab the table shows."
+    },
+    {
+     "title": "Satisfaction",
+     "text": "The share of Good or Best responses, with the change against the period before."
+    },
+    {
+     "title": "Ratings",
+     "text": "Best, Good and Bad in one bar, with the counts."
+    },
+    {
+     "title": "Satisfaction trend",
+     "text": "How satisfaction moved over the period, by day or week."
+    },
+    {
+     "title": "By agent",
+     "text": "The agents with the most responses and their satisfaction."
+    },
+    {
+     "title": "Tabs",
+     "text": "All responses, or only Bad, Good, Best or the ones that need a follow-up - each with its count."
+    }
+   ]
+  },
+  {
+   "slug": "menus-portals",
+   "name": "Menus & Portals",
+   "topics": [
+    {
+     "slug": "settings-in-the-sidebar",
+     "id": "sidebar-settings",
+     "title": "Settings in the sidebar",
+     "text": "Settings has its own section in the sidebar. Personal settings (Profile, Appearance) come first; the Workspace and Email pages - canned replies, SLA policies, menus, integrations, email and more - follow for the people allowed to change them."
+    },
+    {
+     "slug": "what-an-entry-does",
+     "id": "nav-entries-note",
+     "title": "What an entry does",
+     "text": "An entry is shown only to people who hold View on its page. Hiding or editing an entry never grants or removes access."
+    },
+    {
+     "slug": "sidebar-groups",
+     "id": "nav-groups-section",
+     "title": "Sidebar groups",
+     "text": "The headings entries sit under, in the order the sidebar shows them. A switched-off group is listed last."
+    },
+    {
+     "slug": "portals",
+     "id": "nav-portals-section",
+     "title": "Portals",
+     "text": "Each portal’s name, base path and the user types that land in it. Adding one configures its navigation only; its pages are application code."
+    },
+    {
+     "slug": "how-a-page-opens",
+     "id": "nav-pages-note",
+     "title": "How a page opens",
+     "text": "A page opens for a user who holds the action on the menu or sub-menu named here. Grants themselves are edited per role under Roles & Permissions."
+    },
+    {
+     "slug": "menus-and-sub-menus",
+     "id": "nav-catalog-menus",
+     "title": "Menus and sub-menus",
+     "text": "Each menu with its sub-menus, route and feature flag. A row that is in use is deactivated rather than deleted; creating one grants nothing to anybody."
+    }
+   ],
+   "minor": [
+    {
+     "title": "Portal",
+     "text": "Pick the portal whose sidebar you want to edit."
+    },
+    {
+     "title": "Add entry",
+     "text": "Add a link to a page in this portal’s sidebar: choose its group, page and order."
+    },
+    {
+     "title": "Add group",
+     "text": "Create a new heading. Its code is fixed once created."
+    },
+    {
+     "title": "Add portal",
+     "text": "Configure the navigation of another portal and which user types land in it."
+    },
+    {
+     "title": "Add page key",
+     "text": "Register a page and choose the permission and action it requires."
+    },
+    {
+     "title": "Add menu",
+     "text": "Create a menu; add its sub-menus from the row’s Add sub-menu button."
+    },
+    {
+     "title": "Actions",
+     "text": "The things a role can be allowed to do on a menu - View, Edit, Manage and so on."
+    },
+    {
+     "title": "Add action",
+     "text": "Create a new action for roles to be granted."
+    }
+   ]
+  },
+  {
+   "slug": "account-preferences",
+   "name": "Account & Preferences",
+   "topics": [
+    {
+     "slug": "your-account",
+     "id": "settings-profile",
+     "title": "Your account",
+     "text": "Your name, email, role and user ID. They are read-only here - ask an administrator if something is wrong."
+    },
+    {
+     "slug": "security-change-your-password",
+     "id": "settings-security",
+     "title": "Security - change your password",
+     "text": "Enter your current password, we email you a 6-digit code, enter it, then choose the new password. Nothing changes until the last step."
+    },
+    {
+     "slug": "two-factor-authentication",
+     "id": "settings-two-factor",
+     "title": "Two-factor authentication",
+     "text": "Add a second step at sign-in with an authenticator app. Once on, you can regenerate your recovery codes or switch it off (both ask for your password)."
+    },
+    {
+     "slug": "where-you-are-signed-in",
+     "id": "settings-sessions",
+     "title": "Where you are signed in",
+     "text": "Every browser or device signed in to your account. Sign out one you do not recognise, or sign out everywhere."
+    },
+    {
+     "slug": "notifications",
+     "id": "settings-notifications",
+     "title": "Notifications",
+     "text": "Administrators can switch on an alert whenever work in one of their applications is assigned to someone on their team."
+    },
+    {
+     "slug": "notification-sound",
+     "id": "settings-notification-sound",
+     "title": "Notification sound",
+     "text": "Your general sound: pick one, preview it, or upload your own. Only you hear your choice."
+    },
+    {
+     "slug": "sounds-by-event",
+     "id": "settings-event-sounds",
+     "title": "Sounds by event",
+     "text": "Give a particular kind of event - a new chat, a team message, an escalation - its own sound instead of the general one."
+    },
+    {
+     "slug": "appearance",
+     "id": "settings-appearance",
+     "title": "Appearance",
+     "text": "Theme, font, density and sizes. Everything previews instantly; press Save to keep it. Saved on this browser only."
+    },
+    {
+     "slug": "save-cancel-reset",
+     "id": "appearance-actions",
+     "title": "Save, Cancel, Reset",
+     "text": "Save keeps your changes, Cancel throws away the unsaved ones, and Reset to Default returns to the standard look."
+    },
+    {
+     "slug": "live-preview",
+     "id": "appearance-live-preview",
+     "title": "Live preview",
+     "text": "Buttons, badges and cards drawn with your current choices. Status colours (success, warning, error) never change with the theme."
+    },
+    {
+     "slug": "appearance-mode",
+     "id": "appearance-mode",
+     "title": "Appearance mode",
+     "text": "Light, Dark, or follow your computer (System). A theme that is always light or dark disables this."
+    }
+   ],
+   "minor": [
+    {
+     "title": "Themes",
+     "text": "Pick a colour theme. Some are always light or always dark."
+    },
+    {
+     "title": "Font and density",
+     "text": "Choose the interface font and how tightly the screens are spaced."
+    },
+    {
+     "title": "Border radius",
+     "text": "How rounded cards, inputs and menus are."
+    },
+    {
+     "title": "Font size",
+     "text": "Scales the whole application - text, spacing and controls."
+    },
+    {
+     "title": "Profile and Appearance",
+     "text": "Switch between your account and how the portal looks."
+    },
+    {
+     "title": "Mark all read",
+     "text": "Clear every unread notification in one click. It appears only while something is unread."
+    }
+   ]
+  },
+  {
+   "slug": "applications",
+   "name": "Applications",
+   "topics": [
+    {
+     "slug": "my-applications",
+     "id": "profile-applications",
+     "title": "My applications",
+     "text": "The applications you have development access to. Your administrator manages this list."
+    },
+    {
+     "slug": "register-application",
+     "id": "register-project",
+     "title": "Register application",
+     "text": "Add a new external application - Servexa generates its code and ticket prefix, and shows its one-time integration key right after."
+    },
+    {
+     "slug": "the-application",
+     "id": "project-header",
+     "title": "The application",
+     "text": "Its code and ticket prefix, name, client, description and two status pills - the application's own status and whether its integration is connected."
+    },
+    {
+     "slug": "numbers-and-actions",
+     "id": "project-header-actions",
+     "title": "Numbers and actions",
+     "text": "Open tickets, pending feature suggestions and team members at a glance. Developer Workspace opens the development board filtered to this application, and the menu edits, activates or deactivates, or deletes it where you manage it."
+    },
+    {
+     "slug": "application-sections",
+     "id": "project-tabs",
+     "title": "Application sections",
+     "text": "Overview, Integration, Team, Users, Support tickets, Feature suggestions, Profile & ownership, Development access, Activity and Settings - the ones you may open. Open another tab and take the tour again to hear about it."
+    },
+    {
+     "slug": "project-metadata",
+     "id": "project-overview-metadata",
+     "title": "Project metadata",
+     "text": "Company, project address, when it was created and how many teams and people are linked to it."
+    },
+    {
+     "slug": "manager",
+     "id": "project-manager-card",
+     "title": "Manager",
+     "text": "The application's assigned Manager - every ticket and feature from this application routes to them. A pending invitation shows here, with Resend or Retry for administrators."
+    },
+    {
+     "slug": "team-leader",
+     "id": "project-team-leader-card",
+     "title": "Team Leader",
+     "text": "The leader of the application's team, with a button to assign or reassign one (or create the team first) where you may."
+    },
+    {
+     "slug": "tickets-summary",
+     "id": "project-overview-tickets",
+     "title": "Tickets summary",
+     "text": "A live status breakdown for this application. Click a count to open the Support tickets tab already filtered to that status."
+    },
+    {
+     "slug": "credential-lifecycle-webhook",
+     "id": "project-integration-subtabs",
+     "title": "Credential, Lifecycle, Webhook",
+     "text": "Credential is the connection and its key, Lifecycle the steps the connection went through, and Webhook the address Servexa calls when a ticket or suggestion changes."
+    },
+    {
+     "slug": "connection-status",
+     "id": "project-integration-status",
+     "title": "Connection status",
+     "text": "The most important fact on this tab: pending, active, rejected or revoked. Approve or reject a request, or generate the first API key, from here."
+    },
+    {
+     "slug": "what-is-enabled",
+     "id": "project-integration-capabilities",
+     "title": "What is enabled",
+     "text": "Once the connection is active, the application may submit Support tickets and Feature suggestions."
+    },
+    {
+     "slug": "integration-credential",
+     "id": "project-integration-credential",
+     "title": "Integration credential",
+     "text": "The masked API key and who the credentials email went to. Regenerate it, resend the email, change its recipient or revoke the key - the key itself is shown only once."
+    },
+    {
+     "slug": "connection-information",
+     "id": "project-integration-connection",
+     "title": "Connection information",
+     "text": "The Base URL and widget address to copy into the application, when the key was generated and last used, and any note sent with the connection request."
+    },
+    {
+     "slug": "public-issue-reporting",
+     "id": "project-integration-public-code",
+     "title": "Public issue reporting",
+     "text": "The public code that lets visitors who cannot sign in report sign-in or sign-up problems. Copy it, or regenerate it if it leaked."
+    },
+    {
+     "slug": "guide-token",
+     "id": "project-integration-guide-token",
+     "title": "Guide token",
+     "text": "A read-only token for the integration documentation, used by the Claude plugin and the automatic guide-update check. It cannot submit tickets. Create, rotate or revoke it here."
+    },
+    {
+     "slug": "developer-workspace",
+     "id": "project-integration-developer",
+     "title": "Developer Workspace",
+     "text": "Invite the application's developer by email, resend or change the invitation, or open its Developer Workspace."
+    },
+    {
+     "slug": "integration-lifecycle",
+     "id": "project-integration-lifecycle",
+     "title": "Integration lifecycle",
+     "text": "Where the connection stands on its way from registered to connected - or rejected and revoked."
+    },
+    {
+     "slug": "outbound-webhook",
+     "id": "project-webhook-config",
+     "title": "Outbound webhook",
+     "text": "The address Servexa calls with an event whenever a ticket or feature suggestion from this application changes status. Save it here."
+    },
+    {
+     "slug": "signing-secret",
+     "id": "project-webhook-secret",
+     "title": "Signing secret",
+     "text": "Every delivery is signed with this secret so the application can check it really came from Servexa. Generate it, or rotate it (the old one stops working at once)."
+    },
+    {
+     "slug": "team-leaders",
+     "id": "project-team-leaders",
+     "title": "Team Leaders",
+     "text": "Each linked team with its leader, the leader's email, members and invitation status. Open a team from its row."
+    },
+    {
+     "slug": "teams-awaiting-a-leader",
+     "id": "project-team-awaiting",
+     "title": "Teams awaiting a leader",
+     "text": "Teams linked to this application that have neither a leader nor a pending invitation yet."
+    },
+    {
+     "slug": "add-project-user",
+     "id": "project-users-add",
+     "title": "Add project user",
+     "text": "Pick a customer-side user who is not linked yet and add them to this application. They see its tickets, chats and feature suggestions in their portal."
+    },
+    {
+     "slug": "status-filter",
+     "id": "project-status-filter-bar",
+     "title": "Status filter",
+     "text": "You get here already filtered to a status when you click a count on the Overview tab. Clear it to see everything again."
+    },
+    {
+     "slug": "linked-users",
+     "id": "project-users-tab",
+     "title": "Linked users",
+     "text": "Each row is a person linked to this application: their name, and with Customize Columns their email and when they were linked. Remove a link from the row menu - their account itself is not deleted."
+    },
+    {
+     "slug": "support-tickets",
+     "id": "project-tickets-tab",
+     "title": "Support tickets",
+     "text": "Each row is a ticket raised for this application: number, title, status and who it is with; priority and type are in Customize Columns. Click a row to open it; the row menu can also rename or delete it where you may."
+    },
+    {
+     "slug": "feature-suggestions",
+     "id": "project-features-tab",
+     "title": "Feature suggestions",
+     "text": "Each row is a feature idea submitted for this application, with its number, title and where it stands in the review. Click a row to open it."
+    },
+    {
+     "slug": "event-delivery-log",
+     "id": "project-webhook-log",
+     "title": "Event delivery log",
+     "text": "The latest webhook deliveries - the event, whether it arrived, the attempts and when. Retry a failed one once the receiving end is fixed."
+    },
+    {
+     "slug": "profile-and-ownership",
+     "id": "project-profile-panel",
+     "title": "Profile & ownership",
+     "text": "Who owns the application and what it is made of: ownership (primary support owner, backup agents and team), support readiness, category routing (which team takes which kind of ticket), modules, then environments, dependencies, documentation and contacts, configuration notes and the related configuration. Each list has its own Save where you may edit."
+    },
+    {
+     "slug": "development-access",
+     "id": "project-devaccess-panel",
+     "title": "Development access",
+     "text": "Who may work on this application in the Developer Workspace. Each grant lets a developer, QA tester or team work on the whole application or on chosen modules; add one, or remove one."
+    },
+    {
+     "slug": "project-settings",
+     "id": "project-settings-card",
+     "title": "Project settings",
+     "text": "Status, code and ticket-number prefix. The prefix is locked once the application has tickets, because it is part of every ticket number. Edit project settings opens the form."
+    }
+   ],
+   "minor": [
+    {
+     "title": "Feature suggestions summary",
+     "text": "The same breakdown for the feature ideas submitted for this application."
+    },
+    {
+     "title": "Activity",
+     "text": "The audit trail of this application: one row per recorded action - what happened, who did it and when. Customize Columns shows the full summary."
+    }
+   ]
+  },
+  {
+   "slug": "canned-replies",
+   "name": "Canned Replies",
+   "topics": [
+    {
+     "slug": "the-library",
+     "id": "canned-heading",
+     "title": "The library",
+     "text": "How many replies you can see. Learn more explains the / picker: type / to find a reply by any keyword, insert it, edit it, send it. Nothing is sent automatically."
+    },
+    {
+     "slug": "add-a-reply",
+     "id": "canned-add",
+     "title": "Add a reply",
+     "text": "Write a new reply: a name, the keywords you type to find it, and the message. [customer name], [agent name] and similar placeholders are filled in when it is used."
+    },
+    {
+     "slug": "switch-a-reply-on-or-off",
+     "id": "canned-status",
+     "title": "Switch a reply on or off",
+     "text": "A switched-off reply is kept but no longer offered in the chat and ticket boxes. Only replies you may change have the switch."
+    },
+    {
+     "slug": "who-can-use-canned-replies",
+     "id": "canned-access-roles",
+     "title": "Who can use canned replies",
+     "text": "One row per role with three switches: Use, Create private, Manage public. A change applies from the person’s next request."
+    },
+    {
+     "slug": "support-levels",
+     "id": "canned-access-levels",
+     "title": "Support levels",
+     "text": "L1 and L2 are both Support Agents. Set a level apart from the role: Always on, Always off, or follow the role."
+    },
+    {
+     "slug": "people-with-their-own-setting",
+     "id": "canned-access-person-table",
+     "title": "People with their own setting",
+     "text": "Change a person’s three switches, see the result, or Reset them to follow their role again."
+    },
+    {
+     "slug": "name-keywords-and-message",
+     "id": "crf-main",
+     "title": "Name, keywords and message",
+     "text": "Give it a name, add keywords that start with a slash (what an agent types to find it), and write the message. Placeholders in square brackets are filled in when it is used."
+    },
+    {
+     "slug": "public-or-private",
+     "id": "crf-type",
+     "title": "Public or private",
+     "text": "A public reply is shared with everyone who may use canned replies; a private one is yours alone. The type cannot change after the reply is added."
+    }
+   ],
+   "minor": [
+    {
+     "title": "Individual people",
+     "text": "Set one person apart from their role and level - their own setting always wins."
+    },
+    {
+     "title": "Find a person",
+     "text": "Search by name or email and pick someone to add them to the list below."
+    },
+    {
+     "title": "Associate applications",
+     "text": "Leave it on all applications, or limit the reply to the applications you choose."
+    },
+    {
+     "title": "Tags",
+     "text": "Labels that organise and search the list."
+    },
+    {
+     "title": "Enabled",
+     "text": "A disabled reply is kept but not offered in the chat and ticket boxes."
+    },
+    {
+     "title": "Save or cancel",
+     "text": "Save adds or updates the reply and takes you back to the list; Cancel leaves it as it was."
+    }
+   ]
+  },
+  {
+   "slug": "integration-settings",
+   "name": "Integration Settings",
+   "topics": [
+    {
+     "slug": "routing",
+     "id": "ir-routing",
+     "title": "Routing",
+     "text": "Whether someone can be assigned this project’s chats and tickets. Approving a project nobody can serve shows a warning with a link to Teams."
+    },
+    {
+     "slug": "approve-or-reject",
+     "id": "ir-actions",
+     "title": "Approve or Reject",
+     "text": "Approve lets the project start sending tickets and suggestions; Reject blocks it. You can also tick several requests and approve or reject them together."
+    },
+    {
+     "slug": "chat-availability",
+     "id": "intset-chat-status",
+     "title": "Chat availability",
+     "text": "Appears when connected applications are told chat is unavailable, and says why - usually that no valid Chat Widget URL is in effect."
+    },
+    {
+     "slug": "servexa-api-address",
+     "id": "intset-api",
+     "title": "Servexa API address",
+     "text": "Where the Servexa API is. Enter the address only, without /api/v1; https is required. The badge shows whether the value in use is saved here or comes from the server."
+    },
+    {
+     "slug": "chat-widget-url",
+     "id": "intset-widget",
+     "title": "Chat Widget URL",
+     "text": "The exact address of servexa-chat-widget.js on the web host (not the API host). Connected applications load the chat from it."
+    },
+    {
+     "slug": "test-widget-url",
+     "id": "intset-test",
+     "title": "Test widget URL",
+     "text": "Fetches the address you typed (or the one in use) and checks that it really serves the chat widget. Nothing is saved."
+    },
+    {
+     "slug": "save-or-remove",
+     "id": "intset-actions",
+     "title": "Save or remove",
+     "text": "Save applies the addresses without a rebuild (other servers pick them up within about half a minute). Remove saved addresses falls back to the server configuration."
+    },
+    {
+     "slug": "good-to-know",
+     "id": "intset-note",
+     "title": "Good to know",
+     "text": "Each application’s Integration Key is not set here - generate it from the application. A blank field uses the server configuration."
+    }
+   ],
+   "minor": []
+  },
+  {
+   "slug": "application-status-reports",
+   "name": "Application Status Reports",
+   "topics": [
+    {
+     "slug": "configuration-and-history",
+     "id": "appreport-sections",
+     "title": "Configuration and history",
+     "text": "Configuration holds everything that is sent; Report history lists every email with the delivery status of each address."
+    },
+    {
+     "slug": "save-test-preview",
+     "id": "appreport-actions",
+     "title": "Save, test, preview",
+     "text": "Save settings keeps the form; Send test email sends it now to the addresses on screen; Preview email shows it without sending. They stay at the top while you scroll."
+    },
+    {
+     "slug": "recipients",
+     "id": "appreport-to",
+     "title": "Recipients",
+     "text": "The management addresses that receive every email here, separate from every customer and team recipient list. Add several at once by pasting them."
+    },
+    {
+     "slug": "report-contents",
+     "id": "appreport-contents",
+     "title": "Report contents",
+     "text": "The one place to set what is sent: the application status report and activation tracking."
+    },
+    {
+     "slug": "status-report-on-off",
+     "id": "appreport-status",
+     "title": "Status report on / off",
+     "text": "Switch the daily status report on or off; its next and last send are shown right under it."
+    },
+    {
+     "slug": "application-status-report",
+     "id": "appreport-status-report",
+     "title": "Application status report",
+     "text": "What the daily status report includes. Every date comes from Servexa’s records; one it never recorded shows as “Not recorded”."
+    },
+    {
+     "slug": "activation-tracking",
+     "id": "appreport-activation",
+     "title": "Activation tracking",
+     "text": "Applications registered the same day are tracked together: a report at the end of that day, a daily reminder while any still awaits its first activation, and one completion email when all are active. Each email can be switched off."
+    },
+    {
+     "slug": "delivery-time",
+     "id": "appreport-schedule",
+     "title": "Delivery time",
+     "text": "The one daily time and time zone (India Standard Time by default) for everything on this page: the status report, the registration-day report and the reminders."
+    },
+    {
+     "slug": "activation-progress",
+     "id": "appreport-days",
+     "title": "Activation progress",
+     "text": "Each registration day with its applications, how many are activated and how many still pending."
+    },
+    {
+     "slug": "report-history",
+     "id": "appreport-history",
+     "title": "Report history",
+     "text": "Every report and test email. Open one to see each address’s delivery status; failed ones are retried, delivered ones are never sent twice."
+    }
+   ],
+   "minor": [
+    {
+     "title": "CC",
+     "text": "Optional addresses copied on the same email."
+    },
+    {
+     "title": "Next reports",
+     "text": "The next three sends at the time on screen, so you can check it before saving."
+    }
+   ]
+  },
+  {
+   "slug": "maintenance-mode",
+   "name": "Maintenance Mode",
+   "topics": [
+    {
+     "slug": "the-current-window",
+     "id": "maint-state",
+     "title": "The current window",
+     "text": "Off: the form - planned or unexpected, now or later, the notice, how long, who can't get in and when they are warned. Scheduled: change it, start it now or cancel it. On: change the notice, add time, post updates, reopen. Times are shown in each reader's own zone."
+    },
+    {
+     "slug": "past-maintenance",
+     "id": "maint-history",
+     "title": "Past maintenance",
+     "text": "Every window of the last 90 days and how it ended - reopened by hand, on its own at the end time, or cancelled before it started."
+    }
+   ],
+   "minor": []
+  },
+  {
+   "slug": "central-platforms",
+   "name": "Central Data Platforms",
+   "topics": [
+    {
+     "slug": "central-platforms",
+     "id": "dp-intro",
+     "title": "Central platforms",
+     "text": "Platforms such as SoftwareWatch read this product’s data through a gateway. With no key issued, every request is refused."
+    },
+    {
+     "slug": "new-data-platform",
+     "id": "dp-new",
+     "title": "New data platform",
+     "text": "Create a platform and issue its first key. The key is shown only once - copy it then."
+    },
+    {
+     "slug": "issue-a-key-switch-on-or-off",
+     "id": "dp-platform-actions",
+     "title": "Issue a key, switch on or off",
+     "text": "Issue new key creates another key (shown once). Switch off stops every key of the platform at once."
+    },
+    {
+     "slug": "keys",
+     "id": "dp-keys",
+     "title": "Keys",
+     "text": "Each key is shown masked, with what it may read, its limits, when it was last used and its status."
+    },
+    {
+     "slug": "disable-or-revoke",
+     "id": "dp-key-actions",
+     "title": "Disable or revoke",
+     "text": "Disable pauses a key and can be undone; Revoke ends it for good - the platform gets a 401 until it is given a new key."
+    },
+    {
+     "slug": "gateway-health",
+     "id": "dp-health",
+     "title": "Gateway health",
+     "text": "Whether the gateway answers, the version that runs, how many newer deploys exist and when the hourly job last ran."
+    },
+    {
+     "slug": "re-map-approvals",
+     "id": "dp-remaps",
+     "title": "Re-map approvals",
+     "text": "When the database changes, the gateway proposes how to keep reading it. A clear addition applies itself; a rename or removal waits here for Approve or Reject, and only the one affected resource pauses meanwhile."
+    },
+    {
+     "slug": "access-log",
+     "id": "dp-access-log",
+     "title": "Access log",
+     "text": "Every call to the gateway, answered or refused, with the platform and the masked key. Filter by platform or show refused calls only."
+    },
+    {
+     "slug": "company-details",
+     "id": "dp-companies",
+     "title": "Company details",
+     "text": "The legal name, website, registration and tax numbers and the central company id of each organisation, which the platforms use to recognise it. Servexa does not record these by itself."
+    },
+    {
+     "slug": "gateway-checks",
+     "id": "dp-checks",
+     "title": "Gateway checks",
+     "text": "Compare one real row of every resource with what the gateway declares, or run the hourly job now."
+    }
+   ],
+   "minor": [
+    {
+     "title": "A platform",
+     "text": "Its name, description and whether it is switched on, with its keys below."
+    }
+   ]
+  },
+  {
+   "slug": "feature-suggestions",
+   "name": "Feature Suggestions",
+   "topics": [
+    {
+     "slug": "how-suggestions-work",
+     "id": "fs-heading",
+     "title": "How suggestions work",
+     "text": "After choosing a rating, customers can pick any of that rating’s active suggestions; each pick is added to their comment. Changes apply to the next customer."
+    },
+    {
+     "slug": "per-rating",
+     "id": "fs-ratings",
+     "title": "Per rating",
+     "text": "How many active (and inactive) suggestions each rating has. A rating with none shows customers only the comment box."
+    },
+    {
+     "slug": "suggest-a-feature",
+     "id": "feature-suggest",
+     "title": "Suggest a feature",
+     "text": "Describe an idea for one of your applications; you can follow it here once it is submitted."
+    },
+    {
+     "slug": "the-suggestion",
+     "id": "feature-header",
+     "title": "The suggestion",
+     "text": "Its number, title and status, the description, the stated business need and - once rejected - the reason."
+    },
+    {
+     "slug": "review",
+     "id": "feature-actions",
+     "title": "Review",
+     "text": "Approve or reject a suggestion under review, ask for clarification, or move it through its next status."
+    },
+    {
+     "slug": "submitted-via-integration",
+     "id": "feature-integration-source",
+     "title": "Submitted via integration",
+     "text": "For a suggestion that came from a connected product: the product's own reference and reporter."
+    },
+    {
+     "slug": "what-would-you-like-to-see",
+     "id": "feature-create-details",
+     "title": "What would you like to see?",
+     "text": "Choose the application, give the suggestion a short title, describe what you want and - optionally - why you need it."
+    },
+    {
+     "slug": "attachments",
+     "id": "feature-create-attachments",
+     "title": "Attachments",
+     "text": "Add screenshots or mock-ups - images, PDF, text, CSV, JSON, Office files or zip, up to 10 MB each."
+    }
+   ],
+   "minor": [
+    {
+     "title": "New suggestion",
+     "text": "Add a phrase under a rating, such as “Agent was helpful” under Good."
+    },
+    {
+     "title": "Counts",
+     "text": "How many suggestions there are in total, how many await review, and how many are at each status."
+    },
+    {
+     "title": "Assignment",
+     "text": "Route this suggestion for review, to a team leader, or split it to a team member - or reassign it if someone is unavailable."
+    },
+    {
+     "title": "Comments",
+     "text": "Discuss the suggestion with your team."
+    },
+    {
+     "title": "Progress",
+     "text": "Where the suggestion stands in the workflow, from submission to release."
+    },
+    {
+     "title": "Details",
+     "text": "When it was created and last updated, and where it came from."
+    },
+    {
+     "title": "Activity",
+     "text": "What happened to the suggestion and who did it, newest first."
+    },
+    {
+     "title": "Submit suggestion",
+     "text": "Sends the suggestion; you land on it and can follow it from there."
+    }
+   ]
+  },
+  {
+   "slug": "email-templates",
+   "name": "Email Templates",
+   "topics": [
+    {
+     "slug": "what-templates-do",
+     "id": "tst-heading",
+     "title": "What templates do",
+     "text": "Agents insert these when they transfer a ticket or chat, or send a ticket to Development. Inserting adds the steps, fills in the details and leaves blanks for the agent."
+    },
+    {
+     "slug": "the-emails",
+     "id": "et-heading",
+     "title": "The emails",
+     "text": "How many emails the platform sends and how many have custom wording. Changes apply to every recipient on the platform."
+    },
+    {
+     "slug": "wording",
+     "id": "et-wording",
+     "title": "Wording",
+     "text": "Subject, preview text, heading, message and button label. Plain text; a blank line starts a paragraph and **text** is bold. Links, codes and keys are always generated by the application."
+    },
+    {
+     "slug": "details-card-and-send-this-wording",
+     "id": "et-checks",
+     "title": "Details card and Send this wording",
+     "text": "Show or hide the details card where allowed, and turn your wording on. While it is off the built-in email is still sent."
+    },
+    {
+     "slug": "save-cancel-reset",
+     "id": "et-actions",
+     "title": "Save, Cancel, Reset",
+     "text": "Save template applies the wording platform-wide; Cancel changes drops your edits; Reset to default wording brings back the original text."
+    },
+    {
+     "slug": "variables",
+     "id": "et-variables",
+     "title": "Variables",
+     "text": "Click a variable to insert it where the cursor is. The application fills them in for each recipient; anything else in double braces is refused."
+    },
+    {
+     "slug": "send-a-test-email",
+     "id": "et-test",
+     "title": "Send a test email",
+     "text": "Sends the wording in the editor to an address you enter, with sample data. Its links and codes do not work."
+    }
+   ],
+   "minor": [
+    {
+     "title": "New template",
+     "text": "Write a checklist, choose where it is offered and which ticket types it suits."
+    },
+    {
+     "title": "Back to templates",
+     "text": "Return to the list. If you have unsaved changes you are asked before they are discarded."
+    },
+    {
+     "title": "Which email",
+     "text": "The template, whether it uses custom wording, and a mark for security emails."
+    },
+    {
+     "title": "Preview",
+     "text": "Your version (with unsaved edits) or the built-in one, for a sample recipient. Nothing is sent."
+    }
+   ]
+  },
+  {
+   "slug": "notification-sounds",
+   "name": "Notification Sounds",
+   "topics": [
+    {
+     "slug": "default-sounds",
+     "id": "ns-defaults",
+     "title": "Default sounds",
+     "text": "The sound people hear for each type of event unless they chose their own. A rule for a role wins over the rule for every role."
+    },
+    {
+     "slug": "type-role-and-sound",
+     "id": "ns-selectors",
+     "title": "Type, role and sound",
+     "text": "Pick the sound type, the role the rule is for (or every role), and the sound itself."
+    },
+    {
+     "slug": "current-rules",
+     "id": "ns-rules",
+     "title": "Current rules",
+     "text": "Every rule so far. Preview a rule, or Remove it so that type plays the person’s own general sound again."
+    }
+   ],
+   "minor": [
+    {
+     "title": "What this type covers",
+     "text": "Says which events use the sound type you picked."
+    },
+    {
+     "title": "Preview",
+     "text": "Play the chosen sound before you save it."
+    },
+    {
+     "title": "Save rule",
+     "text": "Saves the rule for this type and role."
+    },
+    {
+     "title": "Upload a custom sound",
+     "text": "Use your own audio file for this rule instead of a built-in sound."
+    }
+   ]
+  },
+  {
+   "slug": "email-delivery",
+   "name": "Email Delivery & SMTP",
+   "topics": [
+    {
+     "slug": "status-at-a-glance",
+     "id": "email-status",
+     "title": "Status at a glance",
+     "text": "How many accounts are enabled, whether the Primary connects, the last delivery and failure, and whether failover is protecting you."
+    },
+    {
+     "slug": "add-account",
+     "id": "email-add-account",
+     "title": "Add account",
+     "text": "Add an SMTP account: host, port, security, login, sender address and name. The password is stored encrypted and never shown again."
+    },
+    {
+     "slug": "failover-needs-a-second-account",
+     "id": "email-failover-warning",
+     "title": "Failover needs a second account",
+     "text": "Appears while only one account is enabled, because nothing can take over when it is down."
+    },
+    {
+     "slug": "your-accounts",
+     "id": "email-account-list",
+     "title": "Your accounts",
+     "text": "Each account with its priority, whether it is on, its health, and when it was last tested, last delivered and last failed."
+    },
+    {
+     "slug": "test-and-manage-an-account",
+     "id": "email-account-actions",
+     "title": "Test and manage an account",
+     "text": "Test connection checks the login. The menu holds Edit, Send test email, Enable or Disable, Move up or down, and Delete."
+    },
+    {
+     "slug": "how-sending-works",
+     "id": "email-howto",
+     "title": "How sending works",
+     "text": "Open it for the rules: accounts are tried in order, a refused recipient is never retried elsewhere, and a message whose delivery is uncertain is never sent twice."
+    },
+    {
+     "slug": "support-team-sender",
+     "id": "email-sender-toggle",
+     "title": "Support team sender",
+     "text": "The From address customers see on support email. Open it to change the address, display name and Reply-To, send a test as the Support team, or remove the saved sender."
+    },
+    {
+     "slug": "send-a-test-email",
+     "id": "email-test",
+     "title": "Send a test email",
+     "text": "Sends one email through what outgoing email uses right now - the accounts in order, with failover."
+    },
+    {
+     "slug": "failover-policy",
+     "id": "email-policy",
+     "title": "Failover policy",
+     "text": "A failure moves to the next account only when the message certainly was not accepted. When acceptance is uncertain the email is recorded as uncertain and never sent again."
+    },
+    {
+     "slug": "timeouts-health-and-cooldown",
+     "id": "email-policy-grid",
+     "title": "Timeouts, health and cooldown",
+     "text": "Connection and send timeouts, the time budget per email, how many failures make an account unhealthy, its cooldown, and how often accounts are checked (no email is sent)."
+    },
+    {
+     "slug": "server-environment-as-a-last-resort",
+     "id": "email-policy-env",
+     "title": "Server environment as a last resort",
+     "text": "After every account failed, try the server’s own SMTP settings once. Off by default."
+    },
+    {
+     "slug": "save-policy",
+     "id": "email-policy-save",
+     "title": "Save policy",
+     "text": "Saves the policy. Changing it needs the Manage SMTP failover permission; without it the page is view-only."
+    },
+    {
+     "slug": "emails-delivered-failed-uncertain",
+     "id": "email-delivery-kpis",
+     "title": "Emails, delivered, failed, uncertain",
+     "text": "Counts for the period. Delivered means accepted by an SMTP server - not proof of inbox delivery. Uncertain emails are never resent."
+    },
+    {
+     "slug": "attempts-per-account",
+     "id": "email-delivery-accounts",
+     "title": "Attempts per account",
+     "text": "How often each account was tried, accepted or failed, and how often a delivery failed over from it."
+    },
+    {
+     "slug": "configuration-history",
+     "id": "email-config-history",
+     "title": "Configuration history",
+     "text": "The latest 100 changes, tests and failover events. Similar system events in a short time are counted on one line. Passwords are never shown."
+    },
+    {
+     "slug": "the-events",
+     "id": "email-config-list",
+     "title": "The events",
+     "text": "Each line shows when it happened, what it was and who did it - or System for automatic events."
+    }
+   ],
+   "minor": [
+    {
+     "title": "SMTP accounts",
+     "text": "Up to four accounts, used in order. If one fails, the next takes over."
+    },
+    {
+     "title": "Sending order",
+     "text": "The four slots in the order emails try them. Empty slots can be filled with Add."
+    },
+    {
+     "title": "Fail over to the next account",
+     "text": "Off means only the highest-priority enabled account is used."
+    },
+    {
+     "title": "Delivery monitoring",
+     "text": "Totals for the period you pick, and the accounts they went through."
+    },
+    {
+     "title": "Period",
+     "text": "Choose how far back the totals look."
+    }
+   ]
+  },
+  {
+   "slug": "clients",
+   "name": "Clients",
+   "topics": [
+    {
+     "slug": "clients",
+     "id": "page-title",
+     "title": "Clients",
+     "text": "Client organizations with their applications, support plans, tickets and activity."
+    },
+    {
+     "slug": "new-client",
+     "id": "page-actions",
+     "title": "New client",
+     "text": "Create a client, then link the applications it owns so tickets and chats are grouped under it."
+    },
+    {
+     "slug": "edit-client",
+     "id": "client-edit",
+     "title": "Edit client",
+     "text": "Change the client's name, plan, hours, escalation and instructions where you may."
+    },
+    {
+     "slug": "headline-numbers",
+     "id": "client-kpis",
+     "title": "Headline numbers",
+     "text": "Applications, open, resolved and total tickets, requests and chats - each counted through your own access."
+    },
+    {
+     "slug": "client-sections",
+     "id": "client-tabs",
+     "title": "Client sections",
+     "text": "Overview, Support & SLA, Tickets, Requests, Chats, History and Activity - the ones you may open. Open another section and take the tour again to hear about it."
+    },
+    {
+     "slug": "profile",
+     "id": "client-profile-card",
+     "title": "Profile",
+     "text": "Client code, legal name, industry, website, time zone, dedicated team and when the client was created."
+    },
+    {
+     "slug": "contacts",
+     "id": "client-contacts-card",
+     "title": "Contacts",
+     "text": "The people at the client. Add, edit or deactivate a contact, and show the inactive ones, where you may."
+    },
+    {
+     "slug": "documents",
+     "id": "client-documents-card",
+     "title": "Documents",
+     "text": "Agreements and other documents, with their kind, dates and whether the client can see them. Add, edit or remove one where you may."
+    },
+    {
+     "slug": "support-plan",
+     "id": "client-support-plan",
+     "title": "Support plan",
+     "text": "The plan and what it entitles the client to - monthly ticket limits and channels are enforced for customers, the rest is recorded for reference."
+    },
+    {
+     "slug": "escalation-rules",
+     "id": "client-escalation-rules",
+     "title": "Escalation rules",
+     "text": "Who is notified at what share of the resolution target. With none, the SLA policy's default ladder applies."
+    },
+    {
+     "slug": "custom-instructions",
+     "id": "client-instructions",
+     "title": "Custom instructions",
+     "text": "Special handling notes agents should read before working on this client's tickets."
+    },
+    {
+     "slug": "effective-sla",
+     "id": "client-effective-sla",
+     "title": "Effective SLA",
+     "text": "The response and resolution targets that actually apply to this client, by priority, with the calendar and escalation steps and any application-specific policies."
+    },
+    {
+     "slug": "full-history",
+     "id": "client-history-card",
+     "title": "Full history",
+     "text": "Tickets, chats and other records of this client together, newest first. Load older entries at the bottom."
+    },
+    {
+     "slug": "search-and-filters",
+     "id": "client-history-filters",
+     "title": "Search and filters",
+     "text": "Search by number, title or words, and narrow the list with Filters. Applied filters show as chips; Clear filters removes them all."
+    },
+    {
+     "slug": "tickets",
+     "id": "client-tickets-panel",
+     "title": "Tickets",
+     "text": "Each row is a ticket of this client: number, title, status, priority and application. Click a row to open it; View all in Tickets opens the same list in Tickets."
+    },
+    {
+     "slug": "requests",
+     "id": "client-requests-panel",
+     "title": "Requests",
+     "text": "Each row is something this client asked for: its number, title, application and where it stands. Click a row to open it."
+    },
+    {
+     "slug": "chats-and-communication",
+     "id": "client-chats-panel",
+     "title": "Chats & communication",
+     "text": "Each row is a chat of this client: who it was with, the application, its state and when it started. Click a row to read the conversation."
+    }
+   ],
+   "minor": [
+    {
+     "title": "Your organizations",
+     "text": "Your account belongs to more than one organization: choose which one to view."
+    },
+    {
+     "title": "All organizations",
+     "text": "Go back to the list of your organizations."
+    },
+    {
+     "title": "The client",
+     "text": "Code, support plan and active state, then the name and legal name."
+    },
+    {
+     "title": "Applications",
+     "text": "The applications this client owns. Manage applications changes which are linked."
+    },
+    {
+     "title": "Business hours",
+     "text": "The client's time zone and weekly opening hours; SLA clocks count inside them."
+    },
+    {
+     "title": "Activity",
+     "text": "Tickets raised and moved, chats and documents of this client, newest first. Load older shows more."
+    }
+   ]
+  },
+  {
+   "slug": "knowledge-base",
+   "name": "Knowledge Base",
+   "topics": [
+    {
+     "slug": "new-article",
+     "id": "kb-new",
+     "title": "New article",
+     "text": "Write an article; save a draft at any time and submit it for review when it is ready."
+    },
+    {
+     "slug": "import-a-document",
+     "id": "kb-import",
+     "title": "Import a document",
+     "text": "Turn a Word, PDF, Markdown or text file into a draft article; the original file is kept with it."
+    },
+    {
+     "slug": "knowledge-center-tabs",
+     "id": "knowledge-center-tabs",
+     "title": "Knowledge Center tabs",
+     "text": "Articles, FAQ (kept by the Development Team), Common Issues & RCA (kept by the Support Team) and Release Notes - what shipped, newest first."
+    },
+    {
+     "slug": "who-keeps-this-section",
+     "id": "kb-section-owner",
+     "title": "Who keeps this section",
+     "text": "Everyone can read and search it; only the owning team and administrators add or change its articles."
+    },
+    {
+     "slug": "article-types",
+     "id": "kb-types",
+     "title": "Article types",
+     "text": "Switch between guides, FAQs, release notes and the other kinds of article (and your own categories) - each tab shows its count."
+    },
+    {
+     "slug": "the-article",
+     "id": "kb-article-head",
+     "title": "The article",
+     "text": "Its type, status and visibility, title, number, application, author, when it was published and how many times it was viewed - then the summary and tags."
+    },
+    {
+     "slug": "article-actions",
+     "id": "kb-actions",
+     "title": "Article actions",
+     "text": "Edit a draft, submit it for review, publish or send it back, archive it, or start a new version - only what you may do right now is shown."
+    },
+    {
+     "slug": "article-body",
+     "id": "kb-article-body",
+     "title": "Article body",
+     "text": "The article itself. A root-cause analysis shows its structured sections below the text."
+    },
+    {
+     "slug": "root-cause-analysis-article-view",
+     "id": "kb-rca",
+     "title": "Root cause analysis (article view)",
+     "text": "Root cause, impact, resolution and prevention, with the tickets it was written for."
+    },
+    {
+     "slug": "title",
+     "id": "kb-editor-title",
+     "title": "Title",
+     "text": "A clear title is what people search for and see in the list. Below it come the article type, application, module and category that decide where it is found."
+    },
+    {
+     "slug": "type-and-application",
+     "id": "kb-editor-meta",
+     "title": "Type and application",
+     "text": "Pick the article type (or one of your categories) and the application - leave the application empty for an article that applies to all of them."
+    },
+    {
+     "slug": "who-can-read-it",
+     "id": "kb-editor-visibility",
+     "title": "Who can read it",
+     "text": "Staff only, or also the customers of the chosen application once it is published. Do not put internal details in a customer article."
+    },
+    {
+     "slug": "root-cause-analysis-fields-editor",
+     "id": "kb-rca-fields",
+     "title": "Root cause analysis fields (editor)",
+     "text": "An RCA needs a root cause, impact, resolution and prevention before it can be submitted."
+    },
+    {
+     "slug": "save-and-submit",
+     "id": "kb-editor-actions",
+     "title": "Save and submit",
+     "text": "Save draft keeps your work; Submit for review sends it to a reviewer and locks it while it is reviewed."
+    },
+    {
+     "slug": "publish-or-request-changes",
+     "id": "kb-review-actions",
+     "title": "Publish or request changes",
+     "text": "Publish makes it visible to its readers. Request changes sends it back to the author with your comment. You cannot review an article you wrote yourself."
+    },
+    {
+     "slug": "how-the-knowledge-base-is-doing",
+     "id": "kb-kpis",
+     "title": "How the knowledge base is doing",
+     "text": "Published articles, views, the helpful ratio, searches, searches with no result and how often a search led to an article."
+    },
+    {
+     "slug": "deflection-signal",
+     "id": "kb-analytics-deflection",
+     "title": "Deflection signal",
+     "text": "How often the suggestions shown while someone writes a ticket were opened, and found helpful afterwards."
+    },
+    {
+     "slug": "rankings-and-breakdowns",
+     "id": "kb-analytics-grid",
+     "title": "Rankings and breakdowns",
+     "text": "Most viewed, top searches, the articles that need attention, the helpful ratio per article and the article counts by status and type."
+    }
+   ],
+   "minor": [
+    {
+     "title": "Categories",
+     "text": "Add, rename or remove your own category tabs."
+    },
+    {
+     "title": "Analytics",
+     "text": "Views, helpful votes and searches, including the searches that found nothing."
+    },
+    {
+     "title": "Review queue",
+     "text": "Articles waiting for approval - the count shows how many."
+    },
+    {
+     "title": "Search",
+     "text": "Type a title, a KB number or a tag to find articles."
+    },
+    {
+     "title": "Application",
+     "text": "Show only the articles for one application."
+    },
+    {
+     "title": "Filters",
+     "text": "Narrow the list by type, status, visibility, author, tags and more. Your filters stay in the address, so you can share the link."
+    },
+    {
+     "title": "Sort",
+     "text": "Order the list by newest, most viewed or most helpful."
+    },
+    {
+     "title": "Only mine",
+     "text": "Show only the articles you wrote."
+    },
+    {
+     "title": "Applied filters",
+     "text": "Each filter you applied is a chip; remove one, or Clear all."
+    },
+    {
+     "title": "The list",
+     "text": "How many articles match, and the headings of what each row shows - visibility, views and when it was updated."
+    },
+    {
+     "title": "Articles",
+     "text": "Open an article to read it. The row menu edits or deletes where you may."
+    },
+    {
+     "title": "Pages",
+     "text": "Move between pages of articles."
+    },
+    {
+     "title": "Files",
+     "text": "Screenshots and documents attached to the article."
+    },
+    {
+     "title": "Was it helpful?",
+     "text": "Your vote tells the authors which articles need work."
+    },
+    {
+     "title": "Details",
+     "text": "Author, version, views, helpful votes and when it was last updated."
+    },
+    {
+     "title": "Linked records",
+     "text": "The tickets and applications this article is linked to."
+    },
+    {
+     "title": "Version history",
+     "text": "Read, compare or restore any earlier version."
+    },
+    {
+     "title": "Reader feedback",
+     "text": "What readers said when they voted, for the author and reviewers."
+    },
+    {
+     "title": "Tags",
+     "text": "Up to 20 tags that help people find the article."
+    },
+    {
+     "title": "Body",
+     "text": "Write in markdown; Preview shows exactly what readers will see."
+    },
+    {
+     "title": "Files",
+     "text": "Attach screenshots and documents once the draft is saved."
+    },
+    {
+     "title": "Waiting articles",
+     "text": "Each card is an article waiting for approval. Open one to read it first."
+    },
+    {
+     "title": "Date range",
+     "text": "Choose the period the figures cover - the last 7, 30 or 90 days, or a range of your own."
+    },
+    {
+     "title": "Searches with no result",
+     "text": "What people looked for and found nothing - the articles worth writing next."
+    },
+    {
+     "title": "Needs attention",
+     "text": "Articles that readers rated not helpful - the ones to rewrite."
+    },
+    {
+     "title": "Articles by status",
+     "text": "How many articles are drafts, in review, published or archived."
+    }
+   ]
+  },
+  {
+   "slug": "release-notes",
+   "name": "Release Notes",
+   "topics": [
+    {
+     "slug": "new-release-note",
+     "id": "rn-new",
+     "title": "New release note",
+     "text": "Describe a release: its version, what shipped and who should read it. Save a draft first."
+    },
+    {
+     "slug": "status-and-filters",
+     "id": "rn-filters",
+     "title": "Status and filters",
+     "text": "Staff can show only published releases, drafts or archived ones, and open Filters to narrow by application, audience or date."
+    },
+    {
+     "slug": "releases",
+     "id": "rn-list",
+     "title": "Releases",
+     "text": "Grouped by month. New ones are marked until you open them; the sidebar badge counts them."
+    },
+    {
+     "slug": "a-release",
+     "id": "rn-card",
+     "title": "A release",
+     "text": "The version, title and summary of a release. Open it for the full list of changes."
+    },
+    {
+     "slug": "the-release",
+     "id": "rn-detail-head",
+     "title": "The release",
+     "text": "Its version, status and audience, the title, application, when it was released and by whom - then the summary."
+    },
+    {
+     "slug": "release-actions",
+     "id": "rn-actions",
+     "title": "Release actions",
+     "text": "Edit a draft, publish it to its audience, archive or unarchive it, or create a new version of a published release."
+    },
+    {
+     "slug": "changes-in-this-release-release-view",
+     "id": "rn-detail-entries",
+     "title": "Changes in this release (release view)",
+     "text": "Every feature, improvement, bug fix and known limitation, with links to the ticket or article behind it."
+    },
+    {
+     "slug": "version-and-application",
+     "id": "rn-editor-grid",
+     "title": "Version and application",
+     "text": "A version can be published once per application. Leave the application empty for a release that covers all of them."
+    },
+    {
+     "slug": "changes-in-this-release-editor",
+     "id": "rn-entries",
+     "title": "Changes in this release (editor)",
+     "text": "List each feature, improvement, bug fix and known limitation, and link the ticket or article behind it."
+    },
+    {
+     "slug": "save-and-publish",
+     "id": "rn-editor-actions",
+     "title": "Save and publish",
+     "text": "Save draft keeps your work. Publish notifies the audience and locks the release - after that it can only be archived."
+    }
+   ],
+   "minor": [
+    {
+     "title": "Filters",
+     "text": "Narrow the releases by application, audience, date and more. Applied filters show as chips."
+    },
+    {
+     "title": "Pages",
+     "text": "Move between pages of releases."
+    },
+    {
+     "title": "Version history",
+     "text": "The release this one replaced, or the newer release that superseded it."
+    },
+    {
+     "title": "The release",
+     "text": "Version, application, title, summary and audience."
+    },
+    {
+     "title": "Audience",
+     "text": "Internal (staff only), every client, or selected clients only."
+    },
+    {
+     "title": "Client organizations",
+     "text": "For a selected-clients release, tick the organizations that can read it."
+    }
+   ]
+  },
+  {
+   "slug": "claude-plugin-guide",
+   "name": "Claude Plugin Integration Guide",
+   "topics": [
+    {
+     "slug": "integrate-with-the-claude-plugin",
+     "id": "guide-plugin-card",
+     "title": "Integrate with the Claude plugin",
+     "text": "How a developer connects an application to Servexa with the Servexa Claude plugin, against the active version. The plugin reads the live contract - nothing is downloaded or replaced by hand."
+    },
+    {
+     "slug": "one-time-setup",
+     "id": "guide-plugin-setup",
+     "title": "One-time setup",
+     "text": "Install the plugin once per machine, then connect it to your application and build the integration. Copy a command with its button."
+    },
+    {
+     "slug": "regular-use",
+     "id": "guide-plugin-use",
+     "title": "Regular use",
+     "text": "Check whether your repository is current, and apply the changes on a branch when a new version is released."
+    },
+    {
+     "slug": "good-to-know",
+     "id": "guide-plugin-notes",
+     "title": "Good to know",
+     "text": "Commit the two .servexa files the plugin writes, and never paste the guide token into a chat - it only reads documentation."
+    },
+    {
+     "slug": "waiting-for-activation",
+     "id": "guide-candidate",
+     "title": "Waiting for activation",
+     "text": "A newly recorded version that has not passed its activation checks yet. It is not served to connected applications until it is activated."
+    },
+    {
+     "slug": "download-latest-md",
+     "id": "guide-latest-download",
+     "title": "Download Latest MD",
+     "text": "Download exactly the active version as a Markdown file - where your role may download it."
+    },
+    {
+     "slug": "facts",
+     "id": "guide-latest-facts",
+     "title": "Facts",
+     "text": "Version, status, when it was recorded and activated, its size and its SHA-256 checksum."
+    },
+    {
+     "slug": "release-notes-and-technical-details",
+     "id": "guide-latest-more",
+     "title": "Release notes and technical details",
+     "text": "Open the release notes of this version, and the internal revision and build behind it."
+    },
+    {
+     "slug": "versions",
+     "id": "guide-versions-grid",
+     "title": "Versions",
+     "text": "One row per version: its state, when it was published and became active, and a one-line summary of the changes."
+    },
+    {
+     "slug": "activation",
+     "id": "guide-col-activation",
+     "title": "Activation",
+     "text": "For candidates, how many checks passed. Administrators can run the checks now, reject a candidate or roll back to an earlier version."
+    },
+    {
+     "slug": "view-download-compare",
+     "id": "guide-col-actions",
+     "title": "View, Download, Compare",
+     "text": "View opens a version's details and activation checks, Download saves its text, and Compare opens it against the active (or previous) version."
+    },
+    {
+     "slug": "from-and-to",
+     "id": "guide-compare-pickers",
+     "title": "From and To",
+     "text": "Choose the two versions to compare. By default it is the previous version against the active one."
+    },
+    {
+     "slug": "summary",
+     "id": "guide-compare-summary",
+     "title": "Summary",
+     "text": "How many lines changed in how many sections, the warnings, the affected integration areas and what developers may need to change."
+    },
+    {
+     "slug": "affected-areas-and-guidance",
+     "id": "guide-compare-areas",
+     "title": "Affected areas and guidance",
+     "text": "Derived from the guide's changes only: Servexa cannot see your application's code, so it cannot say whether a change is needed there."
+    },
+    {
+     "slug": "the-changed-lines",
+     "id": "guide-diff-hunk",
+     "title": "The changed lines",
+     "text": "Each block is a change: removed lines on the left, added lines on the right. Shown to people who may download the guide."
+    },
+    {
+     "slug": "version-numbers-and-changelog",
+     "id": "guide-compare-bookkeeping",
+     "title": "Version numbers and changelog",
+     "text": "The version line and changelog entry change with every release, so they are folded here and not counted as an integration change."
+    },
+    {
+     "slug": "this-application-and-this-version",
+     "id": "guide-review-head",
+     "title": "This application and this version",
+     "text": "What changed since the last version marked integrated for the application, the affected integration areas and what to do about them."
+    },
+    {
+     "slug": "brief-and-download",
+     "id": "guide-review-actions",
+     "title": "Brief and download",
+     "text": "Copy the brief, download it as Markdown, or download the version - give them to the application's developers or their coding agent."
+    },
+    {
+     "slug": "this-application-in-servexa",
+     "id": "guide-review-config",
+     "title": "This application in Servexa",
+     "text": "Its integration status, whether a webhook, public issue code and guide token are set, and the last version marked integrated."
+    },
+    {
+     "slug": "status-and-notes",
+     "id": "guide-review-status",
+     "title": "Status and notes",
+     "text": "Record where the application stands - from not started to integrated - with notes. Save it for this version. Marking it integrated records what a person confirmed; Servexa does not verify it."
+    },
+    {
+     "slug": "check-your-own-files",
+     "id": "guide-review-files",
+     "title": "Check your own files",
+     "text": "Choose or paste project files to find lines that mention the contract terms that changed. Searched in your browser only - nothing is uploaded."
+    },
+    {
+     "slug": "checklist",
+     "id": "guide-review-checklist",
+     "title": "Checklist",
+     "text": "One item per change, with what to accept it against. Tick items as they are done; breaking changes are marked."
+    }
+   ],
+   "minor": [
+    {
+     "title": "Latest active MD",
+     "text": "The version connected applications receive now, with its status."
+    },
+    {
+     "title": "Rejected texts",
+     "text": "Texts that were refused are hidden by default; show them to see why."
+    },
+    {
+     "title": "Layout",
+     "text": "Show the differences side by side, or as one unified column."
+    },
+    {
+     "title": "Application",
+     "text": "Pick the application to review. Its current review status is shown beside its name."
+    },
+    {
+     "title": "Testing recommendations",
+     "text": "What to test once the changes are made."
+    },
+    {
+     "title": "Earlier versions",
+     "text": "The review of each earlier version of this application, kept read-only."
+    }
+   ]
+  },
+  {
+   "slug": "sales-booking",
+   "name": "Sales Booking",
+   "topics": [
+    {
+     "slug": "google-meet-is-not-connected",
+     "id": "sales-google-notice",
+     "title": "Google Meet is not connected",
+     "text": "Bookings still work, but no Meet links are created and Meet now is off. Connect opens the Google Meet tab."
+    },
+    {
+     "slug": "at-a-glance",
+     "id": "sales-stats",
+     "title": "At a glance",
+     "text": "Calls today and this week, Meet-now calls and no-shows of the last 30 days. Click a tile to filter the list to it."
+    },
+    {
+     "slug": "availability",
+     "id": "sales-availability-card",
+     "title": "Availability",
+     "text": "Everything that decides which times visitors can pick. A warning appears if upcoming bookings fall outside new hours - they are kept."
+    },
+    {
+     "slug": "working-hours",
+     "id": "sales-hours",
+     "title": "Working hours",
+     "text": "Tick the days you take calls and set the hours for each. Copy Monday applies the same hours to the other days."
+    },
+    {
+     "slug": "call-lengths",
+     "id": "sales-lengths",
+     "title": "Call lengths",
+     "text": "The call lengths visitors can choose, the default length and how far apart start times are, plus the notice, window and capacity limits."
+    },
+    {
+     "slug": "days-off",
+     "id": "sales-days-off",
+     "title": "Days off",
+     "text": "Holidays and other days when nobody can book. Add a day or a range; upcoming and past ones are listed."
+    },
+    {
+     "slug": "sending",
+     "id": "sales-sending",
+     "title": "Sending",
+     "text": "The sender name that signs visitor emails and the reply-to address shown in them. Emails go through the application's own mail settings."
+    },
+    {
+     "slug": "sales-team-recipients",
+     "id": "sales-recipients",
+     "title": "Sales team recipients",
+     "text": "Who is emailed when a call is booked. Add a recipient, edit one, or remove one. Add at least one so new bookings reach someone."
+    },
+    {
+     "slug": "email-templates",
+     "id": "sales-templates",
+     "title": "Email templates",
+     "text": "The emails visitors and the sales team receive. Edit the subject and body of each, preview it, reset it to the default, and switch optional ones on or off."
+    },
+    {
+     "slug": "connection",
+     "id": "sales-google-status",
+     "title": "Connection",
+     "text": "Whether a Google account is connected and which calendar holds the calls. Test connection checks it; Disconnect removes it."
+    },
+    {
+     "slug": "set-up",
+     "id": "sales-google-setup",
+     "title": "Set up",
+     "text": "Create an OAuth client in Google Cloud, add the redirect address shown, paste the client ID and secret here, save, then connect the Google account."
+    }
+   ],
+   "minor": [
+    {
+     "title": "New booking",
+     "text": "Book a call for someone yourself, for example after a phone call."
+    },
+    {
+     "title": "Business time zone",
+     "text": "The zone working hours and days off are read in."
+    },
+    {
+     "title": "Page text",
+     "text": "The title, team name and description shown on the public booking page."
+    },
+    {
+     "title": "Save changes",
+     "text": "Saves everything on this tab. The next three free times shown above it are a preview of the result."
+    },
+    {
+     "title": "Send test email",
+     "text": "Send a sample email to an address of your own to see how it looks."
+    }
+   ]
+  }
+ ],
+ "topics": []
+}

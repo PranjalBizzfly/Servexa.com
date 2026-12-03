@@ -1,0 +1,1402 @@
+{
+ "about/our-story": {
+  "intro": "A company story explains where an organisation came from and how its direction took shape, which helps readers judge continuity and intent.",
+  "topics": [
+   "A company history sets out the order of events behind an organisation, such as its formation, shifts in focus and structural changes. Buyers read it to understand how settled the business is and whether its experience relates to the problem they need solved.",
+   "A founding journey describes the problem that prompted someone to start the organisation and the early choices that followed. A useful account stays concrete, naming the need being addressed and what was learned, so readers can compare that original purpose with the present direction.",
+   "Milestones mark points where something measurably changed, while challenges show how an organisation responded under pressure. Look for milestones that can be checked independently. A story containing only successes tells a reader less than one that explains difficulties and what was adjusted afterwards.",
+   "Organisational development covers how structure, responsibilities and ways of working changed over time. This matters to a prospective customer because it hints at how decisions get made, how knowledge is retained and whether processes depend on a few particular individuals."
+  ],
+  "sections": [
+   {
+    "h2": "Why background matters to a buyer",
+    "body": [
+     "A supplier relationship often lasts longer than the first purchase decision. Knowing how an organisation formed and changed gives context for judging whether its priorities are likely to stay compatible with yours.",
+     "It also helps to notice what the account leaves out. A change of direction, merger or renaming may affect existing customers, so it is reasonable to ask how such moments were communicated and what stayed consistent for the people relying on the work."
+    ]
+   },
+   {
+    "h2": "Reading a company story critically",
+    "body": [
+     "Separate verifiable events from interpretation. Dates, registrations and named changes can be checked, whereas words about passion or vision cannot. Where information is missing, ask for it directly and request evidence that relates to the work you care about, such as how a past problem was handled and what changed as a result.",
+     "Relate each point to your own decision. An early technical background may matter for a complex deployment, while experience of steady maintenance may matter more for a long engagement. Note which questions remain open and revisit them before signing anything significant."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is a long history a sign of quality?",
+    "a": "Not by itself. Age can indicate staying power, but current capability, references and the fit with your requirements say more about likely results."
+   },
+   {
+    "q": "What can be asked when little history is published?",
+    "a": "Ask who is responsible for the work, how continuity is maintained and which claims can be confirmed through independent records."
+   }
+  ]
+ },
+ "about/mission-vision": {
+  "intro": "Mission and vision statements describe what an organisation aims to do now and what it hopes to bring about later.",
+  "topics": [
+   "A mission states the present purpose of an organisation: whom it intends to serve, with what and why. A clear mission is specific enough to rule some activities out. Readers can test it by asking whether daily decisions could plausibly be guided by it.",
+   "A vision describes a future condition the organisation wants to help create. It is aspirational by nature, so it should not be read as a commitment. Its value lies in showing direction, which a buyer can compare with where their own operation is heading.",
+   "Long-term objectives turn broad aims into outcomes that can be reviewed. Good objectives indicate what would count as progress and how it might be observed. Without that, a reader has no practical way to distinguish steady advancement from restated ambition over the years.",
+   "Guiding principles are the rules of thumb used when choices conflict, for example between speed and care. They are most informative when they describe a trade-off. A principle that nobody could reasonably disagree with rarely helps anyone predict behaviour. Ask for one example."
+  ],
+  "sections": [
+   {
+    "h2": "How these statements help evaluation",
+    "body": [
+     "Mission and vision offer a quick check on alignment. If a supplier's stated purpose centres on needs unlike yours, later product or service decisions may drift away from what you depend on.",
+     "The statements can also guide conversations inside a buying team. Writing down your own organisation's aims beside the supplier's makes agreement and tension easier to see, and shows which points deserve a direct question before either side invests further time."
+    ]
+   },
+   {
+    "h2": "Looking beyond the wording",
+    "body": [
+     "Ask for an example of a decision that the mission influenced, including something declined because it did not fit. Practical illustrations reveal more than polished phrasing. It is also reasonable to ask how often objectives are reviewed, who owns that review and what happens when circumstances make an objective unrealistic.",
+     "Consistency is another useful signal. Compare the wording with how offerings are described, how limitations are explained and how questions are answered. Large gaps do not prove bad faith, but they suggest the statement may not be steering everyday choices."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What separates a mission from a vision?",
+    "a": "A mission concerns current purpose and activity. A vision concerns a desired future that the activity is meant to contribute toward."
+   },
+   {
+    "q": "Should a buyer rely on a vision statement?",
+    "a": "Treat it as context only. Obligations come from written agreements and agreed scope, not from aspirations."
+   }
+  ]
+ },
+ "about/values": {
+  "intro": "Values are the stated standards that an organisation expects to shape conduct, particularly when a situation is not covered by a rule.",
+  "topics": [
+   "Core values name the few qualities an organisation considers essential, such as honesty or care for detail. A short list tends to be more usable than a long one. Their meaning becomes clear only when each is linked to observable behaviour that people can recognise.",
+   "Professional principles describe how work should be carried out: communicating clearly, admitting uncertainty, following through and handing over properly. For a customer, these shape the everyday experience of a relationship, including how bad news is delivered and how mistakes get corrected.",
+   "Ethical standards set boundaries on acceptable conduct, covering matters such as conflicts of interest, gifts, truthful claims and respect for confidential information. Readers can ask whether these standards are written down, whether people are trained on them and how a concern can be raised.",
+   "Organisational culture is the pattern of habits that actually operates, which may differ from published statements. It shows in how meetings run, who can disagree and what gets rewarded. Outsiders usually learn about it through direct conversation and the consistency of dealings."
+  ],
+  "sections": [
+   {
+    "h2": "Why values are relevant to a relationship",
+    "body": [
+     "Contracts cannot anticipate every event. When something unexpected happens, shared expectations about candour and responsibility influence how quickly a problem is acknowledged and how fairly it is resolved.",
+     "This is most visible when interests diverge, for instance when fixing an error is costly. A buyer cannot test every circumstance in advance, so understanding the intended standard gives something concrete to refer back to during a difficult discussion."
+    ]
+   },
+   {
+    "h2": "Testing whether values are real",
+    "body": [
+     "Ask for situations in which following a value cost time or money, and how the choice was made. Notice whether answers are specific. During early discussions, observe small signals as well, including whether limitations are stated openly and whether promised information arrives as described.",
+     "Choose two or three values that matter for your relationship and describe what acceptable behaviour would look like. Review that list after the first months of working together, and raise differences early while they are still small and easy to correct."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can values be verified?",
+    "a": "Not completely. References, written conduct standards and your own experience of early dealings provide partial but useful evidence."
+   },
+   {
+    "q": "Do published values create legal duties?",
+    "a": "Usually they are statements of intent. Anything you need to rely on should appear in a written agreement."
+   }
+  ]
+ },
+ "about/leadership": {
+  "intro": "Leadership information tells readers who directs an organisation and who is answerable for its decisions.",
+  "topics": [
+   "Founders and executives are the people who established an organisation or hold senior authority over it. They may be the same individuals or different ones. Knowing who holds authority helps a buyer or partner understand where significant decisions and commitments ultimately rest.",
+   "Professional biographies summarise relevant experience, education and previous responsibilities. The useful parts are those connected to the current role and open to confirmation. General praise adds little, whereas a plain description of past work lets readers judge whether the experience is applicable.",
+   "Roles clarify which areas each leader looks after, for instance product, operations, finance or customer relations. Clear allocation reduces confusion when an issue needs escalation. Ask how coverage works when a person is unavailable and how overlapping areas are coordinated in practice.",
+   "Leadership responsibilities include setting direction, allocating resources, managing risk and being accountable for conduct. Readers can consider whether accountability for areas important to them, such as data protection or service quality, has a clearly identified owner with authority to act."
+  ],
+  "sections": [
+   {
+    "h2": "Why leadership visibility matters",
+    "body": [
+     "Knowing who is responsible supports informed trust. It gives customers and partners a sense of how serious concerns might be escalated and whether specialist areas receive senior attention.",
+     "It can matter when evaluating continuity too. A change in ownership or senior responsibility may shift priorities, so customers with long dependencies benefit from knowing how such changes would be announced and who would take over existing commitments."
+    ]
+   },
+   {
+    "h2": "Questions worth asking",
+    "body": [
+     "Before a significant commitment, ask who approves changes affecting your service, how succession is handled and whether any single person is critical to continuity. Compare biographies with independent public records where possible. A thoughtful answer explains structure and backup arrangements rather than relying only on personal reputation.",
+     "Keep proportion in mind. A modest purchase rarely justifies extensive background research, whereas a system central to daily operations may. Focus on questions whose answers could change your decision, and record who provided each answer and when it was given."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is it a concern if few leaders are listed?",
+    "a": "It depends on the size and nature of the organisation. Ask directly who is accountable for the matters that affect you."
+   },
+   {
+    "q": "How can a biography be checked?",
+    "a": "Look for public company records, professional profiles and published work, and request references when the stakes justify it."
+   }
+  ]
+ },
+ "about/team": {
+  "intro": "Team information explains how people are organised and what skills are available to do the work.",
+  "topics": [
+   "Departments and teams group related responsibilities, such as engineering, support, sales or finance. The arrangement shows how work is divided and where handovers occur. Handovers deserve attention, because requests that cross several groups can stall when ownership is not defined clearly.",
+   "Team profiles describe what a group does and the experience it brings together. A helpful profile focuses on responsibilities and ways of reaching the right people. Publishing personal details requires care, so a role-based description can be an entirely reasonable choice.",
+   "Professional roles define what each position is expected to handle and decide. For someone depending on a supplier, it helps to know who answers technical questions, who manages commercial matters and who can approve exceptions when ordinary procedure does not fit.",
+   "Organisational capabilities are the things a group can reliably accomplish through people, processes and tools together. Evidence might include documented methods, relevant examples and a clear account of limits. Headcount alone does not show whether the necessary skills are available when required."
+  ],
+  "sections": [
+   {
+    "h2": "What team structure means for customers",
+    "body": [
+     "Structure affects continuity and speed of communication. A defined owner, a documented handover and shared records can matter more to a customer than the number of people involved.",
+     "It also shapes how well knowledge survives change. Where notes, histories and procedures are shared, a new person can continue a task without asking the customer to explain everything again, which saves effort and reduces the chance of missed details."
+    ]
+   },
+   {
+    "h2": "Assessing capability",
+    "body": [
+     "Describe a realistic scenario from your own operation and ask who would handle each step. Check how knowledge is shared, how absence is covered and whether any work is passed to outside providers. Specific answers help you judge dependence on individuals and identify gaps early.",
+     "Capability should be judged against the work you actually need. List the skills involved, mark which are essential and ask how each is covered. Revisit the assessment if your requirements grow, since a good fit at the start may not remain one."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Should every team member be named publicly?",
+    "a": "No. Privacy and safety can justify describing roles without personal details, provided responsibility remains clear."
+   },
+   {
+    "q": "What indicates a capable team?",
+    "a": "Consistent processes, honest statements of limitations and the ability to explain how work gets done are practical signs."
+   }
+  ]
+ },
+ "about/locations": {
+  "intro": "Location information tells visitors where an organisation operates from and how a physical presence may affect working with it.",
+  "topics": [
+   "An office may serve as a registered address, a workplace, a visitor site or a mix of these. The distinction matters. Before travelling or sending documents, confirm what a listed address is actually used for and whether visits require an appointment.",
+   "Regional operations describe the areas where work is carried out or customers are served. These can influence language, working hours, time zone overlap and applicable obligations. A buyer with several sites should ask how each region would be covered in practice.",
+   "Addresses and maps help people verify identity and plan travel. Check that an address matches official records and contractual documents. A map pin alone is not proof of occupancy, and accessibility details can be important for visitors with particular needs.",
+   "Location contact details connect a request to the right place. Useful listings explain the purpose of each contact route and expected working hours where published. Sensitive information should only be sent after confirming that the contact point is genuine and appropriate."
+  ],
+  "sections": [
+   {
+    "h2": "Why geography can matter for software",
+    "body": [
+     "Cloud services can be used from many places, yet location still affects contracting entity, data handling questions, support overlap and dispute arrangements. These points are worth clarifying before signing.",
+     "Location can also influence holidays and availability. A team spread across several time zones may offer longer overlap, but only if handovers are organised, so ask how an open request moves from one place to another during a working day."
+    ]
+   },
+   {
+    "h2": "Practical checks",
+    "body": [
+     "Ask which legal entity would appear on your agreement, where relevant data would be stored or accessed and which working hours apply to your team. If an in-person meeting is important, confirm the venue in advance through a verified contact route and avoid relying on old directory listings.",
+     "Keep location records in your supplier file and review them when contracts renew. An office move, a new contracting entity or a change in where data is handled can affect your obligations, and written notice of such changes is worth requesting."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does a supplier need a nearby office?",
+    "a": "Not necessarily. Remote working can suit many needs if communication, time zones and responsibilities are agreed."
+   },
+   {
+    "q": "How can an address be confirmed?",
+    "a": "Compare it with official business registers, contracts and invoices, and raise any differences before proceeding."
+   }
+  ]
+ },
+ "about/awards": {
+  "intro": "Awards and certifications are forms of outside recognition, and their weight depends on who granted them and on what basis.",
+  "topics": [
+   "A verified award can be traced to the organisation that granted it, with a stated category and year. Check the original source. Also consider how entrants were judged, since recognition based on independent assessment differs from recognition obtained mainly through paid entry.",
+   "Certifications indicate that an assessor found something met defined requirements. They apply to a particular scope, which might be one site, process or service, and usually expire. Ask for the certificate, the issuing body, the scope statement and the current validity.",
+   "Achievements are accomplishments an organisation reports about itself, such as completing a significant project. They can be informative but differ from third-party recognition. Look for enough detail to understand what was done, who benefited and whether anyone independent can confirm it.",
+   "Professional recognition includes memberships, accreditations of individuals, invitations to contribute and peer acknowledgement. These vary widely in rigour. A membership may require only a fee, while an individual qualification may require examination, so the distinction is worth establishing. Confirm which applies."
+  ],
+  "sections": [
+   {
+    "h2": "What recognition can and cannot show",
+    "body": [
+     "Recognition may support confidence in a specific area. It does not demonstrate that a product suits your workflow or that service will meet expectations, which still require direct evaluation.",
+     "Consider relevance as well as prestige. Recognition for design says little about data handling, and a certification covering one process says little about another. Map each claim to a requirement you hold, and set aside those that do not connect to any."
+    ]
+   },
+   {
+    "h2": "Checking a claim",
+    "body": [
+     "Search the issuer's own register or announcement rather than relying on a badge image. Match the legal name, scope and dates. If a claim matters to a procurement decision, request written evidence and record when it was checked so it can be reviewed again at renewal.",
+     "Watch for wording that blurs distinctions, such as shortlisted presented like a winner, or a supplier's hosting credentials described as its own. Asking politely for the exact title, recipient and year usually resolves the ambiguity without any difficulty."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Are badges on a website enough?",
+    "a": "No. A badge is an image, so confirm the claim with the body that issued it."
+   },
+   {
+    "q": "Does lacking awards indicate a weak supplier?",
+    "a": "Not on its own. Many capable organisations do not enter award schemes, so assess requirements and evidence directly."
+   }
+  ]
+ },
+ "services": {
+  "intro": "Professional services are the human work that helps a customer plan, introduce and keep using a product or process.",
+  "topics": [
+   "Consulting helps clarify needs and options, while implementation puts an agreed approach into practice through setup, migration and training. Ask where advice ends and delivery begins, who performs each task and what your own staff must contribute for it to succeed.",
+   "Support services help users after introduction, for example by answering questions, investigating faults or advising on configuration. Terms differ considerably between providers. Establish what counts as a support request, how it is raised, how urgency is judged and when escalation happens.",
+   "Scope defines what work is included, what is excluded, which assumptions apply and how changes are handled. A written scope protects both sides. Acceptance criteria are particularly useful because they describe how everyone will recognise that a piece of work is complete.",
+   "Business value is the practical benefit expected from the work, such as less rework or clearer ownership. Define the current problem first and choose measures before starting. Without a baseline, later claims of improvement are difficult to assess fairly. Review those measures later."
+  ],
+  "sections": [
+   {
+    "h2": "Deciding whether outside help is needed",
+    "body": [
+     "Consider internal time, skills and the consequences of a poor setup. A simple deployment may need only documentation, while complex data or several teams may justify structured assistance.",
+     "The decision need not be all or nothing. Some teams ask for help only with planning or data migration and handle training themselves. Splitting work this way keeps knowledge in house while reducing risk at the points where mistakes are costliest."
+    ]
+   },
+   {
+    "h2": "Preparing a service request",
+    "body": [
+     "Write down goals, current tools, constraints, decision makers and the data involved. Ask for a plan with stages, dependencies and handover materials. Clarify how fees are calculated and approved before extra work begins, and agree who owns documents and configuration afterwards.",
+     "Agree how progress will be reviewed and what happens if a stage is late. Name one person on each side who can make decisions, because unclear authority often slows work more than technical difficulty does, especially when several teams are affected."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is implementation the same as support?",
+    "a": "No. Implementation introduces something, usually within a defined project, while support assists with ongoing use."
+   },
+   {
+    "q": "What reduces scope disputes?",
+    "a": "Written deliverables, stated exclusions, acceptance criteria and an agreed method for approving changes all help."
+   }
+  ]
+ },
+ "industries": {
+  "intro": "Industry-focused information looks at how the same operational need can differ between kinds of organisation.",
+  "topics": [
+   "Market segments group organisations by shared characteristics such as sector, size or customer type. Segmentation is a starting point rather than a verdict. Two businesses in one sector may work quite differently, so compare actual processes before assuming a segment description applies.",
+   "Industry challenges are pressures common within a field, for instance seasonal demand, sensitive records or strict traceability. Identify which ones truly affect your operation and how often. This helps separate essential requirements from general concerns repeated in sector marketing. Rank them by impact.",
+   "Relevant workflows are the sequences of tasks people follow to handle typical events. Map how a request arrives, who acts, what approvals occur and how closure is recorded. Exceptions are important, because they often reveal needs that ordinary demonstrations overlook.",
+   "Solutions for an industry combine tools, processes and responsibilities to meet identified needs. Ask whether a capability is built in, configured, integrated or handled manually. A label naming your sector does not by itself show that particular obligations are met."
+  ],
+  "sections": [
+   {
+    "h2": "Why sector context helps",
+    "body": [
+     "Context sharpens questions. It highlights terminology, peak periods, evidence requirements and the people who must be consulted, which can prevent a general purchase from missing a necessary step.",
+     "It also guards against the opposite risk of assuming your sector is entirely unique. Many needs, such as clear ownership and reliable records, are shared widely, so separating common requirements from specialised ones can widen the options worth considering."
+    ]
+   },
+   {
+    "h2": "Evaluating fit for your sector",
+    "body": [
+     "Prepare a few realistic cases, including an urgent one and an unusual one, and ask for each to be walked through. Confirm obligations with your own advisers. Where references are offered, check whether their size and processes resemble yours closely enough to be meaningful.",
+     "Involve the people who do the work each day. They know the informal steps, seasonal pressures and awkward exceptions that a written procedure may miss. Their observations during a trial are often the quickest way to find a gap in fit."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is sector experience essential?",
+    "a": "It can shorten discussion, but a clear match with your workflows and requirements matters more than a label."
+   },
+   {
+    "q": "How should requirements be ranked?",
+    "a": "Separate mandatory needs from preferences, then record the consequence of each one not being met."
+   }
+  ]
+ },
+ "customers": {
+  "intro": "Customer information helps readers understand who a product or service is meant for and how relationships with users are handled.",
+  "topics": [
+   "Customer segments describe groups with similar needs, such as small teams or organisations managing several products. Compare the described needs with your own situation rather than only your size or sector, since process complexity and staffing often shape suitability more strongly.",
+   "Customer relationships cover onboarding, communication, feedback, renewal and the handling of problems. Ask who your point of contact would be and how concerns move forward. A good arrangement states responsibilities on both sides and does not depend on informal goodwill.",
+   "Approved references are customers who have agreed to be named or contacted. Consent matters, and a reference should be free to describe limitations. Ask questions about circumstances like yours, and remember that suppliers naturally tend to suggest contacts with favourable experiences.",
+   "Customer experience is the overall impression formed across every interaction, from first enquiry to ongoing help. Consider ease of getting answers, consistency of information and effort required from users. A trial using real tasks can show things that descriptions cannot."
+  ],
+  "sections": [
+   {
+    "h2": "Why customer information is limited at times",
+    "body": [
+     "Many organisations restrict public naming because of confidentiality agreements or preference. An absence of names therefore tells a reader little in either direction and should prompt questions instead of assumptions.",
+     "Where some references are offered, treat them as one input. A named customer shows that a relationship exists or existed, not how it performs for every team. Ask when the experience took place, since products and people change over time."
+    ]
+   },
+   {
+    "h2": "Gathering your own evidence",
+    "body": [
+     "Define what success would look like for your users, then test it with a small, representative group. Collect their observations in a consistent way. Where references are available, ask what took longer than expected, what they would prepare differently and whether the fit has lasted.",
+     "Pay attention to how questions are handled before purchase. Clear answers, honest statements of limits and timely follow-up are small samples of the relationship to come. Record them, so the decision does not rest on memory of a persuasive conversation alone."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "May a customer be named without permission?",
+    "a": "Responsible practice is to obtain clear permission first and to respect any limits attached to it."
+   },
+   {
+    "q": "What should a reference call cover?",
+    "a": "Discuss setup effort, daily use, problem handling and any gaps the customer had to work around."
+   }
+  ]
+ },
+ "case-studies": {
+  "intro": "A case study is a structured account of how a particular problem was approached and what followed.",
+  "topics": [
+   "Challenges describe the situation before work started, including who was affected and what made it difficult. A strong account gives enough context for comparison. Vague statements about inefficiency are less useful than a clear description of where delays or errors occurred.",
+   "An implementation approach explains the chosen steps and the reasons for them, such as piloting with one team before wider use. Readers benefit from knowing alternatives considered and resources required, since a method may depend heavily on conditions that differ elsewhere.",
+   "Project execution covers what actually happened, including changes to plan, obstacles and responsibilities. Candid reporting of difficulties is valuable. It helps another organisation anticipate effort, such as cleaning data or training staff, instead of assuming that setup will proceed without interruption.",
+   "Verified outcomes are results supported by evidence and confirmed by the customer. Check what was measured, over which period and against what starting point. Other changes made at the same time may explain part of an improvement, so causes need care."
+  ],
+  "sections": [
+   {
+    "h2": "Using case studies sensibly",
+    "body": [
+     "Treat a case study as an example, not a forecast. Its main value is showing how someone reasoned through a problem and which conditions influenced the result.",
+     "The most transferable lessons often concern preparation. Deciding who owns the change, cleaning records and explaining new steps to users are tasks that appear in many settings, even where the technology, scale or sector differ considerably from your own."
+    ]
+   },
+   {
+    "h2": "Questions to put to any case study",
+    "body": [
+     "Was the customer involved in approving the account? Are the figures defined? What did the customer have to provide? Does the environment resemble yours? If these cannot be answered, give the conclusions less weight and rely more on your own trial and requirements.",
+     "If you commission or contribute to a case study, agree in advance what may be disclosed. Review figures and quotations before publication, and keep a way to correct or withdraw statements that later become inaccurate or no longer reflect your experience."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Why do case studies mostly report success?",
+    "a": "They are often published to promote a product, so ask separately about limitations and projects that proved difficult."
+   },
+   {
+    "q": "Can results be expected to repeat?",
+    "a": "Not reliably. Results depend on the starting point, the people involved and how the change is managed."
+   }
+  ]
+ },
+ "testimonials": {
+  "intro": "Testimonials are statements of opinion from people describing their experience with a product or service.",
+  "topics": [
+   "Authorized testimonials are published with the speaker's permission and accurately reflect what was said. Editing for length should not change meaning. Readers may reasonably ask whether any payment, discount or other relationship influenced the statement, and whether that was disclosed.",
+   "Reviews are assessments that may appear on independent platforms or elsewhere. Look for detail about tasks performed and context of use. A spread of dates and viewpoints is more informative than a cluster of brief praise appearing within a short period.",
+   "Feedback includes comments offered privately or publicly to point out strengths and problems. It becomes useful when it leads to a response. Ask how comments are collected, who reads them and whether users learn what happened to concerns they raised.",
+   "Recommendations express willingness to suggest something to others. Their relevance depends on shared circumstances. A recommendation from a team with one product may say little about the needs of a group coordinating several, even when the enthusiasm is entirely genuine."
+  ],
+  "sections": [
+   {
+    "h2": "Weighing personal opinions",
+    "body": [
+     "Individual statements show possible experiences rather than typical ones. Notice specific observations, including drawbacks, and compare them with documentation and your own testing before drawing conclusions.",
+     "They can also suggest questions you had not considered. A remark about slow setup or helpful training points to something worth testing yourself. Used this way, an opinion becomes a starting point for investigation instead of a substitute for it."
+    ]
+   },
+   {
+    "h2": "Signs that deserve caution",
+    "body": [
+     "Be wary of quotes without any attribution or context, identical phrasing across several statements and claims of dramatic results with no explanation. Anonymity can have legitimate reasons, but it lowers your ability to check. Ask for a reference conversation when the decision carries significant cost or risk.",
+     "If you are asked to give a testimonial, describe only what you experienced, state any benefit received and check the final wording. You can ask for your name or organisation to be withheld, and for the statement to be removed later."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Are testimonials reliable evidence?",
+    "a": "They offer insight into some experiences but are selective, so combine them with trials and direct questions."
+   },
+   {
+    "q": "What makes a review useful?",
+    "a": "A clear use case, concrete strengths and weaknesses and a date help readers judge relevance."
+   }
+  ]
+ },
+ "success-stories": {
+  "intro": "Success stories are narratives about progress a customer made while adopting a product, service or new way of working.",
+  "topics": [
+   "Customer success means the customer reaching outcomes that matter to them, which may differ from simply using a product. Agree the intended outcome at the outset. Usage figures can be informative, yet they do not show that the underlying problem was solved.",
+   "Implementations describe how the change was introduced: preparation, data movement, configuration, training and rollout. Details about timing and staff involvement help readers estimate their own effort. A story that omits preparation can make adoption appear considerably easier than it was.",
+   "Business improvements might include clearer accountability, fewer repeated tasks or better visibility. Each claim should be tied to a defined measure or an attributed observation. Distinguish measured change from impressions, and note whether staffing or processes also changed during the period.",
+   "Documented outcomes are results recorded with supporting information that someone could review. Records made before and after the change give the strongest comparison. Also ask whether improvement continued later, since early enthusiasm does not always indicate a lasting difference in daily work."
+  ],
+  "sections": [
+   {
+    "h2": "What a reader can learn",
+    "body": [
+     "A good story shows the decisions and habits that supported progress, such as an engaged owner or staged rollout. These lessons may transfer even when the numbers do not.",
+     "It also helps to look for the conditions behind the result. Leadership attention, available staff time and a clearly defined problem can all make progress easier. Where those conditions are missing in your organisation, plan for a slower or smaller change."
+    ]
+   },
+   {
+    "h2": "Setting your own success measures",
+    "body": [
+     "Choose a small number of indicators linked to your problem, record current values and agree a review date. Include user feedback alongside figures. Decide in advance what would prompt a change of approach, so that disappointing results lead to action rather than reinterpretation.",
+     "Share the measures with the people affected so they understand what is being observed and why. Their involvement improves the accuracy of what gets recorded, and reduces the risk that a figure improves while the daily experience of users gets worse."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How does a success story differ from a case study?",
+    "a": "The terms overlap. A case study usually examines method in more detail, while a success story emphasises the outcome."
+   },
+   {
+    "q": "Who should define success?",
+    "a": "The customer should define it, with the supplier helping to make the measures realistic."
+   }
+  ]
+ },
+ "blog": {
+  "intro": "A business blog is a place for dated articles that explain topics, share instructions or report changes.",
+  "topics": [
+   "Articles explore a single subject in readable form. Check who wrote each one, when it was published and what supports its claims. An opinion piece and a factual explanation serve different purposes, and a good article makes clear which one you are reading.",
+   "Tutorials guide a reader through completing a task step by step. Reliable ones state prerequisites, the expected result and what to do when something goes wrong. Software changes over time, so compare screens and instructions with your current version before acting.",
+   "Product updates describe changes to features, behaviour or availability. Readers should look for what changed, who is affected and whether action is needed. A description of a future idea differs from an announcement of something already available to use. Check the dates.",
+   "Industry news reports developments that may affect a field. Trace significant claims to their original source and separate the event from commentary about it. Consider whether the news requires any decision from you now or only deserves watching. Most items need none."
+  ],
+  "sections": [
+   {
+    "h2": "Getting value from a blog",
+    "body": [
+     "Read with a question in mind. A focused article can help frame a problem, introduce vocabulary or suggest checks that a team had not considered.",
+     "Teams can use articles to start discussion. Sharing one with two or three specific questions attached turns passive reading into a small review of current practice, and quickly shows whether the topic deserves further research or action."
+    ]
+   },
+   {
+    "h2": "Judging whether content is current",
+    "body": [
+     "Dates, revision notes and working references indicate maintenance. Older material may remain sound on general principles while being wrong about specific settings. When an article influences a purchase or configuration choice, confirm the detail in current documentation and note any commercial interest of the publisher.",
+     "Check links that support important claims and see whether they say what the article suggests. Notice whether corrections are marked openly. A publisher that records changes makes it easier to understand which version of a statement you relied upon."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is blog content official documentation?",
+    "a": "Not usually. Treat documentation and written agreements as the authority for how a product behaves and what is owed."
+   },
+   {
+    "q": "How should a useful article be saved for a team?",
+    "a": "Record the source, the date read and the decision it informed, so it can be reviewed later."
+   }
+  ]
+ },
+ "insights": {
+  "intro": "Insight content offers interpretation, helping readers think about what developments might mean for their own work.",
+  "topics": [
+   "Expert perspectives draw on experience to interpret a question. Check the author's relevant background and any interest in the conclusion. A valuable perspective explains its reasoning and conditions, allowing readers to disagree intelligently instead of accepting a verdict on authority alone.",
+   "Industry analysis examines the forces shaping a field, such as customer expectations, costs or competition. Look for a described method and identifiable sources. Analysis based on a narrow group may not describe your market, even when its conclusions sound broadly applicable.",
+   "Technology trends are patterns in how tools are developed or adopted. Attention does not equal maturity. Ask what problem a trend addresses, what it requires in skills and data, and what would happen if your organisation waited before acting. Waiting can be reasonable.",
+   "Strategic observations connect external changes to choices about priorities and investment. Treat them as prompts for discussion. Test each against your goals, constraints and evidence, and note which assumptions would need to hold for the observation to guide a decision."
+  ],
+  "sections": [
+   {
+    "h2": "Turning insight into action",
+    "body": [
+     "Choose one observation, state why it may matter and design a small check. This keeps teams from reorganising plans around claims that have not been examined locally.",
+     "Keep the experiment small enough to stop without regret. A short review of existing records or a conversation with the people affected may answer the question, and either costs far less than adopting a new tool on the strength of a forecast."
+    ]
+   },
+   {
+    "h2": "Distinguishing evidence from opinion",
+    "body": [
+     "Notice words of certainty, especially about the future. Strong writing separates what was observed from what is predicted and mentions uncertainty. Compare more than one source with different interests. Revisit earlier predictions when possible, which gives a practical sense of how cautiously to read the next one.",
+     "It also helps to ask what would change your mind. Naming the evidence that would weaken a conclusion reduces the tendency to notice only supporting examples, and gives colleagues a fair way to challenge the idea when they have doubts."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How is insight different from news?",
+    "a": "News reports what happened. Insight interprets why it may matter, so it involves judgement."
+   },
+   {
+    "q": "Should a trend change a roadmap?",
+    "a": "Only after it is linked to a real need and checked against available resources and risks."
+   }
+  ]
+ },
+ "reports": {
+  "intro": "Research reports present findings from an inquiry, and their usefulness depends heavily on how the inquiry was carried out.",
+  "topics": [
+   "A research report states a question, method, findings and limitations. Read the method before the headline conclusion. If the report does not explain how information was gathered and analysed, it is difficult to know how far its statements can be trusted.",
+   "Industry studies look at conditions across a sector or market. Definitions matter, because two studies may measure different things under one name. Check the period, geography and types of organisation covered before comparing results with your own situation. Check these first.",
+   "Survey findings summarise answers from a set of respondents. Consider who was invited, who replied, how many there were and how questions were worded. Reported opinions or intentions may differ from actual behaviour, particularly when a topic invites favourable answers.",
+   "Analytical publications interpret data to identify patterns or relationships. A pattern does not establish cause. Look for alternative explanations, the treatment of missing data and a clear distinction between measured results, estimates and the authors' own recommendations. Note which is which."
+  ],
+  "sections": [
+   {
+    "h2": "Assessing the source",
+    "body": [
+     "Identify who funded and produced the work. Sponsorship does not make findings wrong, but it can shape which questions are asked and how results are presented.",
+     "Check whether the full document is available, not only a summary. Headlines often drop qualifications such as a narrow sample or wide uncertainty. If those details cannot be obtained, treat the figures as indications rather than as a dependable basis for planning."
+    ]
+   },
+   {
+    "h2": "Applying findings carefully",
+    "body": [
+     "Use research to form hypotheses about your operation, then test them with your own records. Quote figures with their date, population and definition so colleagues do not generalise them. When a conclusion would justify major spending, seek a second independent source and examine where they disagree.",
+     "Keep a short note explaining why each source was trusted or doubted. Later readers can then revisit the judgement when newer evidence appears, instead of inheriting a number whose origin and limits nobody in the organisation still remembers."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the first thing to check in a report?",
+    "a": "Check the method and sample, then the date and the limitations the authors acknowledge."
+   },
+   {
+    "q": "Can an industry average serve as a target?",
+    "a": "It may offer context, but targets should reflect your own customers, resources and starting position."
+   }
+  ]
+ },
+ "whitepapers": {
+  "intro": "A whitepaper is a longer document that examines a problem in depth and often argues for a way of addressing it.",
+  "topics": [
+   "Technical whitepapers explain how an approach or system works, including design choices, assumptions and constraints. Technical readers should look for enough detail to test claims. A paper describing benefits without explaining mechanisms is closer to promotional material than to technical explanation.",
+   "Business topics in whitepapers include process design, risk, cost and organisational change. Useful papers connect an argument to decisions a reader must make. They also acknowledge what the proposed approach demands, such as time, ownership and changes in daily habits.",
+   "Technologies discussed in a whitepaper should be described in terms of capability and limitation. Ask about dependencies, security implications and how existing tools would be affected. Check the publication date, since technical statements can age quickly as products and practices change.",
+   "Challenges are the problems a paper sets out to address. Confirm that the stated problem matches yours before accepting the proposed answer. A convincing paper describes causes and alternatives, including situations where doing nothing or choosing a simpler method is reasonable."
+  ],
+  "sections": [
+   {
+    "h2": "Reading with purpose",
+    "body": [
+     "Start with the summary, then examine assumptions and evidence. Mark every claim your decision would depend on, which creates a ready list of questions for follow-up.",
+     "A second reading from the sceptic's side is worthwhile. Ask what the author would prefer you not to notice, such as migration effort or ongoing maintenance, and look for those subjects. Their absence is a prompt for questions, not proof of a problem."
+    ]
+   },
+   {
+    "h2": "Recognising bias",
+    "body": [
+     "Whitepapers are often written by organisations with something to sell. That is acceptable when openly stated. Compare the recommended option with others using the same criteria, verify cited sources and ask a colleague with practical knowledge to challenge the reasoning before it enters a business case.",
+     "When citing a whitepaper internally, state who published it and when, and separate its claims from your own findings. A small pilot or technical review can then test the points that carry the most weight before money or reputation is committed."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How is a whitepaper different from a brochure?",
+    "a": "A whitepaper should explain a problem and support its argument with reasoning, while a brochure mainly presents an offer."
+   },
+   {
+    "q": "Who should review a technical whitepaper?",
+    "a": "Include people who would operate, secure and pay for the approach being discussed."
+   }
+  ]
+ },
+ "events": {
+  "intro": "Business events bring people together to learn, compare experiences and make contact around shared subjects.",
+  "topics": [
+   "Conferences are larger gatherings with a programme of talks and meetings. Review the agenda, speakers and intended audience before attending. The value often depends on a few relevant sessions and conversations, so plan those rather than trying to see everything.",
+   "Workshops are smaller, practical sessions where participants work through a task. Check prerequisites, materials and expected outcomes. Bringing a real but non-sensitive example can make the learning easier to apply once you return to your ordinary work. Group size affects attention.",
+   "Seminars focus on a particular subject through presentation and discussion. They suit people wanting depth on one question. Ask whether the content is educational or mainly promotional, and note whether time is reserved for questions from those attending. Check the speaker's interest.",
+   "Networking activities create opportunities to meet peers, suppliers and potential partners. Decide what you hope to learn, share contact details deliberately and follow up only with consent. Avoid discussing confidential customer or business information in open social settings. Be selective about both."
+  ],
+  "sections": [
+   {
+    "h2": "Choosing what to attend",
+    "body": [
+     "Weigh the topic's relevance against travel, fees and time away. A written objective, such as answering two specific questions, helps decide whether an event is worthwhile.",
+     "Consider alternatives as well. Recorded talks, written material or a short call with a knowledgeable peer might answer the question at lower cost. Attending in person makes most sense when discussion, practice or relationships are the main thing you want."
+    ]
+   },
+   {
+    "h2": "Making attendance useful",
+    "body": [
+     "Prepare questions, assign sessions if several colleagues attend and record notes with sources. Soon afterwards, share what was learned and agree any actions. Check organiser details through official channels before paying or registering, and read how registration information will be used and who receives it.",
+     "Look after personal information during and after the event. Scanning a badge or entering a prize draw can share contact details more widely than expected, so read the notice, give only what is needed and use the stated options to withdraw consent."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Are online events as useful as in-person ones?",
+    "a": "They can be for learning. In-person settings may make informal discussion easier, depending on the format."
+   },
+   {
+    "q": "How can an event be judged afterwards?",
+    "a": "Compare what you learned and which contacts you made with the objective set beforehand."
+   }
+  ]
+ },
+ "partners": {
+  "intro": "A partner programme is a structured arrangement through which separate organisations cooperate toward shared commercial or technical aims.",
+  "topics": [
+   "A partner ecosystem is the network of organisations that complement one another, such as advisers, implementers, resellers and technology providers. Each role differs. Customers should know which organisation is responsible for sales, delivery, support and data when several are involved.",
+   "Collaboration opportunities can include referrals, joint delivery, integration work or shared education. A sound opportunity solves a real customer need and fits both parties' skills. Define ownership of leads, materials and customer communication before activity begins to reduce later conflict.",
+   "Partner benefits are advantages a programme may provide, for instance training, materials or commercial terms. Ask which are written, what conditions apply and whether they can change. Weigh each against obligations, since certification, minimum activity or reporting requirements carry costs.",
+   "Partnership models describe how value and responsibility are arranged: referral, resale, implementation or technology integration, among others. They differ in who contracts with the customer, who invoices and who supports. Choose according to your capabilities and appetite for ongoing responsibility."
+  ],
+  "sections": [
+   {
+    "h2": "Deciding whether to partner",
+    "body": [
+     "Compare the target customers, strategic direction and ways of working. A relationship built only on possible revenue can struggle when priorities diverge or support questions arise.",
+     "Be realistic about the time required. Joint work needs a named owner, regular communication and agreement on how customers are treated. Without those, an arrangement may exist on paper while producing little value and some confusion about who should respond."
+    ]
+   },
+   {
+    "h2": "Points to settle in writing",
+    "body": [
+     "Cover scope, territory, payment, brand use, confidentiality, data handling, performance expectations and ending the relationship. Ask what happens to existing customers after termination. Seek suitable professional advice for significant commitments, and avoid investing on the strength of informal statements that no document supports.",
+     "Review the arrangement at agreed intervals rather than waiting for a dispute. Check that published descriptions of the relationship remain accurate, that access granted to systems is still needed and that both sides understand any changes made since signing."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is a referral partner the same as a reseller?",
+    "a": "No. A referrer usually introduces a prospect, while a reseller sells to the customer and carries more responsibility."
+   },
+   {
+    "q": "What should be reviewed periodically?",
+    "a": "Review results, customer feedback, responsibilities and whether the arrangement still benefits both sides."
+   }
+  ]
+ },
+ "partners/become-a-partner": {
+  "intro": "Applying to become a partner means showing how your organisation could cooperate responsibly and what it hopes to gain.",
+  "topics": [
+   "An application process gathers information, assesses suitability and sets out terms before a relationship starts. Ask what stages exist, who decides and how outcomes are communicated. Submitting an application does not by itself create a partnership or any entitlement. Check this early.",
+   "Business information usually includes legal name, location, activities, customer types and a responsible contact. Provide accurate, current details through a verified route. Share financial or sensitive material only when its purpose, handling and recipients have been made clear to you.",
+   "Qualifications show ability to perform the intended role, such as relevant skills, staff capacity and delivery experience. Support claims with evidence you are permitted to share. Be candid about gaps, because overstating capability can harm customers and the relationship alike.",
+   "Next steps after an initial submission might involve clarification, discussion, due diligence and review of written terms. Confirm them rather than assuming. Keep a record of what was sent, and wait for formal approval before presenting yourself as a partner."
+  ],
+  "sections": [
+   {
+    "h2": "Preparing before applying",
+    "body": [
+     "Define which customers you would serve, what you would contribute and who inside your organisation would own the relationship. This makes the discussion concrete and reveals resource needs.",
+     "It also helps to examine your motives. If the goal is a logo on a page, the effort may not repay itself. A clear customer need that two organisations can serve better together gives a stronger reason and an easier way to judge progress."
+    ]
+   },
+   {
+    "h2": "Questions to ask the other party",
+    "body": [
+     "What obligations continue after acceptance? Are training or targets required? How are leads and disputes handled? May the arrangement be ended, and on what notice? Clear answers help you judge whether expected benefit justifies effort, particularly for a small team with limited capacity.",
+     "Ask for the current written terms before investing in training or promotion. Verbal encouragement is not acceptance, and expectations can differ. Where something important is missing from the document, request that it be added or confirmed in writing by someone authorised."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does applying cost anything?",
+    "a": "Terms vary between programmes, so ask about fees and related costs before submitting information."
+   },
+   {
+    "q": "When may another company's logo be used?",
+    "a": "Only with permission granted under agreed brand rules."
+   }
+  ]
+ },
+ "partners/find-a-partner": {
+  "intro": "Finding a partner means matching a particular need with an organisation able and willing to meet it.",
+  "topics": [
+   "Location can affect time zones, language, site visits and applicable requirements. Decide whether physical presence is necessary or only preferred. Remote providers may suit configuration or training, while some work depends on being able to attend in person. State your preference early.",
+   "Industry knowledge helps a provider understand terminology, common processes and constraints. Ask for examples relevant to your situation, shared with permission. Experience in your sector should be considered alongside problem-solving ability, since an organisation's processes can differ greatly from its peers.",
+   "Expertise refers to specific skills, such as implementation, integration, training or process design. Ask who would actually perform the work and what experience they have. A company-level claim does not guarantee that the suitable individuals are available for your project.",
+   "Business capabilities include capacity, project management, continuity and ongoing support. Check whether subcontractors are used and how responsibility is retained. Size alone is not decisive; a small specialist may fit well if cover, documentation and handover are properly arranged. Ask how cover works."
+  ],
+  "sections": [
+   {
+    "h2": "Building a shortlist",
+    "body": [
+     "Write mandatory requirements first, then compare candidates against the same questions. Consistent criteria reduce the influence of presentation style and make the reasoning easier to explain later.",
+     "Share the same brief with each candidate, including constraints and what is still unknown. Better information produces more comparable proposals, and the questions a candidate asks in response often reveal how carefully they would approach the work."
+    ]
+   },
+   {
+    "h2": "Checking before engaging",
+    "body": [
+     "Verify identity and any claimed relationship with the product vendor directly. Request a written scope, fees, named responsibilities and data access limits. Start with a small, defined piece of work where practical, and remove temporary access once it has finished or the relationship ends.",
+     "Plan for the end of the engagement at the start. Agree what documentation, configuration notes and account ownership will be handed over, so that your organisation can continue operating or change provider without depending on one person's memory."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does a partner label guarantee quality?",
+    "a": "No. Ask what the label requires and still assess the organisation against your own needs."
+   },
+   {
+    "q": "Who is accountable for a partner's work?",
+    "a": "It depends on the contracts, so confirm this in writing before work begins."
+   }
+  ]
+ },
+ "vendors": {
+  "intro": "Vendor management is the way an organisation selects, engages and oversees the suppliers it depends on.",
+  "topics": [
+   "A vendor ecosystem includes suppliers of goods, software and services, along with their own subcontractors. Mapping these relationships shows where operations depend on outside parties. It helps identify concentration, where the loss of one supplier would disrupt several activities. Review that dependence regularly.",
+   "Supplier requirements are the conditions a buyer expects a vendor to meet, covering capability, quality, security, conduct or insurance. Good requirements are proportionate to risk and clearly written. Vendors should ask which are mandatory and what evidence is accepted. Ask when checks repeat.",
+   "Registration records a supplier's basic details so that it can be considered or transacted with. It is not the same as approval or an order. Suppliers should verify where to submit information and what registration does and does not mean.",
+   "Procurement information explains how purchases are requested, compared, approved and paid. Vendors benefit from knowing who can authorise an order and what documents invoices must reference. Acting on an informal request can create disputes if proper approval was never given."
+  ],
+  "sections": [
+   {
+    "h2": "Why a defined vendor process helps",
+    "body": [
+     "Consistent steps support fair comparison, reduce duplicate records and make accountability visible. Suppliers also gain predictability about what information is needed and how decisions are likely to be reached.",
+     "The level of formality should match the exposure. A small one-off purchase needs little paperwork, whereas a supplier holding sensitive information or supporting essential operations deserves fuller review, a named internal owner and a plan for what happens if it fails."
+    ]
+   },
+   {
+    "h2": "Protecting both sides",
+    "body": [
+     "Confirm identities through independently verified contacts, particularly before accepting changes to bank details. Share only information required for the purpose. Keep agreements, orders and acceptance records together, and agree how problems will be raised, reviewed and resolved before they arise during delivery.",
+     "Review the supplier list periodically. Remove unused records and access, confirm that contacts and documents are current and discuss performance with evidence. Ending a relationship cleanly, with data returned and outstanding payments settled, is part of managing it well."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is every supplier assessed the same way?",
+    "a": "It is usually sensible to scale checks to the value, access and risk involved."
+   },
+   {
+    "q": "What is the difference between a vendor and a partner?",
+    "a": "A vendor supplies something for payment. A partner arrangement involves shared aims or cooperation, though labels vary."
+   }
+  ]
+ },
+ "vendors/become-a-vendor": {
+  "intro": "Becoming a vendor involves presenting your business so a buyer can assess whether to purchase from it.",
+  "topics": [
+   "Business details identify who is offering to supply: legal name, registration information, address, activities and authorised contacts. Keep these consistent across documents. Differences between an application, an invoice and official records often cause delays and may raise fraud concerns. Check them before submitting.",
+   "Documents requested from suppliers can include registration evidence, tax information, insurance or banking confirmation. Provide only what the verified process asks for. Ask how files are protected, who can view them and how outdated copies are replaced or removed. Label each with its date.",
+   "Qualifications demonstrate that you can deliver to the needed standard. Examples include relevant experience, staff credentials, quality controls and permitted references. Tailor evidence to the goods or services offered and avoid presenting expired or out-of-scope credentials as current. Quality matters more than volume.",
+   "Onboarding sets up an approved supplier for transactions, including contacts, payment arrangements, purchasing references and any system access. Confirm that approval has been given in writing. Do not begin chargeable work merely because registration forms have been completed. Ask for a purchase reference."
+  ],
+  "sections": [
+   {
+    "h2": "Preparing an application",
+    "body": [
+     "Describe clearly what you supply, where, and with what limits. Gather current documents and name someone responsible for updates, since information such as insurance and contacts can change.",
+     "Decide whether the opportunity suits your capacity before applying. Consider volume, delivery locations, payment timing and the cost of meeting stated conditions. Declining a poor fit early is better than accepting obligations that strain the business or disappoint the buyer."
+    ]
+   },
+   {
+    "h2": "Questions worth raising early",
+    "body": [
+     "Ask about assessment criteria, decision timing, payment terms, required references on invoices and obligations after approval. Check whether acceptance guarantees any volume of work. Usually it should not be assumed. Review conduct and data conditions to ensure your business can actually comply before agreeing.",
+     "Keep a record of each submission and response, including who said what. If circumstances change before a decision, such as a lapse in insurance or a new owner, tell the buyer promptly so that the assessment rests on accurate information."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does vendor approval guarantee orders?",
+    "a": "It should not be assumed to. Orders depend on need and on the buyer's authorisation process."
+   },
+   {
+    "q": "How can a supplier avoid impersonation scams?",
+    "a": "Confirm requests through independently found contact details before sending documents, goods or money."
+   }
+  ]
+ },
+ "vendors/requirements": {
+  "intro": "Vendor requirements describe what a supplier must show or agree to before and during a business relationship.",
+  "topics": [
+   "Eligibility criteria determine who can be considered, for example by business status, location or type of supply. Read them before preparing an application. Where a criterion is unclear, request clarification in writing instead of guessing or reshaping facts to fit.",
+   "Documentation provides evidence for claims about identity, capability and protection. Requirements should name the document, acceptable format and validity period. Suppliers can maintain an organised, access-controlled set of current files to respond consistently without sending unnecessary personal information. Check expiry before sending.",
+   "Compliance requirements are obligations connected to law, industry rules or buyer standards. Which apply depends on the goods, services and places involved. A supplier should understand each commitment, seek advice where needed and disclose gaps honestly rather than ticking every box.",
+   "Onboarding conditions are matters to complete before transactions or access begin, such as signed terms, verification or security setup. Establish who confirms completion. Conditions may also need renewal, so record expiry dates and notify the buyer of material changes. Ask who tracks them."
+  ],
+  "sections": [
+   {
+    "h2": "Proportion and clarity",
+    "body": [
+     "Requirements work best when linked to actual risk. A supplier handling sensitive data may reasonably face deeper checks than one delivering ordinary office goods on a single occasion.",
+     "Buyers help themselves by explaining the purpose behind a condition. Suppliers can then offer suitable evidence, point out misunderstandings and avoid unnecessary cost, while smaller businesses are not excluded by demands that bear no relation to the work involved."
+    ]
+   },
+   {
+    "h2": "Responding well",
+    "body": [
+     "Answer exactly what is asked, label evidence and state its scope. If another control achieves the same purpose, explain it and ask whether it is acceptable. Keep a copy of submissions, because later contract reviews may compare current practice with what was originally declared.",
+     "Set aside time for follow-up questions. A reviewer may need clarification or a newer document, and a prompt, accurate reply prevents delay. Record any agreed exception with its limits and review date so both sides remember what was accepted."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What if one requirement cannot be met?",
+    "a": "Say so early and ask about alternatives or exceptions. Misstating compliance can have serious consequences."
+   },
+   {
+    "q": "Are requirements fixed after approval?",
+    "a": "They may change under the agreed terms, so check how notice and review work."
+   }
+  ]
+ },
+ "vendors/policies": {
+  "intro": "Vendor policies set expectations for how suppliers and buyers conduct business with one another.",
+  "topics": [
+   "Supplier standards describe expected quality, reliability, safety and information handling. They should be measurable where possible. Suppliers need to know how performance is reviewed, what records to keep and how a failure to meet a standard is addressed. Ask how often.",
+   "Purchasing conditions cover orders, delivery, acceptance, invoicing, payment, changes and cancellation. Check which document prevails if terms conflict. A clear order reference and written approval for changes help prevent disagreement about what was requested and what must be paid. Keep copies of both.",
+   "Ethical requirements address conduct such as bribery, conflicts of interest, fair treatment of workers and honest reporting. Suppliers should understand whether obligations extend to subcontractors, how concerns can be raised and what protections apply to those raising them. Check this carefully.",
+   "Guidelines offer direction on carrying out policy in practice. Distinguish recommended behaviour from binding conditions. Where wording uses should and must inconsistently, ask for clarification, and confirm that the version being read is the one referred to in your agreement."
+  ],
+  "sections": [
+   {
+    "h2": "Reading policies before accepting",
+    "body": [
+     "Policies can be incorporated into contracts by reference. Obtain each referenced document, note how updates are communicated and decide whether your operation can meet them in daily practice, not only on paper.",
+     "It is also worth noting how conflicts are resolved. If a purchase order, framework agreement and policy say different things, an order of precedence avoids argument. Where none is stated, ask for one before work or delivery begins."
+    ]
+   },
+   {
+    "h2": "Keeping commitments current",
+    "body": [
+     "Assign an owner for every significant obligation, brief staff and subcontractors, and record evidence. Raise conflicts between a policy and local obligations promptly. Review changes when notified, and agree a realistic path to correct gaps instead of silently continuing without meeting them.",
+     "Invite feedback on conditions that prove impractical. Frontline staff often notice where a written step cannot be followed as described. Raising this through a recognised contact allows the wording or process to be corrected instead of quietly ignored by those affected."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is a policy the same as a contract?",
+    "a": "Not necessarily. A policy becomes binding according to how the agreement and applicable rules treat it."
+   },
+   {
+    "q": "Who should read supplier policies?",
+    "a": "People responsible for delivery, finance, security and contract approval should each review their parts."
+   }
+  ]
+ },
+ "affiliates": {
+  "intro": "An affiliate programme is an arrangement in which someone promotes an offer and may be rewarded for qualifying referrals.",
+  "topics": [
+   "Referral opportunities arise when an affiliate's audience has a need the offer can reasonably meet. Relevance protects trust. Promote only what you understand, describe limitations honestly and avoid implying that you speak for the company unless authorised to do so.",
+   "A commission structure states what is rewarded, how amounts are calculated and when payment becomes due. Check the treatment of cancellations, refunds and disputed attribution. Tracking methods have limits, so ask how records can be reviewed if figures appear incorrect.",
+   "Eligibility rules define who may take part, possibly by location, business status, channel or conduct. Meeting basic rules may not guarantee acceptance. Read them fully before creating content or spending money on promotion that might not qualify. Keep a dated copy.",
+   "Promotional methods include articles, newsletters, videos, social posts and advertising. Some may be restricted. Disclose the commercial relationship clearly near the recommendation, respect consent when contacting people and do not make claims about results that cannot be supported. Follow channel rules too."
+  ],
+  "sections": [
+   {
+    "h2": "Judging whether to join",
+    "body": [
+     "Consider audience fit, effort, payment conditions and reputational risk. Potential earnings are uncertain and should not be treated as predictable income when planning content or expenses.",
+     "Compare the effort with other uses of your time. Content takes work to produce and maintain, and links or offers may change without much warning. Starting with material your audience would value anyway limits what is lost if the arrangement ends."
+    ]
+   },
+   {
+    "h2": "Building trust with an audience",
+    "body": [
+     "Explain why something may or may not suit a reader, distinguish personal experience from supplied information and update content when facts change. Keep records of approvals and published claims. A recommendation that helps people decide carefully tends to be more credible than urgent selling.",
+     "Review older recommendations from time to time. Remove expired offers, correct changed details and keep disclosures visible on every format, including short videos and social posts where they are easy to overlook. Respond openly when a reader reports a poor experience."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is an affiliate an employee?",
+    "a": "Usually not, but status depends on the written terms and actual circumstances."
+   },
+   {
+    "q": "Why disclose an affiliate relationship?",
+    "a": "Readers deserve to know about a financial interest that could influence a recommendation, and rules may require it."
+   }
+  ]
+ },
+ "affiliates/join": {
+  "intro": "Joining as an affiliate generally involves registering, describing how you would promote and awaiting a decision under stated terms.",
+  "topics": [
+   "Registration creates an application or account record for a prospective affiliate. Use the genuine route, protect your sign-in details and supply accurate information. Completing a form does not necessarily mean acceptance or permit you to begin promoting immediately. Wait for written approval.",
+   "Contact details allow questions, notices and payment matters to reach the right person. Use an address you control and keep it current. Ask which information is required, why it is collected and how corrections or removal can be requested. Use a monitored address.",
+   "Promotional channels are the places where referrals would originate, such as a website, newsletter or social account. Describe ownership, audience and method honestly. Check whether each channel is allowed and whether adding another later requires further approval. List every one you intend.",
+   "Review is the assessment of an application against programme criteria, which may consider relevance, accuracy and conduct. Ask how decisions are communicated and whether more information can be offered. Do not present yourself as an approved affiliate while review is pending."
+  ],
+  "sections": [
+   {
+    "h2": "What to prepare",
+    "body": [
+     "Summarise your audience, content topics and intended methods. Consider how you will disclose commercial interest and record claims, since these responsibilities start with the first piece of promotion.",
+     "Gather examples of existing content that show your approach honestly. Avoid inflated audience figures, which are easy to challenge and can end a relationship early. A small, well matched audience may be a better case than a large unrelated one."
+    ]
+   },
+   {
+    "h2": "Staying safe while registering",
+    "body": [
+     "Be cautious of requests for payment to get earnings, passwords sent by message or pressure to act at once. Verify the web address and organisation independently. Read commission and data terms before submitting sensitive financial details, and retain a dated copy of what you accepted.",
+     "Once registered, if accepted, store account details securely and limit who can use them. Check that payment and contact information is correct, and tell the programme through a verified route if you suspect someone else has accessed or imitated your account."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does registration guarantee commission?",
+    "a": "No. Payment depends on acceptance, qualifying activity and the conditions of the programme."
+   },
+   {
+    "q": "Can an application be refused?",
+    "a": "Programmes commonly reserve that choice, so read the criteria and any stated review process."
+   }
+  ]
+ },
+ "affiliates/terms": {
+  "intro": "Affiliate terms are the written conditions that govern promotion, attribution, payment and conduct.",
+  "topics": [
+   "Programme conditions set out joining, account duties, brand use, disclosure, data handling and termination. Read definitions carefully, because ordinary words may carry specific meanings. Note how changes are announced and whether continuing to participate is treated as accepting them. Save each revised version.",
+   "Commission rules explain which transactions qualify, the calculation method, approval period, payment conditions and reversals. Look for treatment of refunds and unpaid balances after closure. Examples can aid understanding, though the binding wording should control any interpretation. Check minimum payment thresholds.",
+   "Referral requirements describe how an introduction must occur and be recorded to count. Questions include which referral takes priority, how long attribution lasts and what happens when tracking fails. Ask how disputes are raised and what evidence is considered. Ask about timing limits.",
+   "Restrictions may cover paid search, unsolicited messages, discount claims, self-referrals, trademarks or certain content. Breach can affect payment or participation. When a method is not clearly allowed, request written permission before using it rather than relying on silence. Get the answer in writing."
+  ],
+  "sections": [
+   {
+    "h2": "Why careful reading matters",
+    "body": [
+     "Terms allocate risk. A promising headline rate may mean little if qualifying conditions are narrow or reversals are broad, so assess the whole document together with related policies.",
+     "Read linked documents too, such as brand rules, privacy notices and payment conditions, since they may form part of the agreement. If two passages appear to conflict, ask which one applies and keep the written reply with your copy."
+    ]
+   },
+   {
+    "h2": "Practical review habits",
+    "body": [
+     "Save the accepted version, list actions you must and must not take and set a reminder to check for updates. Ask about unclear provisions before promoting. If significant income or investment is involved, obtain independent professional advice suited to your location and circumstances.",
+     "Test your own content against the restrictions before publishing. A simple checklist covering disclosure, permitted claims, trademark use and channel limits catches common mistakes. Update the checklist when terms change, and remove or amend older material that no longer complies."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can terms change after joining?",
+    "a": "Many agreements allow changes. Check the notice method and your options if you disagree."
+   },
+   {
+    "q": "What happens to referrals when participation ends?",
+    "a": "That depends on the written terms, so look specifically for treatment of pending and approved commission."
+   }
+  ]
+ },
+ "careers": {
+  "intro": "Careers information helps candidates understand possible work, the environment and how hiring is carried out.",
+  "topics": [
+   "Job vacancies describe open roles, responsibilities, required skills, location and working arrangement. Confirm that a listing is current and genuine. Separate essential requirements from preferred ones, and consider whether the daily duties match the kind of work you want to do.",
+   "Company culture is how people actually collaborate, decide and treat one another. Ask interviewers for examples of feedback, disagreement and a typical week. Answers from different people give a fuller picture than any statement written for recruitment. Observe how questions are received.",
+   "Employee benefits may include leave, health provision, flexibility, learning support or retirement arrangements. They vary by employer, location and contract. Request written details and eligibility conditions, and consider the value of each to your own circumstances rather than the length of a list.",
+   "Recruitment is the process of applying, assessment, interview, decision and offer. Ask about stages and how information will be used. Be wary of anyone requesting payment for a job or seeking sensitive financial details before identity and need are established."
+  ],
+  "sections": [
+   {
+    "h2": "Researching an employer",
+    "body": [
+     "Read the role carefully, examine independent information and prepare questions about expectations. This helps both sides decide whether the work suits the candidate's strengths and circumstances.",
+     "Think about what you need from the next role, such as learning, stability or flexible hours. Turning those into questions lets you compare opportunities on the same basis and notice when an answer is vague on something important to you."
+    ]
+   },
+   {
+    "h2": "Preparing an application",
+    "body": [
+     "Link your experience to the requirements with specific, truthful examples. Protect personal data by sharing only what the stage requires. Keep a copy of the listing and your submission, and wait for a written offer with clear conditions before ending other arrangements.",
+     "Prepare for the possibility of no reply or a refusal. Ask for feedback where offered, note what you would change and keep your records. You may also request information about how long application data is retained and how to have it removed."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What if no vacancies are listed?",
+    "a": "Do not assume hiring is under way. Check official contact routes before sending personal documents."
+   },
+   {
+    "q": "What should be confirmed in an offer?",
+    "a": "Role, pay, hours, location, start conditions and notice arrangements are sensible items to check."
+   }
+  ]
+ },
+ "news": {
+  "intro": "Company news records developments that an organisation chooses to communicate, usually with a date and subject.",
+  "topics": [
+   "Company announcements may concern structure, leadership, offices or operations. Check the date and whether the item describes a completed change or an intention. Readers affected by a change should look for practical consequences and a way to confirm details. Dates matter here.",
+   "Product announcements describe new, changed or retired features and offerings. Establish availability, eligibility and any action required. A preview is not the same as a released capability, so avoid planning critical work around something that has not been confirmed as usable.",
+   "Partnership announcements state that organisations intend to cooperate. They may reveal little about scope. Ask what customers can actually do as a result, which party provides support and how data would move between the organisations involved. Ask what has actually started.",
+   "Milestones are notable points such as an anniversary, launch or completed project. They give context but are selected for communication. Where a milestone includes figures or rankings, check definitions and independent support before repeating them as established fact. Context is often missing."
+  ],
+  "sections": [
+   {
+    "h2": "Reading announcements well",
+    "body": [
+     "Identify what changed, who is affected and when. Promotional language can be set aside until those facts are clear, and unanswered points can become direct questions.",
+     "It helps to separate what you need to act on from what is merely interesting. A change affecting your agreement or data deserves follow-up and a named owner, while a general milestone can simply be noted and left alone."
+    ]
+   },
+   {
+    "h2": "Verifying authenticity",
+    "body": [
+     "Confirm important news through an organisation's official channels, especially messages involving payments, account access or changes to bank details. Note corrections and later updates. An old announcement circulating again may no longer be accurate, so preserve the publication date whenever sharing it with colleagues.",
+     "Be careful with screenshots and forwarded summaries, which can lose dates or conditions. Link to the original item where possible. If an important point is unclear, ask for written clarification before making a commitment that depends on your reading of it."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is an announcement a commitment?",
+    "a": "Not necessarily. Binding obligations depend on agreements, while announcements may describe plans that change."
+   },
+   {
+    "q": "How can outdated news be spotted?",
+    "a": "Check the date, look for later statements and compare with current documentation."
+   }
+  ]
+ },
+ "media": {
+  "intro": "Media resources help journalists and other publishers obtain accurate, permitted material about an organisation.",
+  "topics": [
+   "Press releases are official statements prepared for publication or reporting. They present the issuer's view. Journalists should verify significant claims, check the date and any embargo, and seek independent comment when the subject could materially affect readers. Check who issued it.",
+   "Brand assets include names, logos, colours and approved imagery. Availability of a file does not automatically grant permission for every use. Follow stated usage rules, avoid altering marks and do not create an impression of endorsement or partnership. Keep any permission on file.",
+   "Media kits gather background facts, images and descriptions in one place. Useful kits identify versions, rights and a contact for questions. Check that biographies, figures and screenshots remain current before publishing material taken from an older download. Note the download date.",
+   "Resources for journalists can include fact summaries, spokespersons, interview arrangements and correction routes. Clarify whether a conversation is on the record, state deadlines plainly and confirm the identity and authority of anyone presented as speaking for an organisation. Keep that record."
+  ],
+  "sections": [
+   {
+    "h2": "Why accurate source material matters",
+    "body": [
+     "Reliable materials reduce mistakes in names, descriptions and visuals. They do not replace editorial judgement, which remains responsible for testing claims and giving readers suitable context.",
+     "Consistency matters across formats. A product name, spelling or job title that differs between a release and an image caption can spread quickly, so compare materials and raise discrepancies before publication instead of choosing one version by guesswork."
+    ]
+   },
+   {
+    "h2": "Requesting information",
+    "body": [
+     "State your publication, subject, questions and deadline through a verified contact route. Ask for evidence behind important figures and written permission where rights are unclear. Record when statements were provided, since circumstances may change between an interview and publication.",
+     "Allow time for checks and keep drafts of facts you intend to state. Readers benefit when material supplied by an organisation is clearly attributed, and when you say plainly that a question was asked but no answer had been received."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "May a logo from a website be reused?",
+    "a": "Check the usage terms or request permission, because publication online does not by itself grant rights."
+   },
+   {
+    "q": "Is a press release independent reporting?",
+    "a": "No. It is a statement from an interested party and should be verified accordingly."
+   }
+  ]
+ },
+ "investors": {
+  "intro": "Investor information is material that helps current or potential investors understand an organisation and its risks.",
+  "topics": [
+   "Investor information may cover business model, ownership, governance and principal risks. Its availability depends on the organisation's structure and obligations. Rely on authorised sources, and remember that general website content is not an invitation to invest or personal advice. Source quality matters.",
+   "Financial updates describe performance or position for a stated period. Check whether figures are audited, which accounting basis applies and what comparisons are used. Selected measures can flatter results, so look for definitions and the complete statements where they exist.",
+   "Announcements communicate events that may matter to investors, such as leadership or ownership changes. Confirm timing and source. Statements about the future carry uncertainty, and later developments may alter the picture, so earlier announcements should not be read in isolation.",
+   "Presentations summarise strategy and results in a visual form. Slides can omit qualifications found in fuller documents. Read footnotes and risk statements, note how charts are scaled and seek underlying material before drawing conclusions from a highlighted trend. Check the presentation date."
+  ],
+  "sections": [
+   {
+    "h2": "Reading with caution",
+    "body": [
+     "Distinguish historical facts from forecasts and opinions. Consider what is absent, including cash needs, dependencies and competitive pressures, which may matter as much as the achievements being emphasised.",
+     "Compare the picture across several periods and sources. A single strong announcement may reflect timing, while a longer view can show whether performance and strategy have been consistent. Note changes in definitions that make earlier and later figures hard to compare."
+    ]
+   },
+   {
+    "h2": "Protecting yourself",
+    "body": [
+     "Verify any investment approach through independent official sources. Be alert to promised returns, urgency and requests to pay personal accounts. Obtain advice from an appropriately qualified professional who can consider your circumstances, and never treat a marketing page as sufficient basis for committing money.",
+     "Take time before deciding. Legitimate opportunities can be examined, documented and questioned. Write down what you understand the risks to be, including the possibility of losing money or being unable to sell, and decline anything you cannot explain clearly."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do all companies publish investor information?",
+    "a": "No. Practice differs by ownership structure and applicable obligations."
+   },
+   {
+    "q": "Are forecasts reliable?",
+    "a": "They are estimates based on assumptions, and actual results can differ substantially."
+   }
+  ]
+ },
+ "sustainability": {
+  "intro": "Sustainability concerns how an organisation's activities affect the environment and resources over time.",
+  "topics": [
+   "Environmental commitments state intended action on matters such as energy, emissions, waste or materials. A meaningful commitment defines scope, baseline, target and date. Without these, readers cannot easily judge ambition or tell whether later reporting describes real change. Ask who tracks it.",
+   "Responsible practices are everyday choices, including efficient resource use, considered purchasing and equipment reuse. Ask which practices are routine and who maintains them. For software suppliers, relevant questions may extend to hosting providers, devices and the travel needed for delivery.",
+   "Initiatives are specific efforts with a defined purpose. They are useful to examine individually: what problem is addressed, what resources are committed and how long the effort lasts. A single visible activity does not describe an organisation's overall environmental effect.",
+   "Progress reporting compares results with earlier measurements or stated goals. Look for consistent methods, explanations of setbacks and any independent review. Changes in what is counted can make results appear better, so boundaries and recalculations deserve attention. Compare like with like."
+  ],
+  "sections": [
+   {
+    "h2": "Why buyers ask about sustainability",
+    "body": [
+     "Purchasers may have their own goals or reporting needs that depend on supplier information. Asking early shows which data can actually be provided and how reliable it is.",
+     "It can also affect how a supplier is compared with alternatives. Where this matters to your decision, say how much weight it carries and apply the same questions to each candidate, so that confident wording is not rewarded over usable information."
+    ]
+   },
+   {
+    "h2": "Avoiding vague claims",
+    "body": [
+     "Treat words such as green or eco-friendly as prompts for evidence. Request the specific action, its boundary and the measurement method. Check whether offsets are included and described separately from reductions. Honest acknowledgement of unknowns is more useful than a broad unsupported assurance.",
+     "Allow for proportion. A small organisation may have estimates instead of detailed measurements, which can be reasonable when labelled as such. What matters is that figures, assumptions and intentions are kept separate and that updates are offered when better information exists."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is a baseline?",
+    "a": "It is the starting measurement against which later change is compared."
+   },
+   {
+    "q": "Can small organisations act meaningfully?",
+    "a": "They can begin by identifying significant impacts and recording practical actions proportionate to their resources."
+   }
+  ]
+ },
+ "esg": {
+  "intro": "ESG refers to environmental, social and governance matters used to examine how an organisation manages wider risks and responsibilities.",
+  "topics": [
+   "Environmental initiatives address effects such as energy use, emissions, water or waste. Assess whether they target the impacts that are material to the business. Clear boundaries and measurements help distinguish sustained management from isolated activities chosen for visibility. Ask which impacts matter.",
+   "Social commitments concern people, including workers, customers and communities. Topics may include safety, fair treatment, inclusion and privacy. Useful statements explain responsibilities and how concerns are heard, rather than offering only general expressions of care. Look for how this works.",
+   "Governance describes how authority, oversight and accountability operate, including conflicts of interest, risk review and ethical conduct. It underpins the other two areas, since commitments without an owner or review process are difficult to maintain or verify. Check who reviews it.",
+   "ESG policies record principles, duties and procedures in written form. Check scope, approval, review arrangements and how compliance is observed. A policy shows intention; records, measurements and responses to problems indicate whether that intention affects actual conduct. Both are worth examining."
+  ],
+  "sections": [
+   {
+    "h2": "How ESG information is used",
+    "body": [
+     "Buyers, investors and partners may use it in assessments. Their priorities differ, so a single score or label rarely answers every question and methods behind ratings should be examined.",
+     "Be clear about your own purpose before requesting information. A procurement check, an investment review and an internal report need different depth, and asking only for what will be used reduces effort for everyone while making the answers easier to examine."
+    ]
+   },
+   {
+    "h2": "Asking practical questions",
+    "body": [
+     "Which topics were judged significant and why? Who is responsible? What evidence is available, for what period and scope? Has anyone independent reviewed it? Record answers with their date, and distinguish current practice from future aims so assessments do not credit actions that have not happened.",
+     "Look for how setbacks are described. An account that reports missed aims and corrective steps can be more informative than one showing uninterrupted progress. Revisit significant answers periodically, since responsibilities, operations and the evidence available may change over time."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How is ESG different from sustainability?",
+    "a": "The terms overlap. ESG often provides an assessment lens, while sustainability may describe broader long-term aims."
+   },
+   {
+    "q": "Is an ESG rating definitive?",
+    "a": "No. Ratings use differing methods and data, so read what each one measures."
+   }
+  ]
+ },
+ "csr": {
+  "intro": "Corporate social responsibility is the idea that an organisation should consider its effect on people and communities alongside commercial aims.",
+  "topics": [
+   "Community engagement means listening to and working with people affected by an organisation's activities. Good engagement starts with their needs. One-off publicity differs from a sustained relationship in which participants can influence what is done and raise concerns. Listening comes first.",
+   "Charitable activities can involve money, goods, time or skills. Useful reporting names the recipient with consent, describes the contribution and avoids overstating its effect. Readers may ask how recipients are chosen and how conflicts of interest are managed. Accuracy protects everyone.",
+   "Social programmes are organised efforts addressing a defined need, such as learning or access to opportunity. Consider objectives, intended beneficiaries, duration and responsibility. Counting activities is straightforward, but showing that people benefited usually requires feedback and follow-up. Plan that from the start.",
+   "Initiatives may be proposed by leaders, employees or community partners. Selecting a few that connect with real capabilities often allows better commitment than spreading effort widely. Participation by staff should be understood clearly, especially whether it is voluntary and paid."
+  ],
+  "sections": [
+   {
+    "h2": "Why responsibility activity matters",
+    "body": [
+     "It can show how stated values apply beyond sales. It should still be read alongside ordinary conduct toward workers, customers and suppliers, which good causes cannot replace.",
+     "It may matter to employees and partners who wish to take part. Knowing the purpose, time involved and who benefits helps them decide freely, and gives them grounds to suggest improvements when an activity does not match what was described."
+    ]
+   },
+   {
+    "h2": "Looking for substance",
+    "body": [
+     "Ask what need was identified, who asked for help and how results are reviewed. Check that stories and images involving people were shared with consent. Be cautious when promotional claims are far larger than the described contribution, and look for honesty about what did not work.",
+     "Consider continuity as well. Ending support abruptly can harm the people who came to rely on it, so ask how long commitments are meant to last, how changes would be communicated and whether partners had a say in planning."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is social responsibility the same as charity?",
+    "a": "Charity can be one part. Responsibility also covers how core business activities affect people."
+   },
+   {
+    "q": "How can impact be assessed?",
+    "a": "Compare stated aims with feedback and recorded results, while recognising that other factors may contribute."
+   }
+  ]
+ },
+ "governance": {
+  "intro": "Governance is the system through which an organisation is directed, overseen and held to account.",
+  "topics": [
+   "A governance framework sets out bodies, roles, policies and relationships between them. Its detail should suit the organisation's size and risk. A readable framework helps people understand which matters need formal approval and where delegated authority ends. Keep it current.",
+   "Oversight is the review of performance, risk and conduct by those with responsibility to question decisions. Effective oversight needs timely information and enough independence to challenge. Ask how significant incidents or repeated failures reach people able to require correction. Records help demonstrate it.",
+   "Accountability means a named person or body must explain actions and respond to results. Shared interest is not the same as shared ownership. Clear records of duties and decisions make it easier to follow up commitments and prevent gaps. Name that person.",
+   "Decision making covers who proposes, consults, approves and records choices. Good practice considers evidence, affected parties and conflicts of interest. Records should capture the reason as well as the result, which supports later review when circumstances change. Revisit them when needed."
+  ],
+  "sections": [
+   {
+    "h2": "Why governance affects customers",
+    "body": [
+     "Decisions about security, pricing, service changes and continuity can affect those relying on a supplier. Understanding oversight helps a buyer gauge how risks are likely to be noticed and addressed.",
+     "It also affects how problems are raised from outside. Knowing who can decide on an exception or complaint helps a customer avoid repeating the same concern to people without authority, and shows where to go when an answer is unsatisfactory."
+    ]
+   },
+   {
+    "h2": "Questions for assessment",
+    "body": [
+     "Who owns major risks? How are exceptions approved? How are conflicts declared? What happens when a key person leaves? Request evidence proportionate to the relationship. A small organisation may use simple arrangements, provided responsibility, records and escalation are clear enough to work.",
+     "Notice whether the arrangements are used. Dated decisions, reviewed risks and completed actions indicate practice, whereas a chart with no records may not. Sensitive details can be withheld while still explaining the process and who holds responsibility for it."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is governance only for large companies?",
+    "a": "No. Any organisation benefits from clear authority and records, scaled to its circumstances."
+   },
+   {
+    "q": "How does governance differ from management?",
+    "a": "Management runs daily activity, while governance sets direction and oversees how it is carried out."
+   }
+  ]
+ },
+ "trust/privacy": {
+  "intro": "Privacy practices describe how information about identifiable people is collected, used, shared and protected.",
+  "topics": [
+   "Personal information handling covers what is collected, why, where it goes and how long it is kept. A useful notice is specific. Buyers should also map what their own staff would enter, including free-text fields and attachments that may contain more than expected.",
+   "Data protection combines rules and safeguards to prevent misuse of personal data. Ask about purpose limits, access control, accuracy, retention and handling of incidents. Responsibilities of customer and supplier should be set out, since they may hold different roles. Write these down.",
+   "Privacy measures are practical controls, such as collecting less, restricting access, encrypting where suitable and deleting data when no longer needed. Their strength depends on routine operation. Request an explanation of how each important measure applies to the service in question.",
+   "Rights of individuals may include seeking access, correction or deletion, depending on circumstances and jurisdiction. Organisations need a way to verify and handle requests. Customers should ask how a supplier would assist when a request concerns information held within its service."
+  ],
+  "sections": [
+   {
+    "h2": "Questions before sharing data",
+    "body": [
+     "Identify the data involved and whether it is necessary. Ask where it is processed, which other providers receive it, how it can be exported and what happens at the end of the relationship.",
+     "Reduce what you share where you can. Test with invented records, restrict free-text entry of sensitive details and give access only to people who need it. These choices lower risk regardless of how strong a supplier's own safeguards may be."
+    ]
+   },
+   {
+    "h2": "Reading a privacy notice",
+    "body": [
+     "Look for the identity of the responsible organisation, purposes, recipients, retention approach and a way to raise questions. A notice for website visitors may not cover data processed within a product for business customers, so check which documents apply to your use.",
+     "Check how changes to the notice are communicated and keep the version you reviewed. If something is unclear, such as the meaning of a broad purpose or an unnamed category of recipient, ask for a specific written explanation before proceeding."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is privacy the same as security?",
+    "a": "No. Security protects information, while privacy also concerns whether its collection and use are appropriate."
+   },
+   {
+    "q": "Who should review privacy terms?",
+    "a": "Involve the people responsible for data protection, security and the process in which information is used."
+   }
+  ]
+ },
+ "trust/compliance": {
+  "intro": "Compliance means meeting obligations that apply to an organisation and being able to show how that is done.",
+  "topics": [
+   "Compliance programmes organise duties through assigned owners, procedures, training, monitoring and correction. A document alone is not a programme. Ask how problems are detected, who follows up and how the arrangement changes when activities or obligations change. Records show this.",
+   "Regulatory obligations arise from applicable rules and depend on location, sector, data and activity. A supplier's general claim cannot settle your obligations. Identify what applies to your use and obtain qualified advice where interpretation or consequences are significant. Keep the analysis written.",
+   "Standards are agreed sets of requirements or good practices, some voluntary and some required by contract or authority. Aligning with a standard differs from being independently certified against it. Ask which is claimed, for what scope and with what evidence.",
+   "Policies state what an organisation expects people to do. Check ownership, applicability, current version and exception handling. Evidence such as records and reviews helps show whether a policy is followed, especially for controls that matter to customers. Check the review date."
+  ],
+  "sections": [
+   {
+    "h2": "Shared responsibility in software use",
+    "body": [
+     "A product may provide features that assist compliance, while the customer still configures access, decides what data to enter and manages its own processes. Write down who handles each duty.",
+     "Treat this as an ongoing arrangement. A new feature, user group or data type can change which duties apply, so include a compliance question in change reviews and make sure the named owner hears about such changes before they happen."
+    ]
+   },
+   {
+    "h2": "Evaluating a supplier's claims",
+    "body": [
+     "Request precise statements rather than the word compliant on its own. Ask what obligation, which service, what period and who assessed it. Match answers to your requirements, record gaps and decide whether additional controls, contract terms or a different approach would be needed.",
+     "Keep the evidence you relied on with a note of who reviewed it. When an auditor, customer or colleague asks why a supplier was accepted, a dated record of questions, answers and remaining gaps is far more useful than recollection."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does using a tool make an organisation compliant?",
+    "a": "No. Tools can support particular controls, but compliance depends on how the whole activity is managed."
+   },
+   {
+    "q": "How often should compliance be reviewed?",
+    "a": "Review when obligations or operations change, and at intervals suited to the risk involved."
+   }
+  ]
+ },
+ "trust/certifications": {
+  "intro": "A certification is a formal statement that something has been assessed against defined requirements within a stated scope.",
+  "topics": [
+   "Verified certifications can be confirmed with the issuing body or its register. Match the legal name, certificate reference, scope and validity dates. A logo or a sentence in marketing material is not sufficient verification when a purchase depends on it.",
+   "Accredited standards involve assessment by bodies that have themselves been recognised as competent for that work. Accreditation and certification are different steps. Ask who issued the certificate, who accredited that issuer and whether the accreditation covers the relevant standard. Check both links.",
+   "Credentials may belong to an organisation, product, facility or individual. One does not automatically extend to another. A hosting provider's certificate, for example, describes that provider's assessed scope and should not be presented as certification of software running there. Read the holder's name.",
+   "Audits examine evidence against criteria at a point or over a period. Establish who performed the audit, what was sampled and which exceptions were reported. Access to detailed results may require confidentiality terms, which is reasonable to discuss. Note the period covered."
+  ],
+  "sections": [
+   {
+    "h2": "What certification tells a buyer",
+    "body": [
+     "It offers structured evidence about specific controls or processes. It cannot promise that incidents will never happen or that a service meets requirements outside the assessed boundary.",
+     "Ask what the boundary excludes. Optional features, subcontracted services or particular regions may fall outside the assessment, and those could be the parts you intend to use. A scope statement read alongside your own data flow makes such gaps visible."
+    ]
+   },
+   {
+    "h2": "Keeping evidence useful",
+    "body": [
+     "Record the document checked, its scope, expiry and the date of verification. Review again at renewal or after major changes. If no certification is available, ask focused questions about the controls you need and decide whether other evidence is adequate for your level of risk.",
+     "Avoid asking only for a named certificate without knowing why. Describe the risk you want addressed, since a different form of evidence may cover it well, and decide which requirements are mandatory because of contracts or rules that apply to you."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is self-assessment the same as certification?",
+    "a": "No. A self-assessment is the organisation's own declaration, while certification involves an external body."
+   },
+   {
+    "q": "Can a certificate expire or be withdrawn?",
+    "a": "Yes, so confirm current status instead of relying on an older copy."
+   }
+  ]
+ },
+ "trust/responsible-disclosure": {
+  "intro": "Responsible disclosure is a coordinated way to report a suspected security weakness so it can be examined before details spread.",
+  "topics": [
+   "Reporting guidelines explain what is in scope, what testing is permitted and what information helps. Without clear authorisation, do not probe a system. A report usually benefits from affected location, steps observed and possible effect, with minimal sensitive data. Read scope twice.",
+   "A reporting channel is the designated route for receiving security concerns. Confirm that it is genuine and suitable for confidential details. If no channel is published, use an official contact route to ask where to send information before including technical specifics.",
+   "Security researchers investigate weaknesses and report findings. Good conduct includes staying within permission, avoiding disruption, not viewing or retaining other people's data and allowing coordination. A disclosure policy should be read carefully, since it may not grant protection for every action.",
+   "Vulnerabilities are flaws or weaknesses that could be exploited to cause harm. Severity depends on access required, affected data and likely consequences. A suspected issue still needs confirmation, so describe observations accurately and separate them from assumptions about impact. Avoid exaggerating them."
+  ],
+  "sections": [
+   {
+    "h2": "Why coordinated reporting helps",
+    "body": [
+     "Private, structured communication gives the responsible organisation a chance to reproduce a problem, reduce risk and inform affected people, while limiting opportunities for misuse of unfixed details.",
+     "It benefits users too, who rely on weaknesses being handled calmly and in order. Reporters should expect that verification takes some effort, and clear, reproducible information usually makes that work easier than a bare claim that something is unsafe."
+    ]
+   },
+   {
+    "h2": "Reporting with care",
+    "body": [
+     "Stop testing once enough is known to describe the concern. Do not demand payment or assume a reward exists. Keep a record of what was sent and when, protect any evidence and ask about disclosure expectations before publishing technical information about the weakness.",
+     "Use a test account and your own data where testing is permitted. Never alter or delete records, interrupt service or pressure individuals for access. If instructions are ambiguous, ask first and wait for a written answer before taking further steps."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does a disclosure route mean testing is allowed?",
+    "a": "Not by itself. Permission and limits must be clearly stated, and unauthorised testing may have consequences."
+   },
+   {
+    "q": "What if sensitive data is seen accidentally?",
+    "a": "Stop, avoid copying or sharing it, and mention the exposure in the report without including the data."
+   }
+  ]
+ }
+}

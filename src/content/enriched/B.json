@@ -1,0 +1,1472 @@
+{
+ "knowledge-base": {
+  "_module": {
+   "sections": [
+    {
+     "h2": "How the knowledge base is organised",
+     "body": [
+      "The Knowledge Base is where Servexa keeps written knowledge: guides, FAQs, release notes, root cause analyses and any categories you add yourself. Everyone can read and search it, while only the owning team and administrators add or change articles. The Knowledge Center tabs separate articles by kind, and Article types lets you switch between them, with a count shown on each tab.",
+      "Finding an article starts with Search, which accepts a title, a KB number or a tag. From there you can narrow the list with Application, Filters, Sort and Only mine, and each applied filter appears as a chip you can remove. Because your filters stay in the address, you can share the link with a colleague."
+     ]
+    },
+    {
+     "h2": "Writing and reviewing",
+     "body": [
+      "Authors begin with New article or Import a document, then work through Title, Type and application, Who can read it and, for an RCA, the Root cause analysis fields (editor). Save and submit keeps a draft or sends it to a reviewer, and Publish or request changes is how that reviewer decides. Article actions shows only what you may do at that moment.",
+      "Readers see The article with its Article body, then Files, Details, Linked records, Version history and Reader feedback. Their Was it helpful? vote feeds the figures described in How the knowledge base is doing."
+     ]
+    },
+    {
+     "h2": "Measuring what works",
+     "body": [
+      "The reporting side of the module covers Deflection signal and Rankings and breakdowns, with a Date range that sets the period the figures cover. It shows which articles are viewed, which ones readers rated not helpful and which searches found nothing. Those lists point to the articles worth rewriting and the ones worth writing next, which brings you back to New article."
+     ]
+    }
+   ],
+   "faq": []
+  },
+  "new-article": {
+   "sections": [
+    {
+     "h2": "Starting a draft",
+     "body": [
+      "New article is where you write an article from scratch. The page works as a draft first: you can save it at any time and come back to it later, and you submit it for review only when it is ready. The text states plainly that this is the sequence: write, save a draft whenever you want, then submit.",
+      "Writing happens in the body, where you use markdown and can check the result with Preview. The details that describe the article sit alongside it, and the topics Title, Type and application and Who can read it explain those choices one by one."
+     ]
+    },
+    {
+     "h2": "Where it sits in the module",
+     "body": [
+      "If your starting point is an existing document rather than a blank page, Import a document turns a file into a draft instead. Either route ends in the same place, so the steps in Save and submit apply to both. Attachments such as screenshots can be added through Files once the draft is saved.",
+      "After submission a reviewer uses Publish or request changes. In the meantime the article waits in the Review queue, which shows a count of how many articles are waiting for approval."
+     ]
+    },
+    {
+     "h2": "What to know before you begin",
+     "body": [
+      "Check that you are allowed to add articles. Only the owning team and administrators add or change articles in a section, as described in Who keeps this section. Everyone else can read and search, but not write.",
+      "Decide early who the article is for. A customer article can be read by customers once it is published, so internal details do not belong in it."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I stop halfway and finish later?",
+     "a": "Yes. You can save a draft at any time and submit it for review when it is ready."
+    },
+    {
+     "q": "Who reviews a new article?",
+     "a": "It is sent to a reviewer when you submit it. The reviewer can publish it or send it back with a comment."
+    },
+    {
+     "q": "Do I have to start from a blank page?",
+     "a": "No. Import a document can turn a Word, PDF, Markdown or text file into a draft article instead."
+    }
+   ]
+  },
+  "import-a-document": {
+   "sections": [
+    {
+     "h2": "From a file to a draft",
+     "body": [
+      "Import a document converts an existing file into a draft article. It accepts Word, PDF, Markdown or text files, so material that already exists outside Servexa does not have to be retyped from scratch.",
+      "The result is a draft, not a published article. Like a draft you wrote yourself, it is something you continue working on, and it only moves forward when you submit it."
+     ]
+    },
+    {
+     "h2": "The original stays with the article",
+     "body": [
+      "The original file is kept with the article. That means the source you imported from remains available next to the converted text, which is useful when you want to compare the draft with what you started from.",
+      "Other attachments, such as screenshots and documents, are described under Files and can be added once the draft is saved."
+     ]
+    },
+    {
+     "h2": "Where to go next",
+     "body": [
+      "After importing, open the draft and work through the same steps as for New article: set the Title, choose the Type and application, decide Who can read it, then use Save and submit. Read the converted text in the body before you submit it, because that is what a reviewer will read.",
+      "Your role matters here as well. Only the owning team and administrators add or change articles, as covered in Who keeps this section, so the option is meant for those who may write in the section."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Which file types can I import?",
+     "a": "Word, PDF, Markdown or text files."
+    },
+    {
+     "q": "Is the original file kept?",
+     "a": "Yes. The original file is kept with the article."
+    },
+    {
+     "q": "Does importing publish the article?",
+     "a": "No. It creates a draft article, which you can then submit for review."
+    }
+   ]
+  },
+  "knowledge-center-tabs": {
+   "sections": [
+    {
+     "h2": "Four tabs, four owners",
+     "body": [
+      "The Knowledge Center is divided into tabs. Articles holds the general articles. FAQ is kept by the Development Team. Common Issues & RCA is kept by the Support Team. Release Notes shows what shipped, newest first.",
+      "Knowing which team keeps a tab tells you where an answer is likely to come from and which team to ask about its content."
+     ]
+    },
+    {
+     "h2": "Tabs and article kinds",
+     "body": [
+      "The tabs sit alongside Article types, where you switch between guides, FAQs, release notes and other kinds, including your own categories. Each tab shows its count, so you can see at a glance how much it contains.",
+      "If you want a tab of your own, the Categories control lets you add, rename or remove category tabs."
+     ]
+    },
+    {
+     "h2": "What to know",
+     "body": [
+      "Reading is open to everyone, but editing follows the ownership shown here. Who keeps this section explains that only the owning team and administrators add or change articles.",
+      "Inside any tab you can still use Search, Application and Filters to narrow the list down to what you need."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Who maintains the FAQ tab?",
+     "a": "The Development Team keeps the FAQ."
+    },
+    {
+     "q": "Who maintains Common Issues & RCA?",
+     "a": "The Support Team keeps it."
+    },
+    {
+     "q": "How are Release Notes ordered?",
+     "a": "They show what shipped, newest first."
+    }
+   ]
+  },
+  "who-keeps-this-section": {
+   "sections": [
+    {
+     "h2": "Open to read, limited to edit",
+     "body": [
+      "Everyone can read and search the Knowledge Base. Adding or changing articles is limited to the owning team and administrators. That arrangement keeps each section accountable to the team that owns it.",
+      "The owner differs by tab, as described in Knowledge Center tabs: the Development Team keeps the FAQ and the Support Team keeps Common Issues & RCA."
+     ]
+    },
+    {
+     "h2": "What this means in practice",
+     "body": [
+      "If you are not on the owning team, you will not be offered the editing options. Article actions follows the same principle by showing only what you may do right now, and the row menu in the list edits or deletes only where you may.",
+      "Readers can still contribute indirectly. The Was it helpful? vote tells the authors which articles need work."
+     ]
+    },
+    {
+     "h2": "When you want a change",
+     "body": [
+      "If you spot a problem in an article you cannot edit, your helpful vote is the signal available to you. Reader feedback shows what readers said when they voted, for the author and reviewers.",
+      "Administrators sit alongside the owning team as the other people who can add or change articles."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can anyone read the Knowledge Base?",
+     "a": "Yes. Everyone can read and search it."
+    },
+    {
+     "q": "Who can change articles?",
+     "a": "Only the owning team and administrators."
+    }
+   ]
+  },
+  "article-types": {
+   "sections": [
+    {
+     "h2": "Switching between kinds",
+     "body": [
+      "Article types lets you switch between guides, FAQs, release notes and the other kinds of article. It also includes your own categories, so the set of types is not fixed.",
+      "Each tab shows its count, which tells you how many articles of that kind exist."
+     ]
+    },
+    {
+     "h2": "Types and the rest of the page",
+     "body": [
+      "The type is chosen when an article is written, as covered in Type and application. The same type then appears in The article header beside its status and visibility.",
+      "Your own categories are managed through Categories, where you can add, rename or remove category tabs. The reporting in Rankings and breakdowns includes article counts by type."
+     ]
+    },
+    {
+     "h2": "Using it well",
+     "body": [
+      "Pick the type that matches how readers will look for the content. Release notes, for example, have their own tab in Knowledge Center tabs, listed newest first.",
+      "Filters can also narrow the list by type, so the same classification serves both browsing and filtering."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I add my own categories?",
+     "a": "Yes. You can add, rename or remove your own category tabs."
+    },
+    {
+     "q": "Where do I see how many articles each type has?",
+     "a": "Each tab shows its count."
+    }
+   ]
+  },
+  "the-article": {
+   "sections": [
+    {
+     "h2": "What the header tells you",
+     "body": [
+      "An article opens with a header. It shows its type, status and visibility, the title, its number, the application, the author, when it was published and how many times it was viewed. Below that come the summary and tags.",
+      "This makes it easy to judge at once what you are looking at and whether it is current."
+     ]
+    },
+    {
+     "h2": "Related parts of the view",
+     "body": [
+      "The text itself is covered in Article body, and the actions available to you are covered in Article actions. Further down you find Files, Details, Linked records, Version history and Reader feedback.",
+      "Details repeats the author, version, views, helpful votes and when the article was last updated."
+     ]
+    },
+    {
+     "h2": "Practical notes",
+     "body": [
+      "The number is the KB number that you can type into Search. Tags, up to 20 per article, help people find it.",
+      "Status shows where the article is in its life, counted as drafts, in review, published or archived in Articles by status."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I search by the article number?",
+     "a": "Yes. Search accepts a KB number."
+    },
+    {
+     "q": "How many tags can an article have?",
+     "a": "Up to 20."
+    }
+   ]
+  },
+  "article-actions": {
+   "sections": [
+    {
+     "h2": "Only what you may do",
+     "body": [
+      "Article actions covers the things you can do with an article: edit a draft, submit it for review, publish it or send it back, archive it, or start a new version. The list is not the same for everyone, because only what you may do right now is shown.",
+      "If an action you expect is missing, the reason is your permissions or the article's current state."
+     ]
+    },
+    {
+     "h2": "How the actions connect",
+     "body": [
+      "Editing and submitting are the author's steps, described in Save and submit. Publishing or sending back belongs to the reviewer, as covered in Publish or request changes. Starting a new version adds to the Version history of the article.",
+      "Archiving is the end of an article's active life and is counted in Articles by status."
+     ]
+    },
+    {
+     "h2": "Before you act",
+     "body": [
+      "Submitting locks the article while it is reviewed, and you cannot review an article you wrote yourself. Check these limits before you plan who does what.",
+      "Who keeps this section explains who is allowed to change articles in the first place."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Why do I not see a Publish option?",
+     "a": "Only what you may do right now is shown, so an action you cannot take is not offered."
+    },
+    {
+     "q": "How do I change a published article?",
+     "a": "Start a new version."
+    }
+   ]
+  },
+  "article-body": {
+   "sections": [
+    {
+     "h2": "The content itself",
+     "body": [
+      "Article body is the article proper, the text readers come for. In the editor you write it in markdown, and Preview shows exactly what readers will see.",
+      "For a root-cause analysis, structured sections appear below the text."
+     ]
+    },
+    {
+     "h2": "Related pieces",
+     "body": [
+      "Above the body sits the header described in The article. Below it are the Files attached to the article and the Was it helpful? vote.",
+      "The structured RCA sections are described in Root cause analysis (article view)."
+     ]
+    },
+    {
+     "h2": "Writing guidance",
+     "body": [
+      "Give the article a clear Title first, since that is what people search for. Then use Preview to check the result before you move to Save and submit.",
+      "Attachments can be added only once the draft is saved, so save first if you want to include screenshots."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What format is the body written in?",
+     "a": "Markdown, with Preview showing what readers will see."
+    },
+    {
+     "q": "What appears under an RCA body?",
+     "a": "Its structured sections."
+    }
+   ]
+  },
+  "root-cause-analysis-article-view": {
+   "sections": [
+    {
+     "h2": "What readers see",
+     "body": [
+      "In the article view, a root cause analysis presents four things: root cause, impact, resolution and prevention. It also shows the tickets it was written for.",
+      "That turns an incident into a record people can read and search."
+     ]
+    },
+    {
+     "h2": "Link to the editor side",
+     "body": [
+      "Authors fill in these fields in Root cause analysis fields (editor), where all four are needed before submission. The article view is the reader-facing result of that form.",
+      "The tickets sit alongside other items you will find under Linked records."
+     ]
+    },
+    {
+     "h2": "Where to find them",
+     "body": [
+      "RCAs live under the Common Issues & RCA tab, kept by the Support Team, as explained in Knowledge Center tabs.",
+      "The structured sections are shown below the text of the Article body."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What sections does an RCA show?",
+     "a": "Root cause, impact, resolution and prevention."
+    },
+    {
+     "q": "Does it show related tickets?",
+     "a": "Yes. It shows the tickets it was written for."
+    }
+   ]
+  },
+  "title": {
+   "sections": [
+    {
+     "h2": "Why the title matters",
+     "body": [
+      "A clear title is what people search for and see in the list. It is the first thing a reader judges an article by.",
+      "Write it so a reader could recognise their problem from the title alone."
+     ]
+    },
+    {
+     "h2": "What sits below it",
+     "body": [
+      "Below the title come the article type, application, module and category that decide where the article is found. They are covered in Type and application.",
+      "Search matches a title, a KB number or a tag, so a descriptive title and useful tags work together."
+     ]
+    },
+    {
+     "h2": "Keep in mind",
+     "body": [
+      "The title appears in The article header and in the rows of the list. Because only those allowed can edit an article, choose it carefully before Save and submit.",
+      "Reviewers meet it first when the article arrives in the Review queue."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is the title searchable?",
+     "a": "Yes. People search for it and see it in the list."
+    },
+    {
+     "q": "What decides where an article is found?",
+     "a": "The article type, application, module and category below the title."
+    }
+   ]
+  },
+  "type-and-application": {
+   "sections": [
+    {
+     "h2": "Two choices",
+     "body": [
+      "Pick the article type, or one of your own categories, and then the application. The type decides which tab the article belongs under, as in Article types.",
+      "The application ties the article to a product. Leave it empty for an article that applies to all of them."
+     ]
+    },
+    {
+     "h2": "How it helps readers",
+     "body": [
+      "On the list, Application shows only the articles for one application, so setting it correctly lets readers filter. Linked records also shows the applications an article is linked to.",
+      "The type shows up again as a filter in Filters."
+     ]
+    },
+    {
+     "h2": "Before saving",
+     "body": [
+      "Set both choices before you move on to Who can read it. If the article concerns every application, leave the application empty rather than picking one to fill the field.",
+      "Your own categories come from Categories."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What if the article applies to every application?",
+     "a": "Leave the application empty."
+    },
+    {
+     "q": "Can I use my own category as the type?",
+     "a": "Yes. You can pick the article type or one of your categories."
+    }
+   ]
+  },
+  "who-can-read-it": {
+   "sections": [
+    {
+     "h2": "Two audiences",
+     "body": [
+      "Visibility decides who reads the article. Staff only keeps it internal. The other option also lets the customers of the chosen application read it once it is published.",
+      "The setting is shown in the header described in The article."
+     ]
+    },
+    {
+     "h2": "A caution",
+     "body": [
+      "Do not put internal details in a customer article. Once published, customers of that application can read it, so check the body before you submit.",
+      "Reviewers decide in Publish or request changes, so their check is a second look, not a substitute for your own."
+     ]
+    },
+    {
+     "h2": "Where it appears",
+     "body": [
+      "Filters can narrow the list by visibility, and the list shows a visibility heading for each row. That helps you see which articles are open to customers.",
+      "Customer visibility is tied to the application you chose in Type and application."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can customers see every article?",
+     "a": "No. Customers of the chosen application can read an article only when it is set for them and published."
+    },
+    {
+     "q": "Can internal details go in a customer article?",
+     "a": "No. Do not put internal details in one."
+    }
+   ]
+  },
+  "root-cause-analysis-fields-editor": {
+   "sections": [
+    {
+     "h2": "Four required fields",
+     "body": [
+      "An RCA needs a root cause, impact, resolution and prevention before it can be submitted. Those four fields are the minimum for submission.",
+      "This gives every RCA the same shape."
+     ]
+    },
+    {
+     "h2": "Related views",
+     "body": [
+      "Readers see the result in Root cause analysis (article view). Authors work in the editor alongside Title and Type and application.",
+      "Once the fields are complete, use Save and submit."
+     ]
+    },
+    {
+     "h2": "Notes",
+     "body": [
+      "Save draft keeps your work, so you can return to complete the fields later. The requirement applies when you submit.",
+      "RCAs belong with the Support Team's Common Issues & RCA tab."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Which fields must I complete?",
+     "a": "Root cause, impact, resolution and prevention."
+    },
+    {
+     "q": "Can I submit without them?",
+     "a": "No. An RCA needs all four before it can be submitted."
+    }
+   ]
+  },
+  "save-and-submit": {
+   "sections": [
+    {
+     "h2": "Two buttons",
+     "body": [
+      "Save draft keeps your work. Submit for review sends the article to a reviewer and locks it while it is reviewed.",
+      "Use the first as often as you like and the second when you are finished."
+     ]
+    },
+    {
+     "h2": "What follows",
+     "body": [
+      "The reviewer decides in Publish or request changes. Articles that are waiting appear in the Review queue.",
+      "Article actions shows submission only when you may do it."
+     ]
+    },
+    {
+     "h2": "What to know",
+     "body": [
+      "Because submitting locks the article, finish your edits first. Files can be attached once the draft is saved.",
+      "For an RCA, the Root cause analysis fields (editor) must be complete before you submit."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does submitting lock the article?",
+     "a": "Yes, while it is reviewed."
+    },
+    {
+     "q": "How do I keep unfinished work?",
+     "a": "Use Save draft."
+    }
+   ]
+  },
+  "publish-or-request-changes": {
+   "sections": [
+    {
+     "h2": "The reviewer's choice",
+     "body": [
+      "Publish makes the article visible to its readers. Request changes sends it back to the author with your comment.",
+      "Waiting articles appear in the Review queue, where each card opens the article so you can read it first."
+     ]
+    },
+    {
+     "h2": "Limits",
+     "body": [
+      "You cannot review an article you wrote yourself. This keeps the review independent of the author.",
+      "Authors reach this step after Save and submit."
+     ]
+    },
+    {
+     "h2": "Writing a good comment",
+     "body": [
+      "Because the comment goes back to the author, make it specific. Reader feedback is available as further input.",
+      "Check visibility too: see Who can read it."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I approve my own article?",
+     "a": "No. You cannot review an article you wrote yourself."
+    },
+    {
+     "q": "What happens on Request changes?",
+     "a": "The article goes back to the author with your comment."
+    }
+   ]
+  },
+  "how-the-knowledge-base-is-doing": {
+   "sections": [
+    {
+     "h2": "The headline figures",
+     "body": [
+      "This view shows published articles, views, the helpful ratio, searches, searches with no result and how often a search led to an article.",
+      "Together they describe how well the Knowledge Base is used."
+     ]
+    },
+    {
+     "h2": "Related views",
+     "body": [
+      "Choose the period with Date range. Deflection signal and Rankings and breakdowns go deeper, and the lists Searches with no result and Needs attention point to action.",
+      "Analytics covers views, helpful votes and searches."
+     ]
+    },
+    {
+     "h2": "Reading it",
+     "body": [
+      "Searches with no result show what people looked for and did not find, which are the articles worth writing next. Needs attention lists articles readers rated not helpful, which are the ones to rewrite.",
+      "Authors can act on both through New article."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does it show failed searches?",
+     "a": "Yes. It shows searches with no result."
+    },
+    {
+     "q": "Can I change the period?",
+     "a": "Yes, with Date range."
+    }
+   ]
+  },
+  "deflection-signal": {
+   "sections": [
+    {
+     "h2": "What it measures",
+     "body": [
+      "Deflection signal shows how often the suggestions displayed while someone writes a ticket were opened, and found helpful afterwards.",
+      "It links the Knowledge Base to the moment a ticket is written."
+     ]
+    },
+    {
+     "h2": "Place in the reporting",
+     "body": [
+      "It is one part of How the knowledge base is doing, next to Rankings and breakdowns.",
+      "Use Date range to set the period the figures cover."
+     ]
+    },
+    {
+     "h2": "Interpreting it",
+     "body": [
+      "A suggestion that is opened and then found helpful shows the article served the person writing the ticket. Articles readers rated not helpful appear under Needs attention.",
+      "Clear titles help here, as covered in Title."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Where do the suggestions appear?",
+     "a": "While someone writes a ticket."
+    },
+    {
+     "q": "What two things does it track?",
+     "a": "How often suggestions were opened, and how often they were found helpful afterwards."
+    }
+   ]
+  },
+  "rankings-and-breakdowns": {
+   "sections": [
+    {
+     "h2": "The lists",
+     "body": [
+      "Rankings and breakdowns shows most viewed, top searches, the articles that need attention, the helpful ratio per article and the article counts by status and type.",
+      "Each list answers a different question about the content."
+     ]
+    },
+    {
+     "h2": "Connections",
+     "body": [
+      "Needs attention lists articles readers rated not helpful. Articles by status counts drafts, in review, published and archived. The types come from Article types.",
+      "Searches with no result sits nearby."
+     ]
+    },
+    {
+     "h2": "Using them",
+     "body": [
+      "Start with Needs attention to find rewrites, then check the top searches to see what people look for. Set the period with Date range.",
+      "Pair this with How the knowledge base is doing."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does needs attention mean?",
+     "a": "Articles that readers rated not helpful."
+    },
+    {
+     "q": "Can I see counts by status?",
+     "a": "Yes. Articles by status counts drafts, in review, published and archived."
+    }
+   ]
+  }
+ },
+ "claude-plugin-guide": {
+  "_module": {
+   "sections": [
+    {
+     "h2": "From setup to integration",
+     "body": [
+      "The Claude plugin guide is for developers who connect an application to Servexa with the Servexa Claude plugin, against the active version. Integrate with the Claude plugin describes the whole path. One-time setup and Regular use cover the commands, and Good to know lists the habits to keep. The plugin reads the live contract, so nothing is downloaded or replaced by hand.",
+      "Because the guide changes between releases, the rest of the module is about knowing which version is active and what changed in it."
+     ]
+    },
+    {
+     "h2": "Versions and activation",
+     "body": [
+      "Versions lists each version with its state, when it was published and became active, and a one-line summary. Waiting for activation covers a newly recorded version that has not passed its checks, and Activation shows how many checks passed. View, Download, Compare opens a version, saves its text or compares it. Facts and Release notes and technical details describe a version, and Download Latest MD saves exactly the active one.",
+      "Latest active MD shows the version that connected applications receive now, with its status."
+     ]
+    },
+    {
+     "h2": "Comparing and reviewing",
+     "body": [
+      "A comparison starts with From and To and shows a Summary, Affected areas and guidance, The changed lines and the folded Version numbers and changelog. For one application, This application and this version states what changed since its last integrated version, Brief and download hands it to developers, and This application in Servexa, Status and notes, Check your own files and Checklist help record and verify the work."
+     ]
+    }
+   ],
+   "faq": []
+  },
+  "integrate-with-the-claude-plugin": {
+   "sections": [
+    {
+     "h2": "What it is for",
+     "body": [
+      "This topic describes how a developer connects an application to Servexa with the Servexa Claude plugin, against the active version. The audience is developers, and the connection is made through the plugin rather than by copying files around.",
+      "The plugin reads the live contract. Nothing is downloaded or replaced by hand."
+     ]
+    },
+    {
+     "h2": "Your route through the module",
+     "body": [
+      "Start with One-time setup, which installs the plugin and connects it to your application. After that, Regular use is how you check whether your repository is current and apply changes on a branch when a new version is released.",
+      "Read Good to know before you begin, since it covers the files to commit and how to treat the guide token."
+     ]
+    },
+    {
+     "h2": "Where the version comes from",
+     "body": [
+      "The version you integrate against is the active one, which you can see in Versions and Latest active MD. A version that has not yet passed its checks, described in Waiting for activation, is not served to connected applications.",
+      "The integration status for your application is recorded in Status and notes."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Who is this for?",
+     "a": "Developers connecting an application to Servexa."
+    },
+    {
+     "q": "Do I download and replace files by hand?",
+     "a": "No. The plugin reads the live contract."
+    },
+    {
+     "q": "Which version do I integrate against?",
+     "a": "The active version."
+    }
+   ]
+  },
+  "one-time-setup": {
+   "sections": [
+    {
+     "h2": "Once per machine",
+     "body": [
+      "Install the plugin once per machine. After that, connect it to your application and build the integration. Each command can be copied with its button, so you do not have to retype it.",
+      "Because this is a one-time step, you will not repeat it for each release."
+     ]
+    },
+    {
+     "h2": "After setup",
+     "body": [
+      "Once the integration is built, use Regular use whenever a new version is released. Keep to the habits listed in Good to know, in particular the two .servexa files the plugin writes.",
+      "Integrate with the Claude plugin gives the wider picture of the connection."
+     ]
+    },
+    {
+     "h2": "Handing over",
+     "body": [
+      "If someone else will do the work, Brief and download lets you copy a brief or download Markdown to give to the application's developers or their coding agent.",
+      "This application in Servexa shows whether a guide token is set for the application."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How often do I install the plugin?",
+     "a": "Once per machine."
+    },
+    {
+     "q": "Can I copy the setup commands?",
+     "a": "Yes. Copy a command with its button."
+    }
+   ]
+  },
+  "regular-use": {
+   "sections": [
+    {
+     "h2": "Staying current",
+     "body": [
+      "Regular use is about checking whether your repository is current. When a new version is released, you apply the changes on a branch.",
+      "Working on a branch keeps the change separate from the rest of your work."
+     ]
+    },
+    {
+     "h2": "Where to look first",
+     "body": [
+      "Versions shows what has been released and which version is active. Compare shows the differences, and This application and this version shows what changed since the last version marked integrated for your application.",
+      "It follows from One-time setup."
+     ]
+    },
+    {
+     "h2": "Recording progress",
+     "body": [
+      "When the changes are applied, record where the application stands in Status and notes. The Checklist gives one item per change to tick off.",
+      "Good to know lists habits to keep while you do this."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What do I do when a new version is released?",
+     "a": "Apply the changes on a branch."
+    },
+    {
+     "q": "What do I check in regular use?",
+     "a": "Whether your repository is current."
+    }
+   ]
+  },
+  "good-to-know": {
+   "sections": [
+    {
+     "h2": "Two habits",
+     "body": [
+      "Commit the two .servexa files the plugin writes. Never paste the guide token into a chat, because it only reads documentation.",
+      "These two points reflect how the plugin works with your repository."
+     ]
+    },
+    {
+     "h2": "Related topics",
+     "body": [
+      "This application in Servexa shows whether a guide token is set for the application. One-time setup is where the plugin is connected.",
+      "Regular use also relies on those files being in your repository."
+     ]
+    },
+    {
+     "h2": "Why it matters",
+     "body": [
+      "Committing the files keeps them with your code. Keeping the token out of chats matters because the token exists to read documentation and is not meant to be shared.",
+      "Treat it as a credential for that purpose."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How many .servexa files does the plugin write?",
+     "a": "Two, and you should commit them."
+    },
+    {
+     "q": "What does the guide token do?",
+     "a": "It only reads documentation, and you should never paste it into a chat."
+    }
+   ]
+  },
+  "waiting-for-activation": {
+   "sections": [
+    {
+     "h2": "A candidate version",
+     "body": [
+      "This is a newly recorded version that has not passed its activation checks yet. It is not served to connected applications until it is activated.",
+      "Connected applications keep receiving the active version in the meantime."
+     ]
+    },
+    {
+     "h2": "Connections",
+     "body": [
+      "Activation shows how many checks passed for a candidate. Versions lists the state of each version, and Latest active MD shows the one in use now.",
+      "View, Download, Compare opens the details and the checks."
+     ]
+    },
+    {
+     "h2": "What may happen next",
+     "body": [
+      "Administrators can run the checks now, reject a candidate or roll back to an earlier version, as described under Activation.",
+      "Rejected texts are hidden by default and can be shown to see why they were refused."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is a waiting version served to applications?",
+     "a": "No, not until it is activated."
+    },
+    {
+     "q": "What is a waiting version?",
+     "a": "A newly recorded version that has not passed its activation checks yet."
+    }
+   ]
+  },
+  "download-latest-md": {
+   "sections": [
+    {
+     "h2": "Exactly the active version",
+     "body": [
+      "Download Latest MD saves exactly the active version as a Markdown file, where your role may download it.",
+      "It matches what connected applications receive now."
+     ]
+    },
+    {
+     "h2": "Related topics",
+     "body": [
+      "Latest active MD shows the version and its status. Facts gives its checksum and size, and Brief and download offers further downloads for handing work over.",
+      "Versions lists every version if you need an earlier one."
+     ]
+    },
+    {
+     "h2": "What to know",
+     "body": [
+      "Whether you see the download depends on your role. If you need to see differences instead, use Compare from View, Download, Compare.",
+      "The text you get is the active version, not a candidate."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Which version does it download?",
+     "a": "Exactly the active version."
+    },
+    {
+     "q": "In what format?",
+     "a": "A Markdown file."
+    }
+   ]
+  },
+  "facts": {
+   "sections": [
+    {
+     "h2": "The record of a version",
+     "body": [
+      "Facts shows the version, its status, when it was recorded and activated, its size and its SHA-256 checksum.",
+      "It identifies a version precisely."
+     ]
+    },
+    {
+     "h2": "Related topics",
+     "body": [
+      "Release notes and technical details adds the notes and the internal revision and build. Download Latest MD gives the text, and Versions has a row for every version.",
+      "Activation covers the checks a candidate must pass."
+     ]
+    },
+    {
+     "h2": "Using it",
+     "body": [
+      "The size and checksum help you tell that you hold the same text as the one recorded.",
+      "The dates show when the version was recorded and when it became active."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is a checksum included?",
+     "a": "Yes, a SHA-256 checksum."
+    },
+    {
+     "q": "Which dates are shown?",
+     "a": "When the version was recorded and activated."
+    }
+   ]
+  },
+  "release-notes-and-technical-details": {
+   "sections": [
+    {
+     "h2": "Two things to open",
+     "body": [
+      "You can open the release notes of this version, and the internal revision and build behind it.",
+      "It complements Facts."
+     ]
+    },
+    {
+     "h2": "Related topics",
+     "body": [
+      "Versions includes a one-line summary of the changes for each version, and Summary describes a comparison between two of them.",
+      "Download Latest MD gives the text itself."
+     ]
+    },
+    {
+     "h2": "Using it",
+     "body": [
+      "Read the release notes before you run a comparison, so you know what to look for. The internal revision and build identify what stands behind the version.",
+      "Version numbers and changelog explains why those lines are folded in a comparison."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What can I open here?",
+     "a": "The release notes of this version."
+    },
+    {
+     "q": "What internal details are shown?",
+     "a": "The internal revision and build."
+    }
+   ]
+  },
+  "versions": {
+   "sections": [
+    {
+     "h2": "One row per version",
+     "body": [
+      "Each row shows a version's state, when it was published and became active, and a one-line summary of the changes.",
+      "Together the rows are the history of the guide."
+     ]
+    },
+    {
+     "h2": "Related topics",
+     "body": [
+      "Activation, View, Download, Compare act on these rows. Waiting for activation describes one of the states.",
+      "Rejected texts are hidden by default and can be shown."
+     ]
+    },
+    {
+     "h2": "Using it",
+     "body": [
+      "Look for the active version first, then at what has been recorded after it. Latest active MD names the version connected applications receive now.",
+      "Regular use relies on this list to see whether a new version exists."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does a row show?",
+     "a": "Its state, when it was published and became active, and a one-line summary."
+    },
+    {
+     "q": "Can I see rejected versions?",
+     "a": "Yes. Rejected texts are hidden by default and can be shown."
+    }
+   ]
+  },
+  "activation": {
+   "sections": [
+    {
+     "h2": "Checks for candidates",
+     "body": [
+      "For candidates, Activation shows how many checks passed. Administrators can run the checks now, reject a candidate or roll back to an earlier version.",
+      "Roll back returns to an earlier version."
+     ]
+    },
+    {
+     "h2": "Related topics",
+     "body": [
+      "Waiting for activation describes the state of a candidate. View, Download, Compare shows a version's activation checks, and Versions lists the states.",
+      "Latest active MD shows what is in use now."
+     ]
+    },
+    {
+     "h2": "What to know",
+     "body": [
+      "These actions are for administrators. Rejected texts are hidden by default, and you can show them to see why they were refused.",
+      "Candidates are not served until activated."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Who can reject a candidate?",
+     "a": "Administrators."
+    },
+    {
+     "q": "Can an earlier version be restored?",
+     "a": "Yes. Administrators can roll back to an earlier version."
+    }
+   ]
+  },
+  "view-download-compare": {
+   "sections": [
+    {
+     "h2": "Three actions",
+     "body": [
+      "View opens a version's details and activation checks, Download saves its text, and Compare opens it against the active or previous version.",
+      "They are available for each row in Versions."
+     ]
+    },
+    {
+     "h2": "Related topics",
+     "body": [
+      "Compare leads to From and To, where you choose the two versions. The activation checks shown in View are the ones counted in Activation.",
+      "Download Latest MD saves the active version directly."
+     ]
+    },
+    {
+     "h2": "What to know",
+     "body": [
+      "Downloading depends on your role. The changed lines are shown to people who may download the guide.",
+      "Compare gives a summary first, as described in Summary."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does Compare do?",
+     "a": "It opens the version against the active or previous version."
+    },
+    {
+     "q": "What does View show?",
+     "a": "The version's details and activation checks."
+    }
+   ]
+  },
+  "from-and-to": {
+   "sections": [
+    {
+     "h2": "Choosing two versions",
+     "body": [
+      "Choose the two versions to compare. By default it is the previous version against the active one.",
+      "You can change either side."
+     ]
+    },
+    {
+     "h2": "Related topics",
+     "body": [
+      "Summary and The changed lines follow once the versions are chosen. Layout shows differences side by side or as one unified column.",
+      "You reach this screen from View, Download, Compare."
+     ]
+    },
+    {
+     "h2": "What to know",
+     "body": [
+      "The default suits the latest release. Pick other versions when you want to look at an older change.",
+      "Versions lists what is available."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is the default comparison?",
+     "a": "The previous version against the active one."
+    },
+    {
+     "q": "Can I change the versions?",
+     "a": "Yes. Choose the two versions to compare."
+    }
+   ]
+  },
+  "summary": {
+   "sections": [
+    {
+     "h2": "The overview",
+     "body": [
+      "Summary shows how many lines changed in how many sections, the warnings, the affected integration areas and what developers may need to change.",
+      "It is the first thing to read in a comparison."
+     ]
+    },
+    {
+     "h2": "Related topics",
+     "body": [
+      "Affected areas and guidance explains where the advice comes from, and The changed lines shows the detail. Version numbers and changelog are not counted.",
+      "From and To sets which versions are compared."
+     ]
+    },
+    {
+     "h2": "What to know",
+     "body": [
+      "The summary is based on the guide's changes, not on your code. Use the Checklist to track what you decide to do.",
+      "Check your own files can help you look for the changed terms."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does the summary count?",
+     "a": "How many lines changed in how many sections."
+    },
+    {
+     "q": "Does it list warnings?",
+     "a": "Yes, along with affected integration areas and what developers may need to change."
+    }
+   ]
+  },
+  "affected-areas-and-guidance": {
+   "sections": [
+    {
+     "h2": "Derived from the guide",
+     "body": [
+      "This is derived from the guide's changes only. Servexa cannot see your application's code, so it cannot say whether a change is needed there.",
+      "Treat it as a pointer to where to look."
+     ]
+    },
+    {
+     "h2": "Related topics",
+     "body": [
+      "Summary lists the affected areas. Check your own files lets you search your project for the changed terms, and This application and this version applies the same idea to one application.",
+      "Testing recommendations says what to test once the changes are made."
+     ]
+    },
+    {
+     "h2": "What to know",
+     "body": [
+      "The judgment on whether to change code stays with you and your team.",
+      "Record the outcome in Status and notes."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can Servexa see my application's code?",
+     "a": "No."
+    },
+    {
+     "q": "Is the guidance certain?",
+     "a": "It is derived from the guide's changes only, so it cannot say whether a change is needed in your code."
+    }
+   ]
+  },
+  "the-changed-lines": {
+   "sections": [
+    {
+     "h2": "Blocks of change",
+     "body": [
+      "Each block is a change: removed lines on the left, added lines on the right. It is shown to people who may download the guide.",
+      "Layout can show the same differences as one unified column."
+     ]
+    },
+    {
+     "h2": "Related topics",
+     "body": [
+      "From and To sets the versions. Summary counts the changes, and Version numbers and changelog explains the lines folded away.",
+      "Affected areas and guidance interprets them."
+     ]
+    },
+    {
+     "h2": "What to know",
+     "body": [
+      "Access depends on your right to download the guide. If you cannot see the lines, the Summary still gives the overview.",
+      "Read them together with the Checklist."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Where do removed lines appear?",
+     "a": "On the left, with added lines on the right."
+    },
+    {
+     "q": "Who sees the changed lines?",
+     "a": "People who may download the guide."
+    }
+   ]
+  },
+  "version-numbers-and-changelog": {
+   "sections": [
+    {
+     "h2": "Folded away",
+     "body": [
+      "The version line and changelog entry change with every release, so they are folded here and not counted as an integration change.",
+      "This keeps them from hiding the real differences."
+     ]
+    },
+    {
+     "h2": "Related topics",
+     "body": [
+      "Summary counts only the real changes. The changed lines shows the rest, and Versions lists the numbers.",
+      "Release notes and technical details covers content."
+     ]
+    },
+    {
+     "h2": "What to know",
+     "body": [
+      "They are still there if you open the fold.",
+      "They are simply not treated as work for your application."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Why are they folded?",
+     "a": "They change with every release."
+    },
+    {
+     "q": "Are they counted as integration changes?",
+     "a": "No."
+    }
+   ]
+  },
+  "this-application-and-this-version": {
+   "sections": [
+    {
+     "h2": "For one application",
+     "body": [
+      "This shows what changed since the last version marked integrated for the application, the affected integration areas and what to do about them.",
+      "It turns a general comparison into one for your application."
+     ]
+    },
+    {
+     "h2": "Related topics",
+     "body": [
+      "Brief and download shares the result. Status and notes records progress, and Checklist lists the items. This application in Servexa shows its status.",
+      "Choose the application with the Application selector."
+     ]
+    },
+    {
+     "h2": "What to know",
+     "body": [
+      "Earlier versions of the review are kept read-only, so you can look back at them.",
+      "Check your own files helps you look for the changed terms."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is it compared against?",
+     "a": "The last version marked integrated for the application."
+    },
+    {
+     "q": "What else does it show?",
+     "a": "The affected integration areas and what to do about them."
+    }
+   ]
+  },
+  "brief-and-download": {
+   "sections": [
+    {
+     "h2": "Handing the work over",
+     "body": [
+      "Copy the brief, download it as Markdown, or download the version, and give them to the application's developers or their coding agent.",
+      "There are three ways to hand it over."
+     ]
+    },
+    {
+     "h2": "Related topics",
+     "body": [
+      "This application and this version supplies the content. Download Latest MD is the matching download for the active version.",
+      "Good to know warns that the guide token must not be pasted into a chat."
+     ]
+    },
+    {
+     "h2": "What to know",
+     "body": [
+      "Downloading depends on your role. The brief is the lightest option for passing work on.",
+      "Record the outcome in Status and notes."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Who is the brief for?",
+     "a": "The application's developers or their coding agent."
+    },
+    {
+     "q": "In which format can I download it?",
+     "a": "Markdown."
+    }
+   ]
+  },
+  "this-application-in-servexa": {
+   "sections": [
+    {
+     "h2": "Its record",
+     "body": [
+      "This shows the application's integration status, whether a webhook, public issue code and guide token are set, and the last version marked integrated.",
+      "It is a snapshot of how the application is connected."
+     ]
+    },
+    {
+     "h2": "Related topics",
+     "body": [
+      "Status and notes lets you update the status. Good to know covers the token, and One-time setup is where the connection is made.",
+      "Pick the application with the Application selector."
+     ]
+    },
+    {
+     "h2": "What to know",
+     "body": [
+      "Servexa does not verify the code, so the status reflects what was recorded.",
+      "See Status and notes."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does it show?",
+     "a": "Integration status, whether a webhook, public issue code and guide token are set, and the last version marked integrated."
+    },
+    {
+     "q": "Does Servexa verify the integration?",
+     "a": "No. It records what a person confirmed."
+    }
+   ]
+  },
+  "status-and-notes": {
+   "sections": [
+    {
+     "h2": "Recording the position",
+     "body": [
+      "Record where the application stands, from not started to integrated, with notes. Save it for this version.",
+      "The record is made for the version you are reviewing."
+     ]
+    },
+    {
+     "h2": "A caution",
+     "body": [
+      "Marking it integrated records what a person confirmed; Servexa does not verify it.",
+      "It is a record, not a check."
+     ]
+    },
+    {
+     "h2": "Related topics",
+     "body": [
+      "Checklist gives items to tick off, and This application in Servexa shows the current status.",
+      "Earlier versions are kept read-only."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does Servexa verify that the application is integrated?",
+     "a": "No. It records what a person confirmed."
+    },
+    {
+     "q": "What range of statuses is there?",
+     "a": "From not started to integrated."
+    }
+   ]
+  },
+  "check-your-own-files": {
+   "sections": [
+    {
+     "h2": "Searching locally",
+     "body": [
+      "Choose or paste project files to find lines that mention the contract terms that changed.",
+      "It helps you find places worth reviewing."
+     ]
+    },
+    {
+     "h2": "Privacy",
+     "body": [
+      "It is searched in your browser only. Nothing is uploaded.",
+      "Your files stay with you."
+     ]
+    },
+    {
+     "h2": "Related topics",
+     "body": [
+      "Affected areas and guidance explains why Servexa cannot see your code, and Checklist tracks the work.",
+      "Use it after reading the Summary."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Are my files uploaded?",
+     "a": "No. They are searched in your browser only."
+    },
+    {
+     "q": "What does it find?",
+     "a": "Lines that mention the contract terms that changed."
+    }
+   ]
+  },
+  "checklist": {
+   "sections": [
+    {
+     "h2": "The items",
+     "body": [
+      "One item per change, with what to accept it against. Tick items as they are done; breaking changes are marked.",
+      "It helps you keep track."
+     ]
+    },
+    {
+     "h2": "Related topics",
+     "body": [
+      "Testing recommendations says what to test once the changes are made, and Status and notes records where the application stands.",
+      "Summary gives the overview."
+     ]
+    },
+    {
+     "h2": "What to know",
+     "body": [
+      "Breaking changes are marked, so you can see which ones matter most.",
+      "Work through the items for your application."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How many items are there?",
+     "a": "One item per change."
+    },
+    {
+     "q": "Are breaking changes marked?",
+     "a": "Yes."
+    }
+   ]
+  }
+ }
+}
