@@ -288,8 +288,8 @@ export function Popup() {
       <div className="relative grid md:grid-cols-[500px_1fr]">
         <button type="button" onClick={close} aria-label="Close" className="absolute right-4 top-4 z-10 grid h-10 w-10 place-items-center rounded-full border border-white/15 text-white">✕</button>
 
-        <div className="popup-art hidden md:flex" role="img" aria-label="Illustration of a Servexa ticket list">
-          <p className="popup-pill self-start"><b>Tickets</b> · Live chat · SLAs</p>
+        <div className="popup-art flex" role="img" aria-label="Illustration of a Servexa ticket list">
+          <p className="popup-pill floaty self-start"><b>Tickets</b> · Live chat · SLAs</p>
           <div className="popup-window floaty">
             <p className="flex items-center gap-1.5 border-b border-white/10 px-4 py-3 text-xs text-[#a9b4c6]">
               <i className="h-2.5 w-2.5 rounded-full bg-[#ff5f57]" /><i className="h-2.5 w-2.5 rounded-full bg-[#febc2e]" /><i className="h-2.5 w-2.5 rounded-full bg-[#28c840]" />
@@ -303,7 +303,7 @@ export function Popup() {
           </div>
           <div className="flex items-end justify-between">
             <span className="text-xs text-[#a9b4c6]">Illustrative</span>
-            <p className="popup-pill"><span className="mr-2 inline-block h-2 w-2 rounded-full bg-[#4c9bf0]" /><b>Smart assignment</b></p>
+            <p className="popup-pill floaty" style={{ animationDelay: "1.5s" }}><span className="mr-2 inline-block h-2 w-2 rounded-full bg-[#4c9bf0]" /><b>Smart assignment</b></p>
           </div>
         </div>
 
@@ -314,7 +314,7 @@ export function Popup() {
             <span className="text-lg font-extrabold">{SITE.name}</span>
             <span className="rounded-full bg-[#4c9bf0]/15 px-3 py-1 text-xs font-extrabold uppercase tracking-wide text-[#7db9ff]">Support management</span>
           </div>
-          <h2 id="popup-title" className="mt-7 text-3xl font-extrabold leading-tight sm:text-4xl">Receive, route and resolve <span className="text-[#7db9ff]">every request</span> in one place.</h2>
+          <h2 id="popup-title" className="mt-7 text-3xl font-extrabold leading-tight sm:text-4xl">Receive, route and resolve <span className="popup-grad">every request</span> in one place.</h2>
           <p className="mt-4 leading-relaxed text-[#a9b4c6]">{SITE.description} Start with a free 14-day trial.</p>
           <ul className="mt-5 flex flex-wrap gap-2.5">
             {["Tickets and live chat", "SLA tracking", "Role based access"].map((x) => <li key={x} className="rounded-full border border-white/15 px-3.5 py-1.5 text-sm font-bold">{x}</li>)}

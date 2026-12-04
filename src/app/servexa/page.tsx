@@ -4,6 +4,7 @@ import Logo from "@/components/Logo";
 import { pageMeta } from "@/components/Seo";
 import { Compare, Demo, Engine, HeroCards, Popup, Showcase, StickyBar, Workflow, type Feature } from "@/components/launch/Landing";
 import { Band, Section } from "@/components/launch/Parts";
+import PointerGlow from "@/components/launch/PointerGlow";
 import Typed from "@/components/launch/Typed";
 import { PAGES, SITE } from "@/content/pages";
 import "../launch.css";
@@ -47,6 +48,7 @@ export default function LandingPage() {
   return (
     <div className="landing3d">
       <Popup />
+      <PointerGlow />
       <div className="launch-hero">
         <div className="wrap grid items-center gap-10 py-16 lg:grid-cols-2 lg:py-24">
           <div>

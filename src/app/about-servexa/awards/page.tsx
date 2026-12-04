@@ -1,6 +1,7 @@
 import Icon from "@/components/Icon";
 import { Breadcrumbs, pageMeta } from "@/components/Seo";
 import { Band, Section } from "@/components/launch/Parts";
+import PointerGlow from "@/components/launch/PointerGlow";
 import Typed from "@/components/launch/Typed";
 import { goals, platforms, verifiedAwards } from "@/content/recognition";
 import "../../launch.css";
@@ -10,6 +11,7 @@ export const metadata = pageMeta("/about-servexa/awards", "Recognition | Servexa
 export default function Recognition() {
   return (
     <>
+      <PointerGlow />
       <div className="launch-hero spotlight">
         <div className="wrap grid items-center gap-10 py-16 md:grid-cols-[1fr_auto]">
           <div>
@@ -67,7 +69,7 @@ export default function Recognition() {
           {platforms.map((p) => (
             <li key={p.name} className="card flex flex-wrap items-center gap-4 p-4">
               <span className="icon-chip font-extrabold" aria-hidden="true">{p.mark}</span>
-              <span className="min-w-0 flex-1"><span className="block font-bold">{p.name}</span><span className="block text-sm text-muted">{p.badge}</span></span>
+              <span className="min-w-0 flex-1"><span className="block font-bold">{p.name}</span><span className="block text-sm text-muted">Support management software</span></span>
               <span className="text-sm font-semibold text-muted">No Rating Yet</span>
             </li>
           ))}

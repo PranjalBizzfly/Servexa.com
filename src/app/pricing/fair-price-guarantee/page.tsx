@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Breadcrumbs, pageMeta } from "@/components/Seo";
 import CountryTable from "@/components/launch/CountryTable";
 import { Band, Section } from "@/components/launch/Parts";
+import PointerGlow from "@/components/launch/PointerGlow";
 import Typed from "@/components/launch/Typed";
 import { COUNTRIES, DISCOUNTS_APPROVED, GDP_SOURCE, TIERS, discountLabel } from "@/content/fair-price";
 import "../../launch.css";
@@ -26,8 +27,11 @@ export default function FairPrice() {
   const withData = COUNTRIES.filter((c) => c.gdp !== null).length;
   return (
     <>
+      <PointerGlow />
       <div className="launch-hero">
-        <div className="wrap grid items-center gap-10 py-16 lg:grid-cols-2">
+        <span className="orb -left-10 top-10" aria-hidden="true" />
+        <span className="orb bottom-0 right-10" aria-hidden="true" />
+        <div className="wrap relative grid items-center gap-10 py-16 lg:grid-cols-2">
           <div>
             <Breadcrumbs items={[{ name: "Pricing", href: "/pricing" }, { name: "Fair Price Guarantee", href: "/pricing/fair-price-guarantee" }]} />
             <h1 className="mt-6 text-4xl font-extrabold md:text-6xl"><Typed text="Fair Price" accent="Guarantee" /></h1>

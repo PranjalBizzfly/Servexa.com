@@ -168,3 +168,18 @@
   .orbit-scene, .launch-dialog, .stage3d { transform: none; transition: none; }
   .landing3d .launch-hero::before, .landing3d .launch-hero::after { animation: none; }
 }
+
+/* Popup: tilted screen and gradient words; on phones the visual stacks above the text. */
+.popup-art { perspective: 1100px; }
+.popup-window { rotate: y 10deg; }
+.popup-grad { background: linear-gradient(100deg, #7db9ff, #a99bff 55%, #67e8f9); -webkit-background-clip: text; background-clip: text; color: transparent; }
+@media (max-width: 767px) {
+  .popup-art { min-height: 0; gap: 14px; padding: 68px 14px 16px; border-right: 0; border-bottom: 1px solid rgba(255, 255, 255, .08); }
+  .popup-window { margin-inline: 6px; rotate: y 5deg; }
+}
+
+/* Light that follows the pointer on cards (see PointerGlow). */
+@media (hover: hover) {
+  #main:has(.pointer-glow) .card:hover { background-image: radial-gradient(260px circle at var(--gx, 50%) var(--gy, 50%), color-mix(in srgb, var(--accent) 22%, transparent), transparent 70%); }
+}
+@media (prefers-reduced-motion: reduce) { .popup-window { rotate: none; } }
