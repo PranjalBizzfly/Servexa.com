@@ -46,3 +46,4 @@ research/
 
 .vercel
 .env*
+!.env.example

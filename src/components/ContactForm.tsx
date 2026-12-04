@@ -2,6 +2,7 @@
 import { useRef, useState, type FormEvent } from "react";
 import { FIELDS, validate, validateField, type Errors, type Field, type Values } from "@/lib/validate";
 import { DEFAULT_COUNTRY } from "@/lib/countries";
+import { salesforgeTracking } from "@/lib/salesforge-tracking";
 import CountrySelect from "./CountrySelect";
 
 const LABELS: Record<Field, string> = { name: "Name", email: "Email", phone: "Phone", company: "Company", website: "Website (Optional)", message: "Message" };
@@ -39,7 +40,7 @@ export default function ContactForm() {
     if (focusFirst(validate(values))) return;
     setSending(true);
     try {
-      const res = await fetch("/api/contact", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(values) });
+      const res = await fetch("/api/contact", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...values, ...salesforgeTracking() }) });
       const data: { ok?: boolean; errors?: Errors; message?: string } = await res.json();
       setServerErrors(data.errors ?? {});
       if (data.errors) focusFirst(data.errors);

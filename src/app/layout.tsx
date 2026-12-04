@@ -7,6 +7,7 @@ import Footer from "@/components/Footer";
 import HideOnLanding from "@/components/HideOnLanding";
 import ScrollToggle from "@/components/ScrollToggle";
 import Motion3D from "@/components/Motion3D";
+import SalesforgeTracking from "@/components/SalesforgeTracking";
 import { SITE } from "@/content/pages";
 
 const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
@@ -40,6 +41,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <HideOnLanding><Footer /></HideOnLanding>
         <ScrollToggle />
         <Motion3D />
+        <SalesforgeTracking />
       </body>
     </html>
   );
