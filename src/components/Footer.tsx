@@ -34,25 +34,34 @@ const WHY = ["Every product in one workspace", "Requests routed to the right tea
 
 type Item = { label: string; href: string };
 
-const link = "text-sm leading-snug text-[#a9b4c6] transition-colors hover:text-white";
+// The four standard bottom-bar links; every page exists, so all four are links.
+const BOTTOM_LINKS: Item[] = [
+  { label: "Privacy Policy", href: "/legal/privacy-policy" },
+  { label: "Terms and Conditions", href: "/legal/terms-and-conditions" },
+  { label: "Sitemap", href: "/sitemap.xml" },
+  { label: "API Integration", href: "/technology-ecosystem/api" },
+];
 
 function Heading({ children }: { children: React.ReactNode }) {
   return (
-    <p className="relative border-b border-white/10 pb-5 text-[13px] font-extrabold uppercase tracking-[0.08em] text-white after:absolute after:-bottom-px after:left-0 after:h-0.5 after:w-8 after:bg-[#4c9bf0]">
+    <p className="relative border-b border-white/10 pb-2.5 text-[11px] font-bold uppercase tracking-[0.08em] text-white after:absolute after:-bottom-px after:left-0 after:h-0.5 after:w-6 after:bg-[#4c9bf0]">
       {children}
     </p>
   );
 }
 
+// Same sizes as section 2 (standard §2.5): 13px links at a 21px pitch.
+const groupLink = "block truncate text-[13px] leading-[21px] text-[#a9b4c6] transition-colors hover:text-[#6cb2ff]";
+
 function Column({ title, items, all }: { title: string; items: Item[]; all?: { href: string; count: number } }) {
   return (
-    <nav aria-label={title} className="mb-12 break-inside-avoid">
+    <nav aria-label={title} className="mb-8 break-inside-avoid">
       <Heading>{title}</Heading>
-      <ul className="mt-5 space-y-2.5">
-        {items.map((i) => (<li key={i.href}><Link className={link} href={i.href}>{T(i.label)}</Link></li>))}
+      <ul className="mt-4">
+        {items.map((i) => (<li key={i.href}><Link className={groupLink} href={i.href}>{T(i.label)}</Link></li>))}
       </ul>
       {all && (
-        <Link href={all.href} className="mt-5 inline-block rounded-full border border-[#4c9bf0]/40 px-3.5 py-1.5 text-[13px] font-bold text-[#6cb2ff] hover:bg-[#4c9bf0]/15">
+        <Link href={all.href} className="mt-3 inline-flex h-7 items-center rounded-full border border-[#4c9bf0]/40 px-3 text-[11px] font-semibold text-[#6cb2ff] hover:bg-[#4c9bf0]/15">
           All {all.count} Pages
         </Link>
       )}
@@ -63,17 +72,28 @@ function Column({ title, items, all }: { title: string; items: Item[]; all?: { h
 export default function Footer() {
   const pagesIn = (...g: Group[]) => PAGES.filter((p) => g.includes(p.group)).map((p) => ({ label: p.label, href: `/${p.slug}` }));
   const find = (end: string) => PAGES.find((p) => p.key.endsWith(end))?.slug;
-  const corp = CORP_GROUPS.flat();
   const features = pagesIn("features");
   // Long modules fill the detail columns, so no column ends far above its neighbours.
   const big = [...MODULES].sort((a, b) => b.topics.length - a.topics.length);
-  // Spread the company groups so the five stacks end at about the same height.
-  const stacks = Array.from({ length: 5 }, () => ({ size: 0, groups: [] as typeof CORP_GROUPS }));
-  for (const g of [...CORP_GROUPS].sort((a, b) => b.length - a.length)) {
-    const s = stacks.reduce((min, x) => (x.size < min.size ? x : min));
-    s.groups.push(g);
-    s.size += g.length + 3; // 3 rows for the heading and gap
-  }
+  // Section 2: fixed standard positions, read column by column. Groups not in the standard go last.
+  const layout = [
+    ["About", "Offerings", "Customers", "Resources"],
+    ["Partners and affiliates", "Corporate", "Trust and security"],
+    ["Feedback and reporting", "Support and contact", "Legal"],
+    ["Customer ecosystem", "Business ecosystem", "Technology ecosystem"],
+    ["Corporate ecosystem", "Deals and offers"],
+  ];
+  const placed = new Set(layout.flat());
+  // Pricing pages belong in section 1 (standard §2.2), so the Pricing group is not shown in section 2.
+  const extra = CORP_GROUPS.map((g) => g[0].group).filter((n) => !placed.has(n) && n !== "Pricing");
+  const pricing = (CORP_GROUPS.find((g) => g[0].group === "Pricing") ?? []).map((p) => ({ label: p.label, href: `/${p.slug}` }));
+  const DEAL_ORDER = ["black-friday", "cyber-monday", "11-11-singles-day", "christmas", "new-year", "boxing-day", "year-end-clearance", "easter", "valentines-day", "summer-sale", "spring-sale", "halloween", "world-productivity-day", "back-to-business", "anniversary", "founders-day", "flash-sale", "lifetime-deal", "startup-small-business", "secret-deal"];
+  const dealRank = (key: string) => { const i = DEAL_ORDER.indexOf(key.replace("deals/", "")); return i < 0 ? DEAL_ORDER.length : i; };
+  const s2 = [...layout.flat(), ...extra]
+    .map((n) => CORP_GROUPS.find((g) => g[0].group === n))
+    .filter((g) => g !== undefined)
+    .map((g) => (g[0].group === "Deals and offers" ? [...g].sort((a, b) => dealRank(a.key) - dealRank(b.key)) : g));
+  const s2Columns = layout.map((col, i) => s2.filter((g) => (i === 4 ? !layout.slice(0, 4).flat().includes(g[0].group) : col.includes(g[0].group))));
   const columns = [
     { title: "Features", items: features.slice(0, 8), all: { href: "/features", count: features.length } },
     { title: "Platform", items: pagesIn("platform", "company") },
@@ -84,14 +104,14 @@ export default function Footer() {
       items: m.topics.slice(0, 8).map((t) => ({ label: t.title, href: `/product-guide/${m.slug}/${t.slug}` })),
       all: { href: `/product-guide/${m.slug}`, count: m.topics.length },
     })),
+    // Moved from section 2 and the bottom bar (no Company group in section 1, so it is a grid group of its own).
+    { title: "Pricing", items: [...pricing, { label: "Fair Price Guarantee", href: "/pricing/fair-price-guarantee" }] },
   ];
-  const moduleColumn = (i: number) => {
+  // Balancing (standard §2.3): modules 5 and 6 sit under the side columns' fixed items, so the side columns end near the grid.
+  const sideModule = (i: number) => {
     const m = big[i];
     return m && <Column title={m.name} items={m.topics.slice(0, 8).map((t) => ({ label: t.title, href: `/product-guide/${m.slug}/${t.slug}` }))} all={{ href: `/product-guide/${m.slug}`, count: m.topics.length }} />;
   };
-  const legal = ["privacy", "terms", "cookies"]
-    .map((key) => corp.find((p) => p.key === key || p.key === `legal/${key}`))
-    .filter((p) => p !== undefined);
 
   return (
     <footer className="border-t border-white/10 bg-[#060b14] text-white">
@@ -140,7 +160,7 @@ export default function Footer() {
                 );
               })}
             </ul>
-            <div className="mt-10">{moduleColumn(4)}</div>
+            <div className="mt-10">{sideModule(4)}</div>
           </div>
 
           <div className="grid content-start gap-x-7 sm:grid-cols-2 md:grid-cols-4">
@@ -160,39 +180,51 @@ export default function Footer() {
               <Link href="/company/contact-sales" className="rounded-full border border-white/20 py-3 text-center text-sm font-extrabold hover:border-[#4c9bf0]">Talk To Sales →</Link>
               <a href={SITE.app.login} className="flex items-center justify-between rounded-full bg-linear-to-r from-[#1268d0] to-[#0a3a75] px-6 py-4 text-sm font-extrabold uppercase tracking-wide">Sign In <span aria-hidden="true">↗</span></a>
             </div>
-            {moduleColumn(5)}
+            {sideModule(5)}
           </div>
         </div>
 
-        <div className="grid items-start gap-x-10 border-t border-white/10 pt-14 pb-4 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-5">
-          {stacks.map((s, i) => (<div key={i}>{s.groups.map((pages) => (
-            <Column key={pages[0].group} title={pages[0].group} items={pages.map((p) => ({ label: p.label, href: `/${p.slug}` }))} />
-          ))}</div>))}
+        {/* desktop: 5 fixed columns; narrower: one flow in reading order (3 columns, then 1) */}
+        <div className="grid items-start gap-x-10 border-t border-white/10 pt-10 pb-12 md:grid-cols-3 xl:grid-cols-5">
+          {s2Columns.map((col, i) => (
+            <div key={i} className="contents xl:block">
+              {col.map((pages) => (
+                <nav key={pages[0].group} aria-label={pages[0].group} className="mb-8 xl:last:mb-0">
+                  <Heading>{pages[0].group}</Heading>
+                  <ul className="mt-4">
+                    {pages.map((p) => (<li key={p.slug}><Link className={groupLink} href={`/${p.slug}`}>{T(p.label)}</Link></li>))}
+                  </ul>
+                </nav>
+              ))}
+            </div>
+          ))}
         </div>
       </div>
 
-      <div className="border-y border-white/10 bg-black">
-        <div className="mx-auto flex max-w-[1835px] flex-wrap items-center justify-between gap-4 px-5 py-4 sm:px-10 xl:px-16">
-          <ul className="flex flex-wrap items-center gap-x-4 gap-y-2">
-            {legal.map((p) => (<li key={p.slug}><Link className={link} href={`/${p.slug}`}>{T(p.label)}</Link></li>))}
-            <li><Link className={link} href="/explore">Explore All Pages</Link></li>
-            <li><Link className={link} href="/servexa">Servexa Overview</Link></li>            <li><Link className={link} href="/pricing/fair-price-guarantee">Fair Price Guarantee</Link></li>
-            <li><Link className={link} href="/sitemap.xml">Sitemap</Link></li>
-            <li><a className={link} href={SITE.app.login}>Sign In</a></li>
-          </ul>
-          <div className="flex flex-wrap items-center gap-2">
-            <p className="mr-1 text-xs font-extrabold uppercase tracking-widest text-[#a9b4c6]">We Accept</p>
-            {CARDS.map((c) => (
-              <svg key={c.name} viewBox="0 0 50 32" role="img" aria-label={c.name} className={`h-8 w-[50px] rounded-md ${c.bg}`}>{c.art}</svg>
+      {/* Bottom bar (header-footer standard §4.1). Row 1: WE ACCEPT + cards, centred. Row 2: copyright left, Made with mengo.si centred, the four standard links right. */}
+      <div className="border-t border-white/10 bg-black">
+        <div className="mx-auto flex max-w-[1835px] flex-wrap items-center justify-center gap-2 px-5 py-3.5 sm:px-10 xl:px-16">
+          <p className="mr-2 text-[11px] font-bold uppercase tracking-[0.08em] text-[#a9b4c6]">We Accept</p>
+          {CARDS.map((c) => (
+            <svg key={c.name} viewBox="0 0 50 32" role="img" aria-label={c.name} className={`h-8 w-[50px] rounded-md ${c.bg}`}>{c.art}</svg>
+          ))}
+        </div>
+      </div>
+
+      <div className="border-t border-white/10 bg-black">
+        <div className="mx-auto grid max-w-[1835px] items-center justify-items-center gap-2 px-5 py-3.5 text-sm text-[#a9b4c6] sm:px-10 lg:grid-cols-[1fr_auto_1fr] xl:px-16">
+          <p className="order-2 lg:order-1 lg:justify-self-start">© {new Date().getFullYear()} Servexa. All Rights Reserved.</p>
+          <p className="order-3 font-bold text-white lg:order-2">Made with <a href="https://mengo.si" target="_blank" rel="noopener noreferrer" className="text-[#6cb2ff] hover:underline">mengo.si</a></p>
+          <ul className="order-1 flex flex-wrap items-center justify-center gap-x-2 text-[13px] lg:order-3 lg:justify-self-end">
+            {BOTTOM_LINKS.map((l, i) => (
+              <li key={l.label} className="flex items-center gap-2">
+                {i > 0 && <span aria-hidden="true">·</span>}
+                <Link className="transition-colors hover:text-[#6cb2ff]" href={l.href}>{l.label}</Link>
+              </li>
             ))}
-          </div>
+          </ul>
         </div>
       </div>
-
-      <p className="px-5 py-5 text-center text-sm text-[#a9b4c6]">
-        © {new Date().getFullYear()} Servexa. All Rights Reserved.
-        <span className="ml-3 font-bold text-white">Made With <a href="https://mengo.si" target="_blank" rel="noopener noreferrer" className="text-[#6cb2ff] hover:underline">mengo.si</a></span>
-      </p>
     </footer>
   );
 }

@@ -46,12 +46,12 @@ export default function Header() {
             </button>
           ))}
           <Link href="/pricing" aria-current={current === "Pricing" ? "page" : undefined} className="nav-link" onMouseEnter={() => setMega(null)}>Pricing</Link>
+          <Link href="/company/contact-sales" className="nav-link !hidden 2xl:!inline-flex" onMouseEnter={() => setMega(null)}>Contact</Link>
         </nav>
 
         <NavSearch />
         <ThemeToggle />
-        <Link href="/company/contact-sales" className="nav-link !hidden 2xl:!inline-flex">Contact</Link>
-        <a href={SITE.app.login} className="nav-pill !hidden px-5 sm:!inline-flex">Sign In</a>
+        <a href={SITE.app.login} className="nav-link !hidden sm:!inline-flex">Sign In</a>
         <Link href="/company/contact-sales" className="nav-cta !hidden md:!inline-flex">
           Talk To Sales <span className="nav-cta-arrow"><Icon name="arrow" className="h-4 w-4" /></span>
         </Link>

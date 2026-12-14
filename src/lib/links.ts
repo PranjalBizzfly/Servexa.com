@@ -10,11 +10,12 @@ export function resolve(s: string): Link | null {
   return p ? { href: `/${p.slug}`, label: p.label, blurb: p.description } : null;
 }
 
+// Company holds the About page, so it is the header's "About" tab: always right after Home (header standard §1.3).
 export const NAV_GROUPS: { title: string; hub?: string; group: Group }[] = [
+  { title: "Company", group: "company" },
   { title: "Platform", group: "platform" },
   { title: "Features", group: "features", hub: "/features" },
   { title: "Teams & roles", group: "roles", hub: "/teams-and-roles" },
-  { title: "Company", group: "company" },
 ];
 
 export const canonical = (path: string) => new URL(path, SITE.url).toString();

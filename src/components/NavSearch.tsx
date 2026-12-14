@@ -57,10 +57,10 @@ export default function NavSearch() {
 
   return (
     <>
-      <button type="button" className="nav-pill gap-2 px-4" onClick={show} aria-label="Search">
+      <button type="button" className="nav-pill gap-2 px-4 sm:w-[200px] sm:justify-start" onClick={show} aria-label="Search">
         <Glass />
         <span className="hidden sm:inline">Search</span>
-        <kbd className="ml-2 hidden rounded-md border border-line px-1.5 text-xs text-muted sm:inline">/</kbd>
+        <kbd className="ml-auto hidden rounded-md border border-line px-1.5 text-xs text-muted sm:inline">/</kbd>
       </button>
       {open && (
         <div className="fixed inset-0 z-[60] h-screen bg-black/60 px-4 pt-10 backdrop-blur-sm" onClick={() => setOpen(false)}>
