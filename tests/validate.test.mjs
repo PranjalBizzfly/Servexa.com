@@ -1,4 +1,4 @@
-// Contact form rules, shared by the browser form and /api/contact.
+// Contact form rules, used by the browser form before it opens the email.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { validate, validateField, tidy, phoneHint, phoneMax, cleanPhone, MOBILE_10 } from "../src/lib/validate.ts";

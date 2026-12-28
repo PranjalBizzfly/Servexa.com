@@ -5,8 +5,9 @@ import { useFloatLift } from "./useFloatLift";
 import "./ask-bot.css";
 
 /**
- * Ask Me Anything: a floating launcher on every page that opens a chat with the Frubia assistant (/api/ask).
- * The conversation is kept for the browser session (sessionStorage) and sent with each question, so follow-ups work.
+ * Ask Me Anything: a floating launcher on every page that opens a chat with the Frubia assistant.
+ * It runs in the browser only (src/lib/ask/local.ts): answers quote the site's own pages, and nothing is sent to a server.
+ * The conversation is kept for the browser session (sessionStorage), so follow-ups work.
  */
 
 type Source = { title: string; url: string };
@@ -80,37 +81,20 @@ export default function AskBot() {
     const patch = (p: Partial<Msg>) => setMsgs((all) => all.map((m) => (m.id === reply.id ? { ...m, ...p } : m)));
     let text = "";
     try {
-      const res = await fetch("/api/ask", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ messages: convo.filter((m) => !m.error && m.content).map(({ role, content }) => ({ role, content })) }),
-        signal: ctrl.signal,
-      });
-      if (!res.ok || !res.body) {
-        const data = (await res.json().catch(() => ({}))) as { message?: string };
-        throw new Error(data.message || "The assistant is unavailable right now.");
+      // Answered in the browser from the site's own pages; loaded on the first question.
+      const { answer } = await import("@/lib/ask/local");
+      const stopped = () => { if (ctrl.signal.aborted) throw Object.assign(new Error("Stopped."), { name: "AbortError" }); };
+      const result = await answer(convo.filter((m) => !m.error && m.content).map(({ role, content }) => ({ role, content })));
+      stopped();
+      patch({ sources: result.sources });
+      // Shown a few words at a time, like a typed reply.
+      for (const piece of result.text.match(/\S+\s*|\s+/g) ?? []) {
+        stopped();
+        text += piece;
+        patch({ content: text });
+        await new Promise((r) => setTimeout(r, 8));
       }
-      const reader = res.body.getReader();
-      const dec = new TextDecoder();
-      let buf = "";
-      let done = false;
-      while (!done) {
-        const r = await reader.read();
-        if (r.done) break;
-        buf += dec.decode(r.value, { stream: true });
-        let nl: number;
-        while ((nl = buf.indexOf("\n")) >= 0) {
-          const raw = buf.slice(0, nl).trim();
-          buf = buf.slice(nl + 1);
-          if (!raw) continue;
-          const ev = JSON.parse(raw) as { t: string; v?: string; sources?: Source[]; message?: string };
-          if (ev.t === "meta") patch({ sources: ev.sources });
-          else if (ev.t === "delta") { text += ev.v ?? ""; patch({ content: text }); }
-          else if (ev.t === "error") throw new Error(ev.message || "The answer was interrupted.");
-          else if (ev.t === "done") done = true;
-        }
-      }
-      if (!done && !text) throw new Error("No answer came back. Please try again.");
+      if (!text) throw new Error("No answer came back. Please try again.");
       patch({ pending: false });
     } catch (e) {
       if ((e as Error).name === "AbortError") patch({ pending: false, content: text || "Stopped.", error: undefined });

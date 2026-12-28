@@ -19,7 +19,6 @@ import OwnMotion from "@/components/OwnMotion";
 import "@/components/art/showcase.css";
 // theme tokens and brand colour last, so they settle every section (light and dark)
 import "./theme.css";
-import SalesforgeTracking from "@/components/SalesforgeTracking";
 import { SITE } from "@/content/pages";
 
 const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
@@ -58,7 +57,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <BookDemo />
         <Motion3D />
         <OwnMotion />
-        <SalesforgeTracking />
       </body>
     </html>
   );

@@ -2,10 +2,9 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import Link from "next/link";
 import { FIELDS, MAX, TOPICS, consentError, phoneHint, phoneMax, cleanPhone, tidy, validate, validateField, type Errors, type Field, type Values } from "@/lib/validate";
-import { DEFAULT_COUNTRY } from "@/lib/countries";
-import { salesforgeTracking } from "@/lib/salesforge-tracking";
+import { COUNTRIES, DEFAULT_COUNTRY } from "@/lib/countries";
 import { SITE } from "@/content/pages";
-import { FORM_MESSAGES, toast, type FormKind } from "@/lib/toast";
+import { toast, type FormKind } from "@/lib/toast";
 import CountrySelect from "./CountrySelect";
 import Icon from "./Icon";
 import "./signature/signature.css";
@@ -33,23 +32,21 @@ const PLACEHOLDERS: Record<Field, string> = {
 const AUTOCOMPLETE: Partial<Record<Field, string>> = { name: "name", email: "email", company: "organization", website: "url" };
 /** Fields that sit side by side from the sm breakpoint; the rest take the full row. */
 const HALF = new Set<Field>(["name", "email", "company", "website", "topic", "topicOther"]);
+/** Where the message goes. The site has no server: the visitor's own email app sends it. */
+const INBOX = SITE.email || "contact@frubia.com";
+const SUBJECT: Partial<Record<FormKind, string>> = { inquiry: "Sales inquiry", support: "Support request", demo: "Demo request", feedback: "Feedback" };
 const EMPTY: Values = { name: "", email: "", phone: "", company: "", website: "", topic: "", topicOther: "", message: "", country: DEFAULT_COUNTRY };
 
 /** kind: which success message to show (contact, inquiry or support). */
 export default function ContactForm({ kind = "contact" }: { kind?: FormKind }) {
   const [values, setValues] = useState(EMPTY);
   const [touched, setTouched] = useState<Partial<Record<Field, boolean>>>({});
-  const [serverErrors, setServerErrors] = useState<Errors>({});
   const [status, setStatus] = useState("");
-  const [sending, setSending] = useState(false);
   const [sent, setSent] = useState(false);
   const [consent, setConsent] = useState(false);
   const [consentTouched, setConsentTouched] = useState(false);
-  const [consentServer, setConsentServer] = useState("");
-  const consentMsg = consentServer || (consentTouched ? consentError(consent) : "");
+  const consentMsg = consentTouched ? consentError(consent) : "";
   const form = useRef<HTMLFormElement>(null);
-  // Set at once (state only updates on the next render), so a fast double click cannot send twice.
-  const inFlight = useRef(false);
 
   // Contact pages, "warm and welcoming": the form opens like a curtain, from the centre outward, as it comes into view.
   useEffect(() => {
@@ -66,7 +63,7 @@ export default function ContactForm({ kind = "contact" }: { kind?: FormKind }) {
   const shown = FIELDS.filter((f) => f !== "topicOther" || isOther);
 
   // An empty field stays quiet until it is left or the form is submitted.
-  const errorFor = (f: Field) => serverErrors[f] || (touched[f] || values[f].trim() ? validateField(f, values) : "");
+  const errorFor = (f: Field) => (touched[f] || values[f].trim() ? validateField(f, values) : "");
 
   const set = (f: Field, value: string) => {
     setValues((v) => ({
@@ -77,7 +74,6 @@ export default function ContactForm({ kind = "contact" }: { kind?: FormKind }) {
       ...(f === "topic" && value !== "Other" ? { topicOther: "" } : {}),
     }));
     if (f === "topic" && value !== "Other") setTouched((t) => ({ ...t, topicOther: false }));
-    setServerErrors((e) => ({ ...e, [f]: undefined, ...(f === "topic" ? { topicOther: undefined } : {}) }));
     setStatus("");
     setSent(false);
   };
@@ -88,9 +84,8 @@ export default function ContactForm({ kind = "contact" }: { kind?: FormKind }) {
     return Boolean(first);
   };
 
-  async function submit(event: FormEvent) {
+  function submit(event: FormEvent) {
     event.preventDefault();
-    if (sending || inFlight.current) return; // one request at a time
     setTouched(Object.fromEntries(FIELDS.map((f) => [f, true])));
     setStatus("");
     setSent(false);
@@ -103,33 +98,26 @@ export default function ContactForm({ kind = "contact" }: { kind?: FormKind }) {
       setStatus("Please correct the highlighted fields.");
       return;
     }
-    setSending(true);
-    inFlight.current = true;
-    try {
-      const res = await fetch("/api/contact", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...clean, consent, ...salesforgeTracking() }) });
-      const data: { ok?: boolean; errors?: Errors & { consent?: string }; message?: string } = await res.json().catch(() => ({}));
-      // Success is shown only when the server confirms it.
-      const ok = res.ok && data.ok === true;
-      setServerErrors(data.errors ?? {});
-      setConsentServer(data.errors?.consent ?? "");
-      if (data.errors && !focusFirst(data.errors) && data.errors.consent) form.current?.querySelector<HTMLElement>("#cf-consent")?.focus();
-      setStatus(ok ? data.message || "Thank you. Your message has been submitted." : data.errors ? "Please correct the highlighted fields." : data.message || "Your message was not sent. Please try again.");
-      setSent(ok);
-      // The notification follows the server's answer: success only when it confirmed the message was received.
-      if (ok) toast({ kind: "success", ...FORM_MESSAGES[kind] });
-      else toast({ kind: "error", title: "Your message was not sent.", text: data.errors ? "Please correct the highlighted fields and send it again." : data.message || "Please try again in a moment." });
-      if (ok) {
-        setValues(EMPTY);
-        setTouched({});
-        setConsent(false);
-        setConsentTouched(false);
-      }
-    } catch {
-      setStatus("Your message was not sent. Check your connection and try again.");
-      toast({ kind: "error", title: "Your message was not sent.", text: "Check your connection and try again." });
-    }
-    inFlight.current = false;
-    setSending(false);
+    // No server: open the visitor's email app with the message ready to send. Nothing is stored by the site.
+    const dial = COUNTRIES.find((c) => c.iso === clean.country)?.dial ?? "";
+    const topic = clean.topic === "Other" ? clean.topicOther : clean.topic;
+    const body = [
+      clean.message,
+      "",
+      "---",
+      `Name: ${clean.name}`,
+      `Email: ${clean.email}`,
+      `Phone: ${dial} ${clean.phone}`.trim(),
+      `Company: ${clean.company}`,
+      clean.website ? `Website: ${clean.website}` : null,
+      `Topic: ${topic}`,
+    ].filter((l) => l !== null).join("\n");
+    const subject = `${SUBJECT[kind] ?? "Contact"}: ${topic} (${clean.company})`;
+    window.location.href = `mailto:${INBOX}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    // The site cannot tell whether the email was sent, so it says what happens next rather than claiming success.
+    setStatus(`Your email app should now open with your message to ${INBOX}. Press Send there to reach us.`);
+    setSent(true);
+    toast({ kind: "success", title: "Your message is ready to send.", text: `Finish in your email app, or write to ${INBOX} directly.` });
   }
 
   const field = (f: Field) => {
@@ -165,7 +153,7 @@ export default function ContactForm({ kind = "contact" }: { kind?: FormKind }) {
           </select>
         ) : f === "phone" ? (
           <div className="flex flex-col gap-2 sm:flex-row">
-            <CountrySelect value={values.country} onChange={(country) => { setValues((v) => ({ ...v, country })); setServerErrors((e) => ({ ...e, phone: undefined })); }} />
+            <CountrySelect value={values.country} onChange={(country) => setValues((v) => ({ ...v, country }))} />
             <input {...props} type="tel" inputMode="numeric" maxLength={phoneMax(values.country)} autoComplete="tel-national" placeholder={phoneHint(values.country)} onChange={(e) => set(f, e.target.value)} />
           </div>
         ) : (
@@ -196,7 +184,7 @@ export default function ContactForm({ kind = "contact" }: { kind?: FormKind }) {
               <a href={SITE.app.login} className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-accent2 underline">Sign in</a>
             </div>
           </div>
-        <form ref={form} onSubmit={submit} noValidate aria-busy={sending} className="cf-curtain card grid w-full gap-5 p-5 sm:grid-cols-2 sm:p-8 lg:col-start-2 lg:row-span-2 lg:row-start-1">
+        <form ref={form} onSubmit={submit} noValidate className="cf-curtain card grid w-full gap-5 p-5 sm:grid-cols-2 sm:p-8 lg:col-start-2 lg:row-span-2 lg:row-start-1">
           <p className="text-sm text-muted sm:col-span-2"><span aria-hidden="true" className="text-red-600">*</span> Required field</p>
           {shown.map(field)}
           <div className="sm:col-span-2">
@@ -209,7 +197,7 @@ export default function ContactForm({ kind = "contact" }: { kind?: FormKind }) {
                 checked={consent}
                 aria-invalid={Boolean(consentMsg)}
                 aria-describedby={consentMsg ? "cf-consent-error" : undefined}
-                onChange={(e) => { setConsent(e.target.checked); setConsentTouched(true); setConsentServer(""); setStatus(""); setSent(false); }}
+                onChange={(e) => { setConsent(e.target.checked); setConsentTouched(true); setStatus(""); setSent(false); }}
                 className="cf-check mt-1"
               />
               <span>
@@ -221,7 +209,8 @@ export default function ContactForm({ kind = "contact" }: { kind?: FormKind }) {
             {consentMsg && <p id="cf-consent-error" className="mt-1.5 text-sm text-red-600">{consentMsg}</p>}
           </div>
           <div className="sm:col-span-2">
-            <button type="submit" disabled={sending} className="btn btn-primary w-full justify-center disabled:cursor-not-allowed disabled:opacity-70">{sending ? <><span aria-hidden="true" className="h-4 w-4 animate-spin rounded-full border-2 border-current border-r-transparent" />Sending…</> : "Send Message"}</button>
+            <button type="submit" className="btn btn-primary w-full justify-center">Send Message</button>
+            <p className="mt-2 text-center text-xs text-muted">Opens your email app with the message ready to send to {INBOX}.</p>
             <p role="status" aria-live="polite" className={`mt-3 text-sm ${sent ? "flex items-center gap-2 font-semibold text-blue-700" : "text-red-600"} ${status ? "" : "sr-only"}`}>
               {/* sent: a checkmark draws itself next to the confirmation */}
               {sent && <svg className="cf-done" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" pathLength={1} /><path d="m7 12.5 3.2 3.2L17 9" pathLength={1} /></svg>}

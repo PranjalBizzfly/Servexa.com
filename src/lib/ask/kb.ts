@@ -9,7 +9,7 @@ import { FAQ } from "@/content/faq";
 import { DIRECTORY, DIRECTORY_PATH, categoryName } from "@/content/integrations-directory";
 import { MODULES } from "@/lib/guide";
 import { enrichedMarketing, enrichedModule, enrichedTopic, type EEntry } from "@/lib/enriched";
-import { buildIndex, type Doc, type Index } from "./search";
+import type { Doc } from "./search";
 
 /**
  * The assistant's knowledge base: every passage comes from content this site already publishes, and keeps the URL
@@ -135,7 +135,6 @@ function collect(): Doc[] {
   return docs.filter((d) => d.text.length > 20 && !seen.has(d.title + d.text) && seen.add(d.title + d.text));
 }
 
-let index: Index | null = null;
-export function kbIndex(): Index {
-  return (index ??= buildIndex(collect()));
-}
+/** The passages, for the static /ask-index.json file the browser searches. */
+export const kbDocs = (): Doc[] => collect();
+
