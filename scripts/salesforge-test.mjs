@@ -10,7 +10,7 @@ function testLead(id) {
   const entry = SALESFORGE_FORMS[id];
   const code = getSalesforgeSettings().countryCode ?? "";
   const phone = code + String(randomInt(6e9, 1e10));
-  const samples = { name: `Test Lead (${id})`, first_name: "Test", last_name: `Lead (${id})`, phone, email: "test.lead@example.com", notes: "Test from Servexa" };
+  const samples = { name: `Test Lead (${id})`, first_name: "Test", last_name: `Lead (${id})`, phone, email: "test.lead@example.com", notes: "Test from Frubia" };
   const data = {};
   for (const [key, field] of Object.entries(entry.fields)) if (samples[key]) data[field] = samples[key];
   for (const field of entry.extras ?? []) data[field] = "Test";

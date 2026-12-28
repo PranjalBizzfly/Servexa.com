@@ -344,7 +344,7 @@
     },
     {
      "title": "Working well",
-     "text": "The parts of Servexa that are fine, each with one number. Nothing to do here."
+     "text": "The parts of Frubia that are fine, each with one number. Nothing to do here."
     },
     {
      "title": "Refresh",
@@ -950,7 +950,7 @@
      "slug": "register-application",
      "id": "register-project",
      "title": "Register application",
-     "text": "Add a new external application - Servexa generates its code and ticket prefix, and shows its one-time integration key right after."
+     "text": "Add a new external application - Frubia generates its code and ticket prefix, and shows its one-time integration key right after."
     },
     {
      "slug": "the-application",
@@ -998,7 +998,7 @@
      "slug": "credential-lifecycle-webhook",
      "id": "project-integration-subtabs",
      "title": "Credential, Lifecycle, Webhook",
-     "text": "Credential is the connection and its key, Lifecycle the steps the connection went through, and Webhook the address Servexa calls when a ticket or suggestion changes."
+     "text": "Credential is the connection and its key, Lifecycle the steps the connection went through, and Webhook the address Frubia calls when a ticket or suggestion changes."
     },
     {
      "slug": "connection-status",
@@ -1052,13 +1052,13 @@
      "slug": "outbound-webhook",
      "id": "project-webhook-config",
      "title": "Outbound webhook",
-     "text": "The address Servexa calls with an event whenever a ticket or feature suggestion from this application changes status. Save it here."
+     "text": "The address Frubia calls with an event whenever a ticket or feature suggestion from this application changes status. Save it here."
     },
     {
      "slug": "signing-secret",
      "id": "project-webhook-secret",
      "title": "Signing secret",
-     "text": "Every delivery is signed with this secret so the application can check it really came from Servexa. Generate it, or rotate it (the old one stops working at once)."
+     "text": "Every delivery is signed with this secret so the application can check it really came from Frubia. Generate it, or rotate it (the old one stops working at once)."
     },
     {
      "slug": "team-leaders",
@@ -1241,10 +1241,10 @@
      "text": "Appears when connected applications are told chat is unavailable, and says why - usually that no valid Chat Widget URL is in effect."
     },
     {
-     "slug": "servexa-api-address",
+     "slug": "frubia-api-address",
      "id": "intset-api",
-     "title": "Servexa API address",
-     "text": "Where the Servexa API is. Enter the address only, without /api/v1; https is required. The badge shows whether the value in use is saved here or comes from the server."
+     "title": "Frubia API address",
+     "text": "Where the Frubia API is. Enter the address only, without /api/v1; https is required. The badge shows whether the value in use is saved here or comes from the server."
     },
     {
      "slug": "chat-widget-url",
@@ -1311,7 +1311,7 @@
      "slug": "application-status-report",
      "id": "appreport-status-report",
      "title": "Application status report",
-     "text": "What the daily status report includes. Every date comes from Servexa’s records; one it never recorded shows as “Not recorded”."
+     "text": "What the daily status report includes. Every date comes from Frubia’s records; one it never recorded shows as “Not recorded”."
     },
     {
      "slug": "activation-tracking",
@@ -1424,7 +1424,7 @@
      "slug": "company-details",
      "id": "dp-companies",
      "title": "Company details",
-     "text": "The legal name, website, registration and tax numbers and the central company id of each organisation, which the platforms use to recognise it. Servexa does not record these by itself."
+     "text": "The legal name, website, registration and tax numbers and the central company id of each organisation, which the platforms use to recognise it. Frubia does not record these by itself."
     },
     {
      "slug": "gateway-checks",
@@ -2214,7 +2214,7 @@
      "slug": "integrate-with-the-claude-plugin",
      "id": "guide-plugin-card",
      "title": "Integrate with the Claude plugin",
-     "text": "How a developer connects an application to Servexa with the Servexa Claude plugin, against the active version. The plugin reads the live contract - nothing is downloaded or replaced by hand."
+     "text": "How a developer connects an application to Frubia with the Frubia Claude plugin, against the active version. The plugin reads the live contract - nothing is downloaded or replaced by hand."
     },
     {
      "slug": "one-time-setup",
@@ -2292,7 +2292,7 @@
      "slug": "affected-areas-and-guidance",
      "id": "guide-compare-areas",
      "title": "Affected areas and guidance",
-     "text": "Derived from the guide's changes only: Servexa cannot see your application's code, so it cannot say whether a change is needed there."
+     "text": "Derived from the guide's changes only: Frubia cannot see your application's code, so it cannot say whether a change is needed there."
     },
     {
      "slug": "the-changed-lines",
@@ -2319,16 +2319,16 @@
      "text": "Copy the brief, download it as Markdown, or download the version - give them to the application's developers or their coding agent."
     },
     {
-     "slug": "this-application-in-servexa",
+     "slug": "this-application-in-frubia",
      "id": "guide-review-config",
-     "title": "This application in Servexa",
+     "title": "This application in Frubia",
      "text": "Its integration status, whether a webhook, public issue code and guide token are set, and the last version marked integrated."
     },
     {
      "slug": "status-and-notes",
      "id": "guide-review-status",
      "title": "Status and notes",
-     "text": "Record where the application stands - from not started to integrated - with notes. Save it for this version. Marking it integrated records what a person confirmed; Servexa does not verify it."
+     "text": "Record where the application stands - from not started to integrated - with notes. Save it for this version. Marking it integrated records what a person confirmed; Frubia does not verify it."
     },
     {
      "slug": "check-your-own-files",

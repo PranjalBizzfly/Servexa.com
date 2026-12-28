@@ -1,6 +1,7 @@
 import Link from "next/link";
+import PricingPlans from "@/components/PricingPlans";
 import Icon from "@/components/Icon";
-import Logo from "@/components/Logo";
+import FooterCompact from "@/components/FooterCompact";
 import { pageMeta } from "@/components/Seo";
 import { Compare, Demo, Engine, HeroCards, Popup, Showcase, StickyBar, Workflow, type Feature } from "@/components/launch/Landing";
 import { Band, Section } from "@/components/launch/Parts";
@@ -9,7 +10,7 @@ import Typed from "@/components/launch/Typed";
 import { PAGES, SITE } from "@/content/pages";
 import "../launch.css";
 
-export const metadata = pageMeta("/servexa", "Servexa: One Workspace For Every Product", "See how Servexa receives, routes, tracks and resolves support requests from every product in one workspace.");
+export const metadata = pageMeta("/frubia", "Frubia: One Workspace For Every Product", "See how Frubia receives, routes, tracks and resolves support requests from every product in one workspace.");
 
 const TICKER = ["Tickets", "Live chat", "SLA tracking", "Smart assignment", "Feature suggestions", "Customer ratings", "Role based access", "Audit trail"];
 
@@ -29,18 +30,11 @@ const INTEGRATIONS = [
 ];
 
 const FAQ = [
-  ["What is Servexa?", SITE.description],
+  ["What is Frubia?", SITE.description],
   ["How do I connect a product?", "Register each product and connect it with its own project API key. Tickets and feature ideas then arrive automatically."],
   ["What happens when someone is away?", "Their work moves using the mode your team picks, so a ticket never sits with someone who is away."],
   ["Can customers chat with support?", "Yes. Customers chat from inside your product, and the chat is rated when it closes."],
   ["Is there a free trial?", "Yes, a free 14-day trial with no card needed."],
-];
-
-const COLUMNS: { title: string; links: [string, string][] }[] = [
-  { title: "Product", links: [["Showcase", "#showcase"], ["How it works", "#engine"], ["FAQ", "#faq"], ["Product guide", "/product-guide"]] },
-  { title: "Company", links: [["About Servexa", "/company/about-servexa"], ["Awards", "/about-servexa/awards"], ["Contact sales", "/company/contact-sales"]] },
-  { title: "Resources", links: [["Features", "/features"], ["Teams and roles", "/teams-and-roles"], ["Pricing", "/pricing"], ["Fair Price Guarantee", "/pricing/fair-price-guarantee"]] },
-  { title: "Legal", links: [["Privacy policy", "/legal/privacy-policy"], ["Terms", "/legal/terms-and-conditions"], ["Cookie policy", "/legal/cookie-policy"]] },
 ];
 
 export default function LandingPage() {
@@ -80,6 +74,7 @@ export default function LandingPage() {
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {INTEGRATIONS.map(([t, d, tag], n) => <div key={t} className="card p-6"><span className="icon-chip mb-4"><Icon name={["layers", "users", "info", "layers"][n]} /></span><p className="mb-3 text-xs font-extrabold uppercase tracking-widest text-accent2">{tag}</p><h3 className="font-bold">{t}</h3><p className="mt-2 text-sm text-muted">{d}</p></div>)}
         </div>
+        <p className="mt-8 text-center"><Link href="/technology-ecosystem/integrations" className="btn btn-ghost">See every connection in the integrations directory</Link></p>
       </Section>
 
       <Section label="Workflow" title="Step by step">
@@ -95,6 +90,8 @@ export default function LandingPage() {
         </div>
       </Section>
       <Band title="Give every role a clear view" text="Everyone sees only what their role and applications allow." primary={["Create your account", SITE.app.signup]} />
+
+      <PricingPlans standalone id="landing-plans" />
 
       <Section id="faq" label="FAQ" title="Questions, answered">
         <div className="mx-auto max-w-3xl space-y-3">
@@ -113,29 +110,8 @@ export default function LandingPage() {
       </div>
       <StickyBar />
 
-      <footer className="mt-12 border-t border-line bg-tint">
-        <div className="wrap grid gap-8 py-12 sm:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr_1fr_1fr]">
-          <div>
-            <Logo onLight />
-            <p className="mt-4 text-sm text-muted">Centralized support for every product in one tracked workspace.</p>
-            <div className="mt-4 flex gap-2">
-              <a href={SITE.app.signup} className="btn btn-primary !py-2">Sign up</a>
-              <a href={SITE.app.login} className="btn btn-ghost !py-2">Login</a>
-            </div>
-          </div>
-          {COLUMNS.map((c) => (
-            <nav key={c.title} aria-label={c.title}>
-              <p className="font-bold">{c.title}</p>
-              <ul className="mt-3 space-y-2 text-sm text-muted">{c.links.map(([l, h]) => <li key={h}><Link href={h}>{l}</Link></li>)}</ul>
-            </nav>
-          ))}
-        </div>
-        <div className="wrap flex flex-wrap gap-5 border-t border-line py-5 text-sm text-muted">
-          <Link href="/">Main Website</Link>
-          <Link href="/explore">All Pages</Link>
-          <a href="#main">Back To Top</a>
-        </div>
-      </footer>
+      {/* the landing page carries the compact footer; every other page has the full three-section footer */}
+      <div className="mt-12"><FooterCompact /></div>
     </div>
   );
 }

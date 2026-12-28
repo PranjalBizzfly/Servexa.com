@@ -1,12 +1,14 @@
 import { toTitleCase as T } from "@/lib/title";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { MODULES, MODULE_CORE, getModule, firstSentence, trim } from "@/lib/guide";
 import { Hero, Related, Cta } from "@/components/PageView";
+import { DIRECTORY } from "@/content/integrations-directory";
+import { Rows, Sec } from "@/components/Flow";
 import { pageMeta } from "@/components/Seo";
 import Extra from "@/components/Extra";
 import { enrichedModule } from "@/lib/enriched";
+import GuideMotion from "@/components/signature/GuideMotion";
 
 export const dynamicParams = false;
 export const generateStaticParams = () => MODULES.map((m) => ({ module: m.slug }));
@@ -16,8 +18,8 @@ export async function generateMetadata({ params }: PageProps<"/product-guide/[mo
   if (!m) return {};
   return pageMeta(
     `/product-guide/${m.slug}`,
-    `${m.name} | Servexa Product Guide`,
-    trim(`${m.name} in Servexa: ${m.topics.length} topics. ${firstSentence(m.topics[0].text, 100)}`, 155)
+    `${m.name} | Frubia Product Guide`,
+    trim(`${m.name} in Frubia: ${m.topics.length} topics. ${firstSentence(m.topics[0].text, 100)}`, 155)
   );
 }
 
@@ -30,39 +32,31 @@ export default async function ModulePage({ params }: PageProps<"/product-guide/[
         items={m.topics.map((t) => t.title)}
         eyebrow="Product guide"
         h1={m.name}
-        lead={`${m.topics.length} topics covering ${m.name} in Servexa. ${firstSentence(m.topics[0].text, 200)}`}
+        lead={`${m.topics.length} topics covering ${m.name} in Frubia. ${firstSentence(m.topics[0].text, 200)}`}
         icon="layers"
         crumbs={[{ name: "Product guide", href: "/product-guide" }, { name: m.name, href: `/product-guide/${m.slug}` }]}
       />
-      <div className="bands">
-      <section aria-labelledby="topics">
-        <h2 id="topics">What&apos;s In {T(m.name)}</h2>
-        <div className="grid gap-4 md:grid-cols-2">
-          {m.topics.map((t) => (
-            <Link key={t.slug} href={`/product-guide/${m.slug}/${t.slug}`} className="card p-6">
-              <h3 className="font-semibold text-navy">{T(t.title)}</h3>
-              <p className="mt-2 text-sm text-muted">{t.text}</p>
-            </Link>
-          ))}
-        </div>
-      </section>
+      <div className="flow">
+      <Sec id="topics" title={`What's In ${m.name}`} intro={`${m.topics.length} topics, in the order they appear in the product.`}>
+        <Rows numbered items={m.topics.map((t) => ({ title: t.title, text: t.text, href: `/product-guide/${m.slug}/${t.slug}` }))} />
+      </Sec>
       {m.minor.length > 0 && (
-        <section aria-labelledby="more">
-          <h2 id="more">Also In This Module</h2>
-          <dl className="grid gap-x-8 gap-y-4 md:grid-cols-2">
+        <Sec id="more" title="Also In This Module" tint>
+          <dl className="grid gap-x-10 gap-y-5 md:grid-cols-2">
             {m.minor.map((x) => (
-              <div key={x.title + x.text} className="border-l-2 border-accent pl-4">
+              <div key={x.title + x.text} className="guide-callout border-l-2 border-accent pl-4">
                 <dt className="font-semibold">{T(x.title)}</dt>
-                <dd className="text-sm text-muted">{x.text}</dd>
+                <dd className="mt-1 text-sm leading-relaxed text-muted"><span className="gm-mark">{x.text}</span></dd>
               </div>
             ))}
           </dl>
-        </section>
+        </Sec>
       )}
       <Extra entry={enrichedModule(m.slug)} />
-      <Related slugs={["product", ...(MODULE_CORE[m.slug] ?? ["platform"])]} />
+      <Related slugs={["product", ...(MODULE_CORE[m.slug] ?? ["platform"]), ...(DIRECTORY.some((i) => i.href.startsWith(`/product-guide/${m.slug}`)) ? ["integrations"] : [])]} />
       </div>
       <Cta />
+      <GuideMotion />
     </>
   );
 }

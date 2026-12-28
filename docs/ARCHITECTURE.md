@@ -1,4 +1,4 @@
-# Servexa site — architecture & page inventory
+# Frubia site — architecture & page inventory
 
 **Stack:** Next.js 16 (App Router, static prerender), TypeScript, Tailwind CSS 4. No runtime animation library: scroll/entry animations are CSS (respecting `prefers-reduced-motion`).
 

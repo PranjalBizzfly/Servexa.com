@@ -4,13 +4,14 @@ import { useState } from "react";
 import { SECTIONS, PAGE_COUNT } from "@/lib/directory";
 import Icon from "./Icon";
 import { toTitleCase as T } from "@/lib/title";
+import { SEARCH_MAX, searchTerm } from "@/lib/search-term";
 
 export default function Directory() {
   const [q, setQ] = useState("");
   const [only, setOnly] = useState("all");
   const [closed, setClosed] = useState<string[]>([]);
 
-  const term = q.trim().toLowerCase();
+  const term = searchTerm(q);
   const shown = SECTIONS.filter((s) => only === "all" || s.id === only || (only === "guide" && s.id.startsWith("guide-")))
     .map((s) => ({ ...s, links: s.links.filter((l) => l.label.toLowerCase().includes(term)) }))
     .filter((s) => s.links.length > 0);
@@ -28,7 +29,7 @@ export default function Directory() {
     <div className="wrap py-12">
       <div className="nav-surface rounded-3xl border border-line p-6">
         <div className="flex flex-wrap items-center gap-6">
-          <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search pages..." aria-label="Search pages" className="min-w-60 flex-1 rounded-full border border-line bg-ice px-6 py-3.5" />
+          <input type="search" value={q} onChange={(e) => setQ(e.target.value)} maxLength={SEARCH_MAX} placeholder="Search pages..." aria-label="Search pages" className="min-w-60 flex-1 rounded-full border border-line bg-ice px-6 py-3.5" />
           <p className="text-sm font-extrabold uppercase tracking-wider" aria-live="polite">{count} pages</p>
           <button type="button" className="border-b-2 border-accent text-sm font-bold" onClick={() => setClosed(allClosed ? [] : shown.map((s) => s.id))}>
             {allClosed ? "Expand All" : "Collapse All"}
@@ -43,7 +44,7 @@ export default function Directory() {
         </div>
       </div>
 
-      {shown.length === 0 && <p className="mt-10 text-muted">No pages match that search.</p>}
+      {shown.length === 0 && <p className="mt-10 text-muted" role="status">No pages match “{q.trim()}”{only !== "all" ? " in this section" : ""}. <button type="button" className="font-bold text-ink underline" onClick={() => { setQ(""); setOnly("all"); }}>Clear search</button></p>}
       {shown.map((s) => {
         const isOpen = !closed.includes(s.id);
         return (

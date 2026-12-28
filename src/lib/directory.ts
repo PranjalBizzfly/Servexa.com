@@ -1,6 +1,8 @@
 import { PAGES, GROUPS, type Group } from "@/content/pages";
 import { MODULES } from "@/lib/guide";
 import { CORP_GROUPS } from "@/content/corporate";
+import { DEALS } from "@/content/deals";
+import { dealHref, DEALS_PATH } from "@/lib/deals";
 
 export type Section = { id: string; title: string; links: { href: string; label: string }[] };
 
@@ -15,7 +17,7 @@ export const SECTIONS: Section[] = [
       { href: "/teams-and-roles", label: "Teams & roles" },
       { href: "/product-guide", label: "Product guide" },
       { href: "/explore", label: "Explore All Pages" },
-      { href: "/servexa", label: "Servexa overview" },
+      { href: "/frubia", label: "Frubia overview" },
       { href: "/pricing/fair-price-guarantee", label: "Fair Price Guarantee" },
     ],
   },
@@ -29,6 +31,11 @@ export const SECTIONS: Section[] = [
     title: pages[0].group,
     links: pages.map((p) => ({ href: `/${p.slug}`, label: p.label })),
   })),
+  {
+    id: "deals",
+    title: "Deals & Offers",
+    links: [{ href: DEALS_PATH, label: "Deals & Offers" }, ...DEALS.map((d) => ({ href: dealHref(d.slug), label: d.title }))],
+  },
   ...MODULES.map((m) => ({
     id: `guide-${m.slug}`,
     title: m.name,

@@ -1,64 +1,119 @@
 "use client";
-import { useState } from "react";
-import { COUNTRIES, TIERS } from "@/content/fair-price";
 
-const COLS = [["name", "Primary Country"], ["code", "Country Code"], ["gdp", "GDP Per Capita"], ["discount", "% Discount"]] as const;
-const REGIONS = [...new Set(COUNTRIES.map((c) => c.region))].sort();
-const field = "nav-surface rounded-xl border border-line px-4 py-2.5";
+/* Discount per country table (ported from the Design Kit's DiscountTable). All rates come from content/fair-price.ts. */
+
+import { useDeferredValue, useMemo, useState, type ReactNode } from "react";
+import { COUNTRIES, TIERS, rateLabel, tierById, type CountryRow, type TierId } from "@/content/fair-price";
+import { SEARCH_MAX, searchTerm } from "@/lib/search-term";
+
+const usd = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
+
+type SortKey = "name" | "code" | "gdp" | "discount";
+type SortState = { key: SortKey; dir: 1 | -1 };
+
+const rateOf = (c: CountryRow) => tierById(c.tier).discount;
+const tierOrder = (c: CountryRow) => TIERS.findIndex((t) => t.id === c.tier);
+
+function Th({ k, sort, onSort, children }: { k: SortKey; sort: SortState; onSort: (k: SortKey) => void; children: ReactNode }) {
+  const active = sort.key === k;
+  return (
+    <th scope="col" aria-sort={active ? (sort.dir === 1 ? "ascending" : "descending") : "none"}>
+      <button type="button" className="fp-sort" onClick={() => onSort(k)} data-active={active}>
+        {children}
+        <span aria-hidden="true">{active ? (sort.dir === 1 ? "↑" : "↓") : "↕"}</span>
+      </button>
+    </th>
+  );
+}
+
+const Search = () => (
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM21 21l-4.35-4.35" /></svg>
+);
 
 export default function CountryTable() {
   const [q, setQ] = useState("");
-  const [region, setRegion] = useState("");
-  const [tier, setTier] = useState("");
-  const [sort, setSort] = useState<{ key: (typeof COLS)[number][0]; dir: 1 | -1 }>({ key: "name", dir: 1 });
+  const [region, setRegion] = useState("all");
+  const [tier, setTier] = useState<"all" | TierId>("all");
+  // Lowest GDP per capita first.
+  const [sort, setSort] = useState<SortState>({ key: "gdp", dir: 1 });
+  const query = useDeferredValue(searchTerm(q));
 
-  const term = q.trim().toLowerCase();
-  const rows = COUNTRIES.filter((c) => (!term || c.name.toLowerCase().includes(term) || c.code.toLowerCase() === term) && (!region || c.region === region) && (!tier || c.tier === tier)).sort(
-    (a, b) => sort.dir * (sort.key === "gdp" ? (a.gdp ?? -1) - (b.gdp ?? -1) : a[sort.key].localeCompare(b[sort.key])),
-  );
-  const clear = () => { setQ(""); setRegion(""); setTier(""); };
+  const regions = useMemo(() => [...new Set(COUNTRIES.map((c) => c.region))].sort(), []);
+  const rows = useMemo(() => {
+    const list = COUNTRIES.filter(
+      (c) => (region === "all" || c.region === region) && (tier === "all" || c.tier === tier) && (!query || c.name.toLowerCase().includes(query) || c.code.toLowerCase() === query),
+    );
+    const val = (c: CountryRow): string | number | null =>
+      sort.key === "name" ? c.name : sort.key === "code" ? c.code : sort.key === "gdp" ? c.gdp : (rateOf(c) ?? tierOrder(c));
+    return [...list].sort((a, b) => {
+      const x = val(a), y = val(b);
+      // Rows without data always sit at the bottom, whichever direction is chosen.
+      if (x == null || y == null) return x == null && y == null ? a.name.localeCompare(b.name) : x == null ? 1 : -1;
+      const r = typeof x === "string" ? x.localeCompare(y as string) : x - (y as number);
+      return (r || a.name.localeCompare(b.name)) * sort.dir;
+    });
+  }, [query, region, tier, sort]);
+
+  const sortBy = (key: SortKey) => setSort((s) => ({ key, dir: s.key === key ? ((-s.dir) as 1 | -1) : 1 }));
+  const th = { sort, onSort: sortBy };
+  const reset = () => { setQ(""); setRegion("all"); setTier("all"); };
+  const filtered = q !== "" || region !== "all" || tier !== "all";
 
   return (
-    <>
-      <div className="flex flex-wrap items-center gap-3">
-        <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search country or code" aria-label="Search country or code" className={`${field} min-w-0 flex-1`} />
-        <select value={region} onChange={(e) => setRegion(e.target.value)} aria-label="Region" className={`${field} max-w-full`}>
-          <option value="">All regions</option>
-          {REGIONS.map((r) => <option key={r}>{r}</option>)}
-        </select>
-        <select value={tier} onChange={(e) => setTier(e.target.value)} aria-label="Tier" className={field}>
-          <option value="">All tiers</option>
-          {TIERS.map((t) => <option key={t.id} value={t.id}>{t.name}</option>)}
-        </select>
-        <button type="button" className="btn btn-ghost !py-2" onClick={clear}>Clear filters</button>
+    <div className="fp-table-card lpx-card" data-rv>
+      <div className="fp-controls">
+        <label className="fp-search">
+          <Search />
+          <input type="search" value={q} onChange={(e) => setQ(e.target.value)} maxLength={SEARCH_MAX} placeholder="Search country or code…" aria-label="Search countries" />
+        </label>
+        <label className="fp-select">
+          <span>Region</span>
+          <select value={region} onChange={(e) => setRegion(e.target.value)}>
+            <option value="all">All regions</option>
+            {regions.map((r) => <option key={r} value={r}>{r}</option>)}
+          </select>
+        </label>
+        <label className="fp-select">
+          <span>Tier</span>
+          <select value={tier} onChange={(e) => setTier(e.target.value as "all" | TierId)}>
+            <option value="all">All tiers</option>
+            {TIERS.map((t) => <option key={t.id} value={t.id}>{t.label}</option>)}
+          </select>
+        </label>
       </div>
-      <p className="my-4 text-sm text-muted" aria-live="polite">{rows.length} of {COUNTRIES.length} countries and economies</p>
-      <div className="mb-3 flex flex-wrap gap-2">
-        {COLS.map(([key, label]) => (
-          <button key={key} type="button" className="chip" aria-pressed={sort.key === key} onClick={() => setSort({ key, dir: sort.key === key && sort.dir === 1 ? -1 : 1 })}>
-            Sort: {label} {sort.key === key ? (sort.dir === 1 ? "↑" : "↓") : ""}
-          </button>
-        ))}
+
+      <div className="fp-meta" aria-live="polite">
+        <span><b>{rows.length}</b> of {COUNTRIES.length} countries and economies</span>
+        {filtered && <button type="button" onClick={reset}>Clear filters</button>}
       </div>
-      {rows.length === 0 ? (
-        <p className="rounded-2xl border border-line p-8 text-center">No country matches. <button type="button" className="underline" onClick={clear}>Clear filters</button></p>
-      ) : (
-        <div className="max-h-[560px] overflow-y-auto rounded-2xl border border-line">
-          <table className="stack-table w-full text-left text-sm">
-            <thead><tr>{COLS.map(([k, l]) => <th key={k} scope="col" className="nav-surface sticky top-0 p-3">{l}</th>)}</tr></thead>
-            <tbody>
-              {rows.map((c) => (
-                <tr key={c.code} className="border-t border-line">
-                  <td data-label="Primary Country" className="p-3 font-semibold">{c.name}</td>
-                  <td data-label="Country Code" className="p-3">{c.code}</td>
-                  <td data-label="GDP Per Capita" className="p-3">{c.gdp === null ? "No data" : `US$${c.gdp.toLocaleString("en-US")} (${c.year})`}</td>
-                  <td data-label="% Discount" className="p-3">{c.discount}<span className="block text-xs text-muted">{c.tierName}</span></td>
+
+      <div className="fp-scroll">
+        <table className="fp-table">
+          <caption className="sr-only">Discount per country. Select a column header to sort.</caption>
+          <thead>
+            <tr>
+              <Th {...th} k="name">Primary Country</Th>
+              <Th {...th} k="code">Country Code</Th>
+              <Th {...th} k="gdp">GDP Per Capita</Th>
+              <Th {...th} k="discount">% Discount</Th>
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map((c) => {
+              const t = tierById(c.tier);
+              return (
+                <tr key={c.code}>
+                  <th scope="row" data-label="Primary country">{c.name}</th>
+                  <td data-label="Country code"><code>{c.code}</code></td>
+                  <td data-label="GDP per capita">{c.gdp != null ? <>{usd.format(c.gdp)}<small>{c.year}</small></> : <span className="fp-muted">Not reported</span>}</td>
+                  <td data-label="% Discount"><span className="fp-rate">{rateLabel(t)}</span> <span className="fp-badge" data-tier={t.id}>{t.label}</span></td>
                 </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      )}
-    </>
+              );
+            })}
+          </tbody>
+        </table>
+        {rows.length === 0 && <p className="fp-empty">No countries match your search. <button type="button" onClick={reset}>Clear filters</button></p>}
+      </div>
+    </div>
   );
 }

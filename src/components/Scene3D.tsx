@@ -30,7 +30,7 @@ export default function Scene3D({ className = "" }: { className?: string }) {
       scene.add(new THREE.AmbientLight(0x8899bb, 0.7));
       const key = new THREE.DirectionalLight(0xffffff, 2.2);
       key.position.set(3, 4, 5);
-      const rim = new THREE.PointLight(0x2f8cff, 60);
+      const rim = new THREE.PointLight(0x2563eb, 60);
       rim.position.set(-4, -1, 2);
       scene.add(key, rim);
 
@@ -125,10 +125,28 @@ export default function Scene3D({ className = "" }: { className?: string }) {
       addEventListener("pointermove", move, { passive: true });
       el.dataset.ready = "true";
 
+      // Light mode: pale glass solids and logo-blue lines on the light hero; Dark mode: dark metal with blue light.
+      const paint = () => {
+        const dark = document.documentElement.dataset.theme === "dark";
+        solid.color.set(dark ? 0x1b2333 : 0xdce7fa);
+        solid.metalness = dark ? 0.85 : 0.3;
+        solid.roughness = dark ? 0.25 : 0.45;
+        wire.color.set(dark ? 0x4c86f0 : 0x1d63dc);
+        wire.opacity = dark ? 0.28 : 0.22;
+        ringMaterial.color.set(dark ? 0x4c86f0 : 0x1d63dc);
+        ringMaterial.opacity = dark ? 0.5 : 0.35;
+        dustMaterial.color.set(dark ? 0x9dbcf5 : 0x1d63dc);
+        dustMaterial.opacity = dark ? 0.6 : 0.35;
+      };
+      paint();
+      const themeWatch = new MutationObserver(paint);
+      themeWatch.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+
       dispose = () => {
         cancelAnimationFrame(frame);
         sizes.disconnect();
         view.disconnect();
+        themeWatch.disconnect();
         removeEventListener("pointermove", move);
         [geometry, ringGeometry, cubeGeometry, dust, solid, wire, ringMaterial, dustMaterial].forEach((x) => x.dispose());
         renderer.dispose();

@@ -1,0 +1,36 @@
+/* Notifications (Toaster). Top right under the header; full width with margins on phones. Follows the site theme. */
+.tst-stack { position: fixed; z-index: 70; top: 88px; right: 16px; display: flex; flex-direction: column; gap: 10px; width: min(380px, calc(100vw - 32px)); pointer-events: none; }
+@media (max-width: 479px) { .tst-stack { top: 76px; right: 12px; left: 12px; width: auto; } }
+.tst {
+  --tst-c: #1655a3; --tst-bg: #ffffff; --tst-ink: #0f172a; --tst-muted: #475569; --tst-line: #e2e8f0;
+  position: relative; overflow: hidden; pointer-events: auto; display: flex; align-items: flex-start; gap: 12px; padding: 14px 12px 16px 14px;
+  border: 1px solid var(--tst-line); border-left: 4px solid var(--tst-c); border-radius: 14px; background: var(--tst-bg); color: var(--tst-ink);
+  box-shadow: 0 18px 40px -18px rgba(15, 23, 42, .45); animation: tst-in .35s cubic-bezier(.2, .9, .3, 1.1) both;
+}
+.tst-error { --tst-c: #dc2626; }
+html[data-theme="dark"] .tst { --tst-bg: #0f1b2e; --tst-ink: #eef4ff; --tst-muted: #b6c3d8; --tst-line: #24395a; box-shadow: 0 18px 40px -18px rgba(0, 0, 0, .8); }
+html[data-theme="dark"] .tst-success { --tst-c: #4a8dde; }
+html[data-theme="dark"] .tst-error { --tst-c: #f87171; }
+.tst.is-leaving { animation: tst-out .26s ease forwards; }
+.tst-ic { flex: none; width: 28px; height: 28px; color: var(--tst-c); }
+.tst-ic svg { width: 100%; height: 100%; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.tst-success .tst-ring { stroke-dasharray: 63; stroke-dashoffset: 63; animation: tst-draw .45s ease .05s forwards; }
+.tst-success .tst-tick { stroke-width: 2.4; stroke-dasharray: 16; stroke-dashoffset: 16; animation: tst-draw .3s ease .45s forwards; }
+.tst-body { flex: 1; min-width: 0; }
+.tst-title { font-size: .95rem; font-weight: 700; line-height: 1.35; }
+.tst-text { margin-top: 3px; font-size: .85rem; line-height: 1.45; color: var(--tst-muted); }
+.tst-x { flex: none; display: grid; place-items: center; width: 30px; height: 30px; margin: -4px -2px 0 0; border-radius: 8px; color: var(--tst-muted); }
+.tst-x svg { width: 16px; height: 16px; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.tst-x:hover { background: color-mix(in srgb, var(--tst-ink) 8%, transparent); color: var(--tst-ink); }
+.tst-x:focus-visible { outline: 2px solid var(--tst-c); outline-offset: 1px; }
+.tst-bar { position: absolute; left: 0; bottom: 0; height: 3px; width: 100%; background: var(--tst-c); opacity: .55; transform-origin: left; animation: tst-bar linear forwards; }
+@keyframes tst-in { from { opacity: 0; transform: translateX(24px); } }
+@keyframes tst-out { to { opacity: 0; transform: translateX(24px); } }
+@keyframes tst-draw { to { stroke-dashoffset: 0; } }
+@keyframes tst-bar { to { transform: scaleX(0); } }
+@media (prefers-reduced-motion: reduce) {
+  .tst, .tst.is-leaving { animation: none; }
+  .tst-success .tst-ring, .tst-success .tst-tick { animation: none; stroke-dashoffset: 0; }
+}
+
+

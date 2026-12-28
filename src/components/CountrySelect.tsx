@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useRef, useState, type KeyboardEvent } from "react";
 import { COUNTRIES } from "@/lib/countries";
+import { searchTerm } from "@/lib/search-term";
 
 /** Searchable country code picker: type a name ("ind") or a code ("+91", "91"). */
 export default function CountrySelect({ value, onChange }: { value: string; onChange: (iso: string) => void }) {
@@ -11,8 +12,8 @@ export default function CountrySelect({ value, onChange }: { value: string; onCh
   const trigger = useRef<HTMLButtonElement>(null);
   const selected = COUNTRIES.find((c) => c.iso === value) ?? COUNTRIES[0];
 
-  const term = query.trim().toLowerCase();
-  const code = term.replace("+", "");
+  const term = searchTerm(query);
+  const code = term.replace(/[+\s-]/g, "");
   const matches = COUNTRIES.filter((c) => !term || c.name.toLowerCase().includes(term) || (/^\d+$/.test(code) && c.dial.slice(1).startsWith(code)));
 
   useEffect(() => {
@@ -65,6 +66,7 @@ export default function CountrySelect({ value, onChange }: { value: string; onCh
             aria-activedescendant={matches[active] ? `cc-${matches[active].iso}` : undefined}
             aria-label="Search country or code"
             placeholder="Search country or code"
+            maxLength={40}
             value={query}
             onChange={(e) => { setQuery(e.target.value); setActive(0); }}
             onKeyDown={onKey}

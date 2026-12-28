@@ -1,0 +1,136 @@
+/*
+ * One movement per card family, so no two sections share the same hover. Pointer values come from Motion3D.tsx:
+ * --mx/--my (pointer position in %), --px/--py (-0.5..0.5) and --rx/--ry (tilt).
+ * Only transform and opacity animate. Pointer-following effects need a mouse (hover + fine pointer);
+ * touch screens get the plain lift, and reduced motion gets no movement at all.
+ *
+ *   Feature / platform cards   magnetic pull toward the pointer + a light that runs along the border
+ *   Workflow steps             slide in from the left, pulse trail on the step dots, shift right + progress sweep on hover
+ *   Teams & roles cards        the card tilts back while its icon pops forward (layered depth)
+ *   Pricing plans              lift; the Pro plan has a slow border sheen; the button pops
+ *   Offers & deals             elastic bounce, a diagonal sheen across the card, a wiggle on the discount and code
+ *   Awards & recognition       slow drift, a metallic reflection on hover (colours untouched)
+ * The hero scene has its own movement in home-hero.css.
+ */
+
+/* ---------- Feature / platform cards ---------- */
+:is(#main .card:not(form, [aria-labelledby^="plan-"]), .ref-home .pf-tile, #main .ib-card, #main .fp-card) { position: relative; }
+:is(#main .card:not(form, [aria-labelledby^="plan-"]), .ref-home .pf-tile, #main .ib-card, #main .fp-card)::before {
+  content: ""; position: absolute; inset: 0; z-index: 1; border-radius: inherit; padding: 1.5px; pointer-events: none; opacity: 0;
+  background: radial-gradient(200px circle at var(--mx, 50%) var(--my, 50%), #3d9bff, rgb(61 155 255 / .35) 40%, transparent 70%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  transition: opacity .3s;
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  :is(#main .card:not(form, [aria-labelledby^="plan-"]), .ref-home .pf-tile, #main .ib-card, #main .fp-card) {
+    transition: translate .35s cubic-bezier(.2, .8, .2, 1), box-shadow .3s, border-color .25s;
+  }
+  :is(#main .card:not(form, [aria-labelledby^="plan-"]), .ref-home .pf-tile, #main .ib-card, #main .fp-card):hover {
+    translate: calc(var(--px, 0) * 18px) calc(var(--py, 0) * 18px - 2px);
+    box-shadow: 0 24px 44px -26px rgb(18 92 181 / .55);
+  }
+  :is(#main .card:not(form, [aria-labelledby^="plan-"]), .ref-home .pf-tile, #main .ib-card, #main .fp-card):hover::before { opacity: 1; }
+}
+
+/* ---------- Workflow / "four steps" ---------- */
+#main .fl-steps > li, .ref-home .hiw-step { position: relative; }
+#main .fl-steps > li::before, .ref-home .hiw-step::before {
+  content: ""; position: absolute; left: 12px; right: 12px; bottom: 0; height: 3px; border-radius: 99px; pointer-events: none;
+  background: linear-gradient(90deg, #7db8ff, #1677e8); transform: scaleX(0); transform-origin: left; opacity: 0;
+  transition: transform .7s cubic-bezier(.2, .8, .2, 1), opacity .2s;
+}
+@media (prefers-reduced-motion: no-preference) {
+  /* slide in from the left as each step scrolls into view (where the browser supports scroll timelines) */
+  @supports (animation-timeline: view()) {
+    #main .fl-steps > li { animation: fx-slide-in linear both; animation-timeline: view(); animation-range: entry 0% entry 70%; }
+  }
+  /* the step dots pulse one after another: a trail running along the steps */
+  #main .fl-steps .fl-step-dot { animation: fx-trail 4s ease-in-out infinite; }
+  #main .fl-steps > li:nth-child(2) .fl-step-dot { animation-delay: .5s; }
+  #main .fl-steps > li:nth-child(3) .fl-step-dot { animation-delay: 1s; }
+  #main .fl-steps > li:nth-child(4) .fl-step-dot { animation-delay: 1.5s; }
+  #main .fl-steps > li:nth-child(n+5) .fl-step-dot { animation-delay: 2s; }
+  /* sections that draw their steps in (showcase.css): keep that entrance, then start the trail once it is done */
+  #main [data-own="draw"]:not([data-in]) .fl-steps .fl-step-dot { animation: none; }
+  #main [data-own="draw"][data-in] .fl-steps .fl-step-dot { animation: sc-dot .5s calc(var(--i) * .4s) cubic-bezier(.3,1.6,.5,1) both, fx-trail 4s calc(2.2s + var(--i) * .5s) ease-in-out infinite; }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  #main .fl-steps > li, .ref-home .hiw-step { transition: translate .35s cubic-bezier(.34, 1.56, .64, 1); }
+  #main .fl-steps > li:hover, .ref-home .hiw-step:hover { translate: 6px 0; }
+  #main .fl-steps > li:hover::before, .ref-home .hiw-step:hover::before { transform: scaleX(1); opacity: 1; }
+}
+@keyframes fx-slide-in { from { opacity: 0; translate: -24px 0; } }
+@keyframes fx-trail { 0%, 70%, 100% { box-shadow: 0 0 0 0 rgb(61 155 255 / 0); } 20% { box-shadow: 0 0 0 8px rgb(61 155 255 / .22), 0 0 18px rgb(61 155 255 / .45); } }
+
+/* ---------- Teams & roles ---------- */
+#main .fl-icon-row[href^="/teams-and-roles/"] {
+  position: relative; padding: 14px 16px; border-radius: 16px; border: 1px solid var(--line);
+  background: linear-gradient(165deg, color-mix(in srgb, var(--accent) 6%, transparent), transparent 70%);
+  transform-style: preserve-3d;
+}
+html[data-theme="dark"] #main .fl-icon-row[href^="/teams-and-roles/"] { background: linear-gradient(165deg, rgb(125 184 255 / .08), rgb(17 26 46 / .5) 70%); }
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  #main .fl-icon-row[href^="/teams-and-roles/"] { transition: transform .4s cubic-bezier(.2, .8, .2, 1), border-color .25s, box-shadow .3s; }
+  #main .fl-icon-row[href^="/teams-and-roles/"] .fl-ic { transition: transform .45s cubic-bezier(.34, 1.56, .64, 1), box-shadow .3s; }
+  #main .fl-icon-row[href^="/teams-and-roles/"]:hover {
+    transform: perspective(700px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+    border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); box-shadow: 0 22px 40px -26px rgb(18 92 181 / .6);
+  }
+  #main .fl-icon-row[href^="/teams-and-roles/"]:hover .fl-ic { transform: translateZ(20px) scale(1.12); box-shadow: 0 14px 22px -10px rgb(22 119 232 / .7); }
+}
+
+/* ---------- Pricing plans ---------- */
+#main [id^="plan-card-"] > .card { transition: transform .4s cubic-bezier(.2, .8, .2, 1), box-shadow .35s, border-color .25s; }
+#main [id^="plan-card-"] > .card .btn { transition: scale .3s cubic-bezier(.34, 1.56, .64, 1), box-shadow .25s; }
+/* the Pro plan: a slow sheen that travels round its border (visual only; no "recommended" claim is made) */
+#main #plan-card-pro > .card::before {
+  content: ""; position: absolute; inset: -2px; border-radius: inherit; padding: 2px; pointer-events: none;
+  background: linear-gradient(115deg, transparent 30%, #9cc8ff 45%, #fff 50%, #9cc8ff 55%, transparent 70%) 0 0 / 300% 100%;
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+}
+@media (prefers-reduced-motion: no-preference) {
+  #main #plan-card-pro > .card::before { animation: fx-sheen 5s linear infinite; }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  #main [id^="plan-card-"] > .card:hover { transform: translateY(-10px); box-shadow: 0 34px 60px -30px rgb(18 92 181 / .6); }
+  #main [id^="plan-card-"] > .card .btn:hover { scale: 1.05; }
+  #main [id^="plan-card-"] > .card .btn:active { scale: .97; }
+}
+@keyframes fx-sheen { from { background-position: 100% 0; } to { background-position: -200% 0; } }
+
+/* ---------- Offers & deals ---------- */
+#main .of-card::before {
+  content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; border-radius: inherit; opacity: 0;
+  background: linear-gradient(120deg, transparent 35%, rgb(255 255 255 / .55) 50%, transparent 65%); transform: translateX(-100%);
+}
+html[data-theme="dark"] #main .of-card::before { background: linear-gradient(120deg, transparent 35%, rgb(125 184 255 / .22) 50%, transparent 65%); }
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  #main .of-card:hover { transform: none; animation: fx-bounce .7s cubic-bezier(.3, 1.6, .5, 1) both; }
+  #main .of-card:hover::before { opacity: 1; transform: translateX(100%); transition: transform .8s ease-out, opacity .2s; }
+  #main .of-card:hover .of-discount { animation: fx-wiggle .6s ease-in-out; }
+  #main .of-card:hover .of-code-val { display: inline-block; animation: fx-wiggle .6s .1s ease-in-out; }
+}
+@keyframes fx-bounce { 0% { transform: translateY(0); } 35% { transform: translateY(-9px) scale(1.01); } 65% { transform: translateY(-3px); } 100% { transform: translateY(-6px); } }
+@keyframes fx-wiggle { 0%, 100% { transform: rotate(0); } 25% { transform: rotate(-5deg) scale(1.06); } 50% { transform: rotate(4deg) scale(1.06); } 75% { transform: rotate(-2deg); } }
+
+/* ---------- Awards & recognition (colours untouched) ---------- */
+:is(.as-card, #main .rc-badge, #main .rc-theme) { position: relative; }
+#main :is(.rc-badge, .rc-theme) { overflow: hidden; }
+#main :is(.rc-badge, .rc-theme)::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; border-radius: inherit;
+  background: linear-gradient(105deg, transparent 30%, rgb(255 255 255 / .5) 45%, rgb(255 255 255 / .15) 52%, transparent 62%); transform: translateX(-110%);
+}
+@media (prefers-reduced-motion: no-preference) {
+  :is(.as-card, #main .rc-badge, #main .rc-theme) { animation: fx-drift 9s ease-in-out infinite; }
+  :is(.as-card, #main .rc-badge, #main .rc-theme):nth-child(2n) { animation-delay: -3s; }
+  :is(.as-card, #main .rc-badge, #main .rc-theme):nth-child(3n) { animation-delay: -6s; }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  #main :is(.rc-badge, .rc-theme):hover::after { opacity: 1; transform: translateX(110%); transition: transform 1.1s ease-out, opacity .2s; }
+}
+@keyframes fx-drift { 0%, 100% { translate: 0 0; } 50% { translate: 0 -6px; } }
+
+/* moving cards never cause sideways scrolling */
+#main > *, .ref-home { overflow-x: clip; }

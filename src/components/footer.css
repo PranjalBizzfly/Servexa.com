@@ -1,0 +1,117 @@
+/* Mega-footer. Colours come from the --ft-* palette in globals.css plus the --mf-* tokens here,
+   so the footer follows the theme toggle. Light values follow the footer brief. */
+.mf {
+  --mf-head: #0f172a; --mf-link: #475569; --mf-hover: #2563eb;
+  --mf-tag: #1d63dc; --mf-pill-bg: #e0edff; --mf-pill-ink: #1d63dc; --mf-pill-hover: #cfe2ff;
+  --mf-card: #ffffff; --mf-award-bg: #fdf7ea; --mf-award-line: #ecd9a8; --mf-gold: #b07d1a;
+  position: relative;
+}
+html[data-theme="dark"] .mf {
+  --mf-head: #ffffff; --mf-link: #a9b4c6; --mf-hover: #6cb2ff;
+  --mf-tag: #1d63dc; --mf-pill-bg: rgba(76, 155, 240, .15); --mf-pill-ink: #8cc4ff; --mf-pill-hover: rgba(76, 155, 240, .26);
+  --mf-card: rgba(255, 255, 255, .05); --mf-award-bg: #17130b; --mf-award-line: #4a3810; --mf-gold: #e8b84a;
+}
+
+/* Tagline pill, centred on the top border. */
+.mf-tag { position: absolute; top: 0; left: 50%; z-index: 2; translate: -50% -50%; margin: 0; max-width: calc(100% - 32px); }
+.mf-tag span {
+  display: block; padding: 7px 20px; border-radius: 999px; background: var(--mf-tag); color: #fff;
+  font-size: 13px; font-weight: 700; font-style: italic; letter-spacing: .01em; white-space: nowrap;
+  overflow: hidden; text-overflow: ellipsis; box-shadow: 0 6px 18px -6px rgba(29, 99, 220, .55);
+}
+
+/* Grid: brand + five link columns, then 3, 2 and 1 columns. */
+.mf-grid { display: grid; gap: 36px 28px; padding-top: 60px; padding-bottom: 40px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 560px) { .mf-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .mf-brand { grid-column: 1 / -1; } }
+@media (min-width: 900px) { .mf-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } .mf-brand { grid-column: auto; } }
+@media (min-width: 1280px) { .mf-grid { grid-template-columns: minmax(0, 1.3fr) repeat(5, minmax(0, 1fr)); gap: 36px 24px; } }
+
+.mf-col { display: flex; flex-direction: column; gap: 28px; min-width: 0; }
+.mf-group { min-width: 0; }
+.mf-group ul { display: grid; gap: 7px; }
+.mf-h, .mf-label { margin-bottom: 12px; font-size: 11.5px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--mf-head); }
+.mf-link { font-size: 13.5px; line-height: 1.4; color: var(--mf-link); transition: color .2s, translate .2s; }
+.mf-link:hover { color: var(--mf-hover); }
+.mf-link:focus-visible, .mf-pill:focus-visible, .mf-award:focus-visible, .mf-qcard:focus-visible, .mf-contact:focus-visible, .mf-social:focus-visible {
+  outline: 2px solid var(--mf-hover); outline-offset: 3px; border-radius: 6px;
+}
+
+/* "All …" pills. */
+.mf-pill {
+  display: inline-block; max-width: 100%; margin-top: 12px; padding: 5px 13px; border-radius: 999px;
+  background: var(--mf-pill-bg); color: var(--mf-pill-ink); font-size: 12.5px; font-weight: 700;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; vertical-align: top;
+  transition: background-color .2s, translate .2s, box-shadow .2s;
+}
+.mf-pill:hover { background: var(--mf-pill-hover); translate: 0 -2px; box-shadow: 0 6px 14px -8px rgba(29, 99, 220, .6); }
+
+/* Brand column. */
+.mf-brand { min-width: 0; max-width: 420px; }
+.mf-desc { margin: 14px 0 22px; font-size: 14px; line-height: 1.6; color: var(--ft-muted-2); }
+.mf-socials { display: flex; flex-wrap: wrap; gap: 8px; }
+.mf-social {
+  display: grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; color: #fff;
+  transition: translate .2s, filter .2s, box-shadow .2s;
+}
+.mf-social svg { width: 16px; height: 16px; }
+.mf-social.is-fb { background: #1877f2; }
+.mf-social.is-ig { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fd5949 45%, #d6249f 60%, #285aeb 90%); }
+.mf-social.is-in { background: #0a66c2; }
+.mf-social.is-x { background: #0f1419; }
+.mf-social.is-mail { background: #1d63dc; }
+html[data-theme="dark"] .mf-social.is-x { background: #2a3140; }
+a.mf-social:hover { translate: 0 -2px; filter: brightness(1.08); box-shadow: 0 6px 14px -6px rgba(15, 23, 42, .45); }
+
+.mf-award {
+  display: flex; align-items: center; gap: 12px; margin-top: 22px; padding: 12px 14px; border-radius: 14px;
+  background: var(--mf-award-bg); border: 1px solid var(--mf-award-line); transition: translate .2s, box-shadow .2s;
+}
+.mf-award:hover { translate: 0 -2px; box-shadow: 0 10px 22px -14px rgba(176, 125, 26, .7); }
+.mf-ribbon {
+  display: grid; place-items: center; flex-shrink: 0; width: 38px; height: 38px; border-radius: 50%; color: #5a3d05;
+  background: radial-gradient(circle at 34% 28%, #fff4cc, #f5d26b 40%, #d9a521 72%, #a0700c);
+}
+.mf-ribbon svg { width: 20px; height: 20px; }
+.mf-award-k { display: block; font-size: 10.5px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--mf-gold); }
+.mf-award-t { display: block; font-size: 14px; font-weight: 700; color: var(--mf-head); }
+
+.mf-contact { display: inline-flex; align-items: center; gap: 8px; margin-top: 16px; font-size: 14px; font-weight: 600; color: var(--mf-link); transition: color .2s; }
+.mf-contact svg { color: var(--mf-tag); }
+.mf-contact:hover { color: var(--mf-hover); }
+
+.mf-quick { display: grid; gap: 8px; margin-top: 16px; }
+.mf-qcard {
+  display: flex; align-items: center; gap: 11px; padding: 10px 12px; border-radius: 12px;
+  background: var(--mf-card); border: 1px solid var(--ft-line); transition: border-color .2s, translate .2s, box-shadow .2s;
+}
+.mf-qcard:hover { border-color: var(--ft-accent-line); translate: 0 -2px; box-shadow: 0 8px 18px -12px rgba(15, 23, 42, .35); }
+.mf-qicon { display: grid; place-items: center; flex-shrink: 0; width: 32px; height: 32px; border-radius: 9px; background: var(--mf-pill-bg); color: var(--mf-pill-ink); }
+.mf-qt { display: block; font-size: 13.5px; font-weight: 700; color: var(--mf-head); }
+.mf-qs { display: block; font-size: 12.5px; color: var(--mf-link); }
+
+/* Entrance: the columns rise in a short stagger once OwnMotion marks the footer data-in. */
+@media (prefers-reduced-motion: no-preference) {
+  html.own-js .mf:not([data-in]) .mf-grid > * { opacity: 0; translate: 0 18px; }
+  .mf[data-in] .mf-grid > * { transition: opacity .6s ease, translate .7s cubic-bezier(.2,.7,.2,1); }
+  .mf .mf-grid > :nth-child(2) { transition-delay: 60ms; } .mf .mf-grid > :nth-child(3) { transition-delay: 120ms; }
+  .mf .mf-grid > :nth-child(4) { transition-delay: 180ms; } .mf .mf-grid > :nth-child(5) { transition-delay: 240ms; }
+  .mf .mf-grid > :nth-child(6) { transition-delay: 300ms; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mf-pill:hover, a.mf-social:hover, .mf-award:hover, .mf-qcard:hover { translate: none; }
+}
+
+/* Section 2: the company directory, under a divider. 5 columns on desktop; below that the groups flow in reading
+   order (display: contents on the columns) into 3, 2 and 1 columns. */
+.mf-dir { display: grid; gap: 28px 28px; padding-top: 36px; padding-bottom: 36px; border-top: 1px solid var(--ft-line); grid-template-columns: minmax(0, 1fr); }
+.mf-dir-col { display: contents; }
+@media (min-width: 560px) { .mf-dir { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 900px) { .mf-dir { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1280px) { .mf-dir { grid-template-columns: repeat(5, minmax(0, 1fr)); } .mf-dir-col { display: flex; flex-direction: column; gap: 28px; min-width: 0; } }
+.mf-h-line { position: relative; padding-bottom: 9px; border-bottom: 1px solid var(--ft-line); }
+.mf-h-line::after { content: ""; position: absolute; left: 0; bottom: -1px; width: 24px; height: 2px; background: var(--mf-tag); }
+/* Section 3: the bottom bar */
+.mf-bar { background: var(--ft-bar); }
+.mf-cardlogo { transition: translate .2s; }
+@media (prefers-reduced-motion: no-preference) { .mf-cardlogo:hover { translate: 0 -2px; } }

@@ -48,7 +48,7 @@ for (const l of internal) {
 
 const failed = rows.filter((r) => r.issues.length);
 const md = [
-  `# Servexa page audit`, ``, `Base: ${base}  `, `Pages in sitemap: ${urls.length}  `,
+  `# Frubia page audit`, ``, `Base: ${base}  `, `Pages in sitemap: ${urls.length}  `,
   `robots.txt: ${robots.status} (${/Sitemap:/i.test(robots.text) ? "references sitemap" : "NO sitemap line"})  `,
   `Pages with issues: ${failed.length}  `, `Broken internal links: ${broken.length}`, ``,
   `| Path | Status | Words | Issues |`, `|---|---|---|---|`,

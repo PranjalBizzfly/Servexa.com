@@ -5,7 +5,7 @@
     {
      "h2": "What the module is for",
      "body": [
-      "Central platforms are outside products, such as SoftwareWatch, that read Servexa data through a gateway. This module is where you control that access. The Central platforms topic explains the basic rule: with no key issued, every request is refused. Everything else in the module follows from that, because access is granted one key at a time and can be withdrawn at any moment.",
+      "Central platforms are outside products, such as SoftwareWatch, that read Frubia data through a gateway. This module is where you control that access. The Central platforms topic explains the basic rule: with no key issued, every request is refused. Everything else in the module follows from that, because access is granted one key at a time and can be withdrawn at any moment.",
       "Start with New data platform to create a platform and issue its first key, then use Issue a key, switch on or off to add keys or stop a whole platform. A platform page shows its name, description and whether it is switched on, with its keys listed below."
      ]
     },
@@ -292,7 +292,7 @@
     {
      "h2": "Entered by people",
      "body": [
-      "Servexa does not record these details by itself. Someone needs to fill them in for each organisation. Leaving them empty means the platforms have nothing to use to recognise it, so treat this page as a setup task rather than something that fills automatically."
+      "Frubia does not record these details by itself. Someone needs to fill them in for each organisation. Leaving them empty means the platforms have nothing to use to recognise it, so treat this page as a setup task rather than something that fills automatically."
      ]
     },
     {
@@ -304,8 +304,8 @@
    ],
    "faq": [
     {
-     "q": "Does Servexa fill in company details automatically?",
-     "a": "No. Servexa does not record these by itself."
+     "q": "Does Frubia fill in company details automatically?",
+     "a": "No. Frubia does not record these by itself."
     },
     {
      "q": "What does Company details include?",
@@ -542,7 +542,7 @@
     {
      "h2": "How it fits the page",
      "body": [
-      "The rest of the suggestion page works as usual. You still see The suggestion with its number, title and status, and you can use Review, Comments and Activity. Applications reach Servexa through the integration settings, and Approve or Reject there controls whether a project can start sending suggestions."
+      "The rest of the suggestion page works as usual. You still see The suggestion with its number, title and status, and you can use Review, Comments and Activity. Applications reach Frubia through the integration settings, and Approve or Reject there controls whether a project can start sending suggestions."
      ]
     }
    ],
@@ -904,14 +904,14 @@
     {
      "h2": "Projects and routing",
      "body": [
-      "Integration settings covers how connected applications reach Servexa. Routing explains whether someone can be assigned a project's chats and tickets, and Approve or Reject lets a project start sending tickets and suggestions or blocks it. You can tick several requests and handle them together.",
+      "Integration settings covers how connected applications reach Frubia. Routing explains whether someone can be assigned a project's chats and tickets, and Approve or Reject lets a project start sending tickets and suggestions or blocks it. You can tick several requests and handle them together.",
       "Chat availability appears when connected applications are told chat is unavailable and says why, usually that no valid Chat Widget URL is in effect."
      ]
     },
     {
      "h2": "Addresses",
      "body": [
-      "Servexa API address and Chat Widget URL are the two addresses you set. Test widget URL checks the widget address, and Save or remove applies or clears what you entered.",
+      "Frubia API address and Chat Widget URL are the two addresses you set. Test widget URL checks the widget address, and Save or remove applies or clears what you entered.",
       "Good to know adds that each application's Integration Key is generated from the application, and a blank field uses the server configuration."
      ]
     }
@@ -1013,12 +1013,12 @@
     }
    ]
   },
-  "servexa-api-address": {
+  "frubia-api-address": {
    "sections": [
     {
      "h2": "What it is",
      "body": [
-      "The Servexa API address is where the Servexa API is. Connected applications need to know it to reach the service."
+      "The Frubia API address is where the Frubia API is. Connected applications need to know it to reach the service."
      ]
     },
     {
@@ -1050,7 +1050,7 @@
     {
      "h2": "What to enter",
      "body": [
-      "The Chat Widget URL is the exact address of servexa-chat-widget.js on the web host. It is not the API host, so it differs from the value in Servexa API address."
+      "The Chat Widget URL is the exact address of servexa-chat-widget.js on the web host. It is not the API host, so it differs from the value in Frubia API address."
      ]
     },
     {
@@ -1120,13 +1120,13 @@
     {
      "h2": "Removing",
      "body": [
-      "Remove saved addresses falls back to the server configuration. This undoes what you saved here, and the badge in Servexa API address shows whether the value in use is saved or from the server."
+      "Remove saved addresses falls back to the server configuration. This undoes what you saved here, and the badge in Frubia API address shows whether the value in use is saved or from the server."
      ]
     },
     {
      "h2": "Before you save",
      "body": [
-      "Use Test widget URL first to check the widget address. Good to know adds that a blank field uses the server configuration. Both addresses, the Servexa API address and the Chat Widget URL, are covered by this action."
+      "Use Test widget URL first to check the widget address. Good to know adds that a blank field uses the server configuration. Both addresses, the Frubia API address and the Chat Widget URL, are covered by this action."
      ]
     }
    ],
@@ -1152,7 +1152,7 @@
     {
      "h2": "Blank fields",
      "body": [
-      "A blank field uses the server configuration. That applies to the addresses you can set in Servexa API address and Chat Widget URL, so leaving one empty is a valid choice."
+      "A blank field uses the server configuration. That applies to the addresses you can set in Frubia API address and Chat Widget URL, so leaving one empty is a valid choice."
      ]
     },
     {

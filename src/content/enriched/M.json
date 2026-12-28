@@ -4,14 +4,14 @@
    {
     "h2": "Applications as the unit of support",
     "body": [
-     "In Servexa, each connected product is an application. Registering one generates its code and a ticket prefix, and shows a one-time integration key straight after. An application page then brings together its overview, integration, team, users, support tickets, feature suggestions, ownership, development access, activity and settings.",
+     "In Frubia, each connected product is an application. Registering one generates its code and a ticket prefix, and shows a one-time integration key straight after. An application page then brings together its overview, integration, team, users, support tickets, feature suggestions, ownership, development access, activity and settings.",
      "Every application has an assigned Manager, and every ticket and feature suggestion from that application routes to them. A team leader can be assigned or reassigned from the application, and teams still waiting for a leader are listed so nothing is left unowned."
     ]
    },
    {
     "h2": "Clients and their support terms",
     "body": [
-     "Beyond applications, Servexa groups work under clients. A client record holds its profile, contacts, documents, support plan, escalation rules and custom instructions that agents should read before working that client's tickets.",
+     "Beyond applications, Frubia groups work under clients. A client record holds its profile, contacts, documents, support plan, escalation rules and custom instructions that agents should read before working that client's tickets.",
      "The Effective SLA view shows the response and resolution targets that actually apply to a client by priority, including the calendar and escalation steps. The Applications and Clients guides describe these screens in detail."
     ]
    },
@@ -20,15 +20,15 @@
     "body": [
      "The Knowledge Center keeps articles, an FAQ, Common Issues and RCA entries, and Release Notes. Everyone can read and search it, while only the owning team and administrators add or change articles.",
      "Articles can be limited to staff or opened to customers of a chosen application once published. The Knowledge Base guide also covers how the section is doing, including views, searches and how often suggestions shown while someone writes a ticket were opened.",
-     "Servexa also records who owns each application. Profile and ownership lists the primary support owner, backup agents and team, support readiness and category routing, which says which team takes which kind of ticket. It then covers modules, environments, dependencies, documentation and contacts, and configuration notes, each list with its own Save where you may edit.",
+     "Frubia also records who owns each application. Profile and ownership lists the primary support owner, backup agents and team, support readiness and category routing, which says which team takes which kind of ticket. It then covers modules, environments, dependencies, documentation and contacts, and configuration notes, each list with its own Save where you may edit.",
      "Tables across the platform behave consistently, with chosen columns, row selection for export and page totals for the current filters."
     ]
    }
   ],
   "faq": [
    {
-    "q": "What is an application in Servexa?",
-    "a": "An application is a registered external product. Servexa generates its code and ticket prefix, and shows a one-time integration key after registration."
+    "q": "What is an application in Frubia?",
+    "a": "An application is a registered external product. Frubia generates its code and ticket prefix, and shows a one-time integration key after registration."
    },
    {
     "q": "Who receives tickets from a connected application?",
@@ -46,7 +46,7 @@
     "h2": "What happens when you register a product",
     "body": [
      "Registering an application creates its code and ticket prefix and shows the integration key once. The connection then moves through a lifecycle: pending, active, rejected or revoked. Connection status is the most important fact on the Integration tab, and approving or rejecting a request, or generating the first API key, happens there.",
-     "Once the connection is active, the application may submit support tickets and feature suggestions. Servexa also gives each application a Base URL and a widget address to copy into the product."
+     "Once the connection is active, the application may submit support tickets and feature suggestions. Frubia also gives each application a Base URL and a widget address to copy into the product."
     ]
    },
    {
@@ -61,7 +61,7 @@
     "body": [
      "When a ticket or chat ends, customers rate it. The ratings feed Reports & Analytics, where you can filter by application, client, team or agent. If a connected application needs to know about changes, an outbound webhook can be called whenever a ticket or feature suggestion changes status, with deliveries logged and failed ones retried by hand once the receiving end is fixed.",
      "Developers have a path of their own. After an application is registered, its developer can be invited by email to the Developer Workspace, and the Claude plugin reads the live integration contract against the active version.",
-     "Public issue reporting adds an entry point for people who cannot sign in. A public code lets visitors report sign-in or sign-up problems, and it can be regenerated if it leaked. Requests reach Servexa whether the customer is signed in or not."
+     "Public issue reporting adds an entry point for people who cannot sign in. A public code lets visitors report sign-in or sign-up problems, and it can be regenerated if it leaked. Requests reach Frubia whether the customer is signed in or not."
     ]
    }
   ],
@@ -76,7 +76,7 @@
    },
    {
     "q": "Can a connected product be notified of status changes?",
-    "a": "Yes. An outbound webhook address can be saved per application, and Servexa calls it whenever a ticket or feature suggestion changes status."
+    "a": "Yes. An outbound webhook address can be saved per application, and Frubia calls it whenever a ticket or feature suggestion changes status."
    }
   ]
  },
@@ -85,7 +85,7 @@
    {
     "h2": "Working the list",
     "body": [
-     "Servexa's tables share the same controls everywhere. Customize Columns lets you choose which columns show, their order and what is pinned, and the choice is remembered for that table. You can tick rows, or the header box for a page, to export just those or act on several at once.",
+     "Frubia's tables share the same controls everywhere. Customize Columns lets you choose which columns show, their order and what is pinned, and the choice is remembered for that table. You can tick rows, or the header box for a page, to export just those or act on several at once.",
      "On an application or client page, tickets appear with number, title, status and who it is with, while priority and type are available through Customize Columns. Search by number, title or words, and narrow with filters shown as removable chips."
     ]
    },
@@ -174,7 +174,7 @@
    {
     "h2": "Checking that someone can serve a project",
     "body": [
-     "When an administrator approves a project that nobody can be assigned to, Servexa shows a warning with a link to Teams. The Routing indicator in Integration Settings states whether someone can be assigned that project's chats and tickets.",
+     "When an administrator approves a project that nobody can be assigned to, Frubia shows a warning with a link to Teams. The Routing indicator in Integration Settings states whether someone can be assigned that project's chats and tickets.",
      "Chat availability also matters. If connected applications are told chat is unavailable, the page says why, usually that no valid Chat Widget URL is in effect."
     ]
    },
@@ -195,7 +195,7 @@
    },
    {
     "q": "What happens if I approve a project nobody can serve?",
-    "a": "Servexa shows a warning with a link to Teams."
+    "a": "Frubia shows a warning with a link to Teams."
    },
    {
     "q": "How do teams without a leader show up?",
@@ -208,7 +208,7 @@
    {
     "h2": "Setting up the widget",
     "body": [
-     "Chat depends on two addresses in Integration Settings. The Servexa API address is entered without /api/v1 and must use https. The Chat Widget URL is the exact address of servexa-chat-widget.js on the web host, not the API host, and connected applications load the chat from it.",
+     "Chat depends on two addresses in Integration Settings. The Frubia API address is entered without /api/v1 and must use https. The Chat Widget URL is the exact address of servexa-chat-widget.js on the web host, not the API host, and connected applications load the chat from it.",
      "Test widget URL fetches the address and checks that it really serves the chat widget. Nothing is saved by the test. Saved addresses apply without a rebuild, and other servers pick them up within about half a minute."
     ]
    },
@@ -222,7 +222,7 @@
    {
     "h2": "Private conversations between staff",
     "body": [
-     "Chat in Servexa covers live conversations with customers and private conversations between staff. Different kinds of events, such as a new chat, a team message or an escalation, can each be given their own sound.",
+     "Chat in Frubia covers live conversations with customers and private conversations between staff. Different kinds of events, such as a new chat, a team message or an escalation, can each be given their own sound.",
      "Administrators set default sounds by event type and role, and everyone can still choose their own in Profile.",
      "Chat and tickets share the same people, so availability and capacity set in the routing profile apply here too. Staff marked Away or On break are routed around.",
      "Remove saved addresses falls back to the server configuration, and a blank field uses the server configuration as well. Chat availability notices explain when connected applications are told chat is unavailable."
@@ -250,14 +250,14 @@
     "h2": "Reviewing a suggestion",
     "body": [
      "Each suggestion shows its number, title and status, the description, the stated business need and, once rejected, the reason. During review you can approve or reject it, ask for clarification, or move it through its next status.",
-     "For a suggestion that came from a connected product, Servexa also records the product's own reference and reporter."
+     "For a suggestion that came from a connected product, Frubia also records the product's own reference and reporter."
     ]
    },
    {
     "h2": "Submitting an idea",
     "body": [
      "Under What would you like to see?, you choose the application, give the suggestion a short title, describe what you want and optionally say why you need it. Screenshots or mock-ups can be attached as images, PDF, text, CSV, JSON, Office files or zip, up to 10 MB each.",
-     "Once submitted, you can follow it in Servexa."
+     "Once submitted, you can follow it in Frubia."
     ]
    },
    {
@@ -266,7 +266,7 @@
      "After a customer picks a rating, they can choose from that rating's active suggestions, and each pick is added to their comment. Administrators see how many active and inactive suggestions each rating has, and a rating with none shows customers only the comment box.",
      "Release notes then close the loop. A release lists each feature, improvement, bug fix and known limitation with links to the ticket or article behind it. See the Feature Suggestions and Release Notes guides.",
      "Administrators decide what customers see during rating. Suggestions per rating are active or inactive, and the counts show how many of each exist. Changes apply to the next customer, so a team can refine the prompts without affecting anyone mid-way.",
-     "Suggestions can also be raised by staff for their own applications, and Servexa shows the status each one has reached so submitters know where it stands in review."
+     "Suggestions can also be raised by staff for their own applications, and Frubia shows the status each one has reached so submitters know where it stands in review."
     ]
    }
   ],
@@ -417,7 +417,7 @@
    {
     "h2": "Building against the contract",
     "body": [
-     "The Claude plugin guide explains how a developer connects an application to Servexa with the Servexa Claude plugin, against the active version. The plugin reads the live contract, so nothing is downloaded or replaced by hand.",
+     "The Claude plugin guide explains how a developer connects an application to Frubia with the Frubia Claude plugin, against the active version. The plugin reads the live contract, so nothing is downloaded or replaced by hand.",
      "After a one-time setup per machine, regular use checks whether a repository is current and applies changes on a branch when a new version is released. Commit the two .servexa files the plugin writes, and never paste the guide token into a chat."
     ]
    },
@@ -425,7 +425,7 @@
     "h2": "Versions and change checklists",
     "body": [
      "Each version shows its state, when it became active and a summary of changes. You can compare two versions, and by default it is the previous version against the active one.",
-     "For an application, a checklist has one item per change, with breaking changes marked. Recording that an application is integrated notes what a person confirmed, and Servexa does not verify it.",
+     "For an application, a checklist has one item per change, with breaking changes marked. Recording that an application is integrated notes what a person confirmed, and Frubia does not verify it.",
      "An application's page offers Developer Workspace as a shortcut, and its Support tickets tab lists tickets for the application with status and who each is with.",
      "Feature suggestions that reach engineering have already been through review, and release notes close the loop afterwards. A release lists changes with links to the ticket or article behind each one."
     ]
@@ -437,7 +437,7 @@
     "a": "It is a read-only token for integration documentation, used by the Claude plugin and the update check. It cannot submit tickets."
    },
    {
-    "q": "Does Servexa verify that an integration is complete?",
+    "q": "Does Frubia verify that an integration is complete?",
     "a": "No. Marking it integrated records what a person confirmed."
    },
    {
@@ -540,7 +540,7 @@
    {
     "h2": "Webhooks and issue reporting",
     "body": [
-     "Save an outbound webhook address and Servexa calls it with an event whenever a ticket or feature suggestion from the application changes status. Every delivery is signed with a signing secret so the application can check it came from Servexa. Rotating the secret stops the old one at once.",
+     "Save an outbound webhook address and Frubia calls it with an event whenever a ticket or feature suggestion from the application changes status. Every delivery is signed with a signing secret so the application can check it came from Frubia. Rotating the secret stops the old one at once.",
      "Public issue reporting uses a public code that lets visitors who cannot sign in report sign-in or sign-up problems. Copy it, or regenerate it if it leaked."
     ]
    },
@@ -560,7 +560,7 @@
     "a": "No. The key is shown only once, though you can regenerate it."
    },
    {
-    "q": "How do I tell a webhook came from Servexa?",
+    "q": "How do I tell a webhook came from Frubia?",
     "a": "Every delivery is signed with a signing secret."
    },
    {
@@ -615,7 +615,7 @@
    {
     "h2": "Changing a password",
     "body": [
-     "Enter your current password, and Servexa emails a 6-digit code. Enter it, then choose the new password. Nothing changes until the last step. Passwords on sign-up pages must be at least 8 and at most 16 characters and include a special character."
+     "Enter your current password, and Frubia emails a 6-digit code. Enter it, then choose the new password. Nothing changes until the last step. Passwords on sign-up pages must be at least 8 and at most 16 characters and include a special character."
     ]
    },
    {
@@ -793,7 +793,7 @@
     "h2": "Staying current with the integration guide",
     "body": [
      "For a connected application, a brief and download can be copied or saved as Markdown and given to its developers or their coding agent. A checklist lists one item per change, with breaking changes marked.",
-     "The Check your own files tool searches project files you choose or paste for lines that mention changed contract terms, in your browser only, and nothing is uploaded. Servexa cannot see your application's code. See the Claude Plugin Guide.",
+     "The Check your own files tool searches project files you choose or paste for lines that mention changed contract terms, in your browser only, and nothing is uploaded. Frubia cannot see your application's code. See the Claude Plugin Guide.",
      "Suggestions arrive with number, title, status, description and stated business need, and tickets sent to Development carry a Troubleshooting performed checklist.",
      "QA testers verify against the original request before shipping. Release notes list each change with links to the ticket or article behind it, so what was tested can be traced."
     ]
@@ -819,7 +819,7 @@
    {
     "h2": "Who the platform serves",
     "body": [
-     "Servexa covers several kinds of people. Sign-in portals exist for managers, team leaders, team members, engineering, knowledge base publishers, customers and administrators. Clients, applications, teams and people can all be set up in the platform.",
+     "Frubia covers several kinds of people. Sign-in portals exist for managers, team leaders, team members, engineering, knowledge base publishers, customers and administrators. Clients, applications, teams and people can all be set up in the platform.",
      "Administrators manage the people who run support: users and staff, their invitations and availability, teams and roles."
     ]
    },
@@ -833,7 +833,7 @@
    {
     "h2": "Documentation inside the product",
     "body": [
-     "Servexa carries guidance for its own screens, with guides for topics such as SLA Policies & Performance, Canned Replies, Reports & Analytics, Scheduled Reports, Knowledge Base, Release Notes and the Claude Plugin Guide. The pages on this site draw on that same guidance.",
+     "Frubia carries guidance for its own screens, with guides for topics such as SLA Policies & Performance, Canned Replies, Reports & Analytics, Scheduled Reports, Knowledge Base, Release Notes and the Claude Plugin Guide. The pages on this site draw on that same guidance.",
      "Integration settings hold the API address and chat widget URL every connected project is given, and email delivery and templates control how mail goes out.",
      "Super Admin tools include scheduled management email about every registered application and maintenance windows."
     ]
@@ -841,7 +841,7 @@
   ],
   "faq": [
    {
-    "q": "Which portals does Servexa have?",
+    "q": "Which portals does Frubia have?",
     "a": "Portals for managers, team leaders, team members, engineering, knowledge base publishers, customers and administrators."
    },
    {
@@ -849,7 +849,7 @@
     "a": "Administrators manage users and staff, invitations, availability, teams and roles."
    },
    {
-    "q": "Does Servexa have built-in guidance?",
+    "q": "Does Frubia have built-in guidance?",
     "a": "Yes. Its screens carry guides covering topics such as SLA policies, reports and release notes."
    }
   ]
@@ -874,8 +874,8 @@
     "h2": "Reaching support as a customer",
     "body": [
      "A customer who cannot sign in can report a problem through a public issue form, with no account needed. After submitting, the customer is told the support team will reach out at the email given, and a verification link lets them follow the ticket from their account.",
-     "Servexa is under maintenance at times, and only staff can sign in until it is over.",
-     "Bookings are managed by the Servexa team in an Availability area. Working hours, call lengths, days off and sender details are set there, and a warning appears if upcoming bookings fall outside new hours. Those bookings are kept.",
+     "Frubia is under maintenance at times, and only staff can sign in until it is over.",
+     "Bookings are managed by the Frubia team in an Availability area. Working hours, call lengths, days off and sender details are set there, and a warning appears if upcoming bookings fall outside new hours. Those bookings are kept.",
      "At a glance, the team sees calls today and this week, Meet-now calls and no-shows of the last 30 days."
     ]
    }
@@ -891,7 +891,7 @@
    },
    {
     "q": "Who is told when a call is booked?",
-    "a": "The sales team recipients configured in Servexa are emailed."
+    "a": "The sales team recipients configured in Frubia are emailed."
    }
   ]
  },
@@ -900,14 +900,14 @@
    {
     "h2": "Beyond the queue",
     "body": [
-     "Servexa also carries the things around a ticket. Clients bring together applications, support plans, tickets and activity. A knowledge base holds articles, an FAQ and Common Issues and RCA entries. Release notes record what shipped.",
+     "Frubia also carries the things around a ticket. Clients bring together applications, support plans, tickets and activity. A knowledge base holds articles, an FAQ and Common Issues and RCA entries. Release notes record what shipped.",
      "Together, these keep the people who answer requests, the people who build the product and the people who read the results working from the same record."
     ]
    },
    {
     "h2": "Administration you can see",
     "body": [
-     "Platform health reports in plain language whether customers are affected and what to fix first. Email delivery tracks SMTP accounts with failover, and maintenance mode lets a Super Admin close Servexa now or schedule a window.",
+     "Platform health reports in plain language whether customers are affected and what to fix first. Email delivery tracks SMTP accounts with failover, and maintenance mode lets a Super Admin close Frubia now or schedule a window.",
      "Administrators also manage roles, permissions, menus and portals, so each person sees only what their role and applications allow."
     ]
    },
@@ -922,7 +922,7 @@
   ],
   "faq": [
    {
-    "q": "Does Servexa include a knowledge base?",
+    "q": "Does Frubia include a knowledge base?",
     "a": "Yes. The Knowledge Center has articles, an FAQ, Common Issues and RCA entries, and release notes."
    },
    {
@@ -940,7 +940,7 @@
    {
     "h2": "Capabilities beyond the headline list",
     "body": [
-     "Alongside tickets, chat and SLAs, Servexa covers the surrounding controls. Teams and people hold availability and routing profiles, roles and permissions set what each person can open, and menus and portals shape navigation.",
+     "Alongside tickets, chat and SLAs, Frubia covers the surrounding controls. Teams and people hold availability and routing profiles, roles and permissions set what each person can open, and menus and portals shape navigation.",
      "Applications, clients and central platforms cover what is connected, who it belongs to and who may read its data through the gateway."
     ]
    },
@@ -954,7 +954,7 @@
    {
     "h2": "Tools for admins and developers",
     "body": [
-     "Platform health, feature flags and maintenance mode help administrators keep Servexa running. The Claude plugin guide helps developers connect an application against the active version of the integration contract.",
+     "Platform health, feature flags and maintenance mode help administrators keep Frubia running. The Claude plugin guide helps developers connect an application against the active version of the integration contract.",
      "Table behaviour is consistent across these areas. Choose columns, select rows to export or act on several at once, and pick how many rows a page shows to see the total for the current filters.",
      "Each area has a matching guide inside the product, so a team can learn a screen in the place where it is used."
     ]
@@ -963,7 +963,7 @@
   "faq": [
    {
     "q": "Where can I read about each screen?",
-    "a": "Servexa carries guides for its own screens, with topics such as SLA Policies & Performance and Canned Replies."
+    "a": "Frubia carries guides for its own screens, with topics such as SLA Policies & Performance and Canned Replies."
    },
    {
     "q": "Is there a review step for knowledge base articles?",

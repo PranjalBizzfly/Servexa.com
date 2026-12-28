@@ -3,9 +3,9 @@
   "_module": {
    "sections": [
     {
-     "h2": "One table pattern across Servexa",
+     "h2": "One table pattern across Frubia",
      "body": [
-      "Most lists in Servexa are tables, and they share the same controls. Once you know how to shape one table, you know how to shape the rest. This module covers the three table topics, Customize Columns, Select rows and Pages and totals, along with the filters and row actions that sit around them.",
+      "Most lists in Frubia are tables, and they share the same controls. Once you know how to shape one table, you know how to shape the rest. This module covers the three table topics, Customize Columns, Select rows and Pages and totals, along with the filters and row actions that sit around them.",
       "Customize Columns decides what you see: which columns show, in what order and which are pinned. Your choice is remembered for the table you set it on, so you do not need to repeat it each visit."
      ]
     },
@@ -930,7 +930,7 @@
      "h2": "A health page written for people",
      "body": [
       "Platform Health answers one question first: are customers affected? Green means everything works. Red says in one sentence what customers are feeling and which part to fix first, and the button takes you there. The page checks by itself every 30 seconds, and Refresh checks again right away.",
-      "Working well lists the parts of Servexa that are fine, each with one number, and there is nothing to do there."
+      "Working well lists the parts of Frubia that are fine, each with one number, and there is nothing to do there."
      ]
     },
     {
@@ -996,7 +996,7 @@
     {
      "h2": "Where the parts come from",
      "body": [
-      "Working well lists the parts of Servexa that are fine, each with one number. Needs fixing now lists those that are broken. Selecting a part from either view gives the detail panel.",
+      "Working well lists the parts of Frubia that are fine, each with one number. Needs fixing now lists those that are broken. Selecting a part from either view gives the detail panel.",
       "Worth a look lists things that are not broken but need a check."
      ]
     },

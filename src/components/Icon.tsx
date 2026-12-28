@@ -24,6 +24,11 @@ const P: Record<string, string> = {
   menu: "M4 7h16M4 12h16M4 17h16",
   close: "M6 6l12 12M18 6 6 18",
   chevron: "m6 9 6 6 6-6",
+  search: "M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14ZM20 20l-4-4",
+  bolt: "M13 3 5 13.5h6L10 21l8-10.5h-6L13 3Z",
+  database: "M4 6c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3ZM4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3",
+  calendar: "M4 6h16v14H4V6ZM4 10h16M8 3v5M16 3v5",
+  download: "M12 4v11M7 10l5 5 5-5M4 20h16",
 };
 
 export default function Icon({ name, className = "h-5 w-5" }: { name: string; className?: string }) {

@@ -4,7 +4,7 @@ import { EOL } from "node:os";
 import path from "node:path";
 import { COUNTRIES } from "./countries.ts";
 import { getSalesforgeSettings, sendLeadToSalesforge, type Options } from "./salesforge.ts";
-import { FIELDS, validate, type Values } from "./validate.ts";
+import { FIELDS, consentError, validate, type Values } from "./validate.ts";
 
 export type Deps = {
   /** Runs work after the response has been sent. */
@@ -26,8 +26,12 @@ export async function handleContact(request: Request, { defer, save = saveToDisk
   const input = body as Record<string, unknown>;
   const text = (key: string) => (typeof input[key] === "string" ? (input[key] as string).trim() : "");
   const values = { country: text("country"), ...Object.fromEntries(FIELDS.map((f) => [f, text(f)])) } as Values;
+  // The extra topic field only belongs to "Other"; drop anything sent with another topic.
+  if (values.topic !== "Other") values.topicOther = "";
 
-  const errors = validate(values);
+  const errors: Record<string, string> = { ...validate(values) };
+  const consent = consentError(input.consent);
+  if (consent) errors.consent = consent;
   if (Object.keys(errors).length) return Response.json({ errors }, { status: 422 });
 
   // The form holds the national number; add the chosen dial code. Italy keeps its leading 0.
@@ -38,7 +42,9 @@ export async function handleContact(request: Request, { defer, save = saveToDisk
 
   // Saved on this server, one JSON object per line.
   try {
-    await save(JSON.stringify({ receivedAt: new Date().toISOString(), ...values }) + EOL);
+    const receivedAt = new Date().toISOString();
+    // Consent is stored with the message (when it was given), not sent on to Salesforge.
+    await save(JSON.stringify({ receivedAt, ...values, consent: true, consentAt: receivedAt }) + EOL);
   } catch (error) {
     console.error("Contact message not saved", error);
     // A read-only host (serverless) cannot write the file. With a listener set, Salesforge is the

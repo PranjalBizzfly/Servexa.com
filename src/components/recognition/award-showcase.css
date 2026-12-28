@@ -1,0 +1,199 @@
+/* Home page awards band (AwardShowcase). Light: warm cream; dark: deep navy with the same gold accents. */
+.as-band {
+  --as-bg: linear-gradient(120deg, #f0f6fe 0%, #e6f0fd 45%, #eef4ff 100%);
+  --as-ink: #0b1f44;
+  --as-muted: #4a5568;
+  --as-card: #ffffff;
+  --as-card-line: #cfdef1;
+  --as-gold: #1a69c9;
+  --as-gold-2: #3e8ff1;
+  --as-blue: #1677e8;
+  --as-chip-bg: #deecfd;
+  position: relative;
+  overflow: hidden;
+  background: var(--as-bg);
+  color: var(--as-ink);
+  padding: clamp(56px, 7vw, 96px) 20px;
+}
+html[data-theme="dark"] .as-band {
+  --as-bg: radial-gradient(ellipse at 80% 20%, rgba(62,143,241,.10), transparent 55%), linear-gradient(120deg, #0a1628 0%, #0b1a30 55%, #0d1f3d 100%);
+  --as-ink: #eef4ff;
+  --as-muted: #c3d1e8;
+  --as-card: #10213b;
+  --as-card-line: #2b4a75;
+  --as-gold: #3e8ff1;
+  --as-chip-bg: rgba(62,143,241,.14);
+  --as-blue: #4c9bf0;
+}
+.as-band::after { content: ""; position: absolute; right: -10%; top: -20%; width: 55%; height: 140%; background: radial-gradient(closest-side, rgba(22,119,232,.10), transparent); pointer-events: none; }
+
+.as-wrap { position: relative; z-index: 1; max-width: calc(var(--page-max) - 2 * var(--page-pad)); margin: 0 auto; display: grid; gap: 48px; align-items: center; }
+@media (min-width: 960px) { .as-wrap { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 64px; } }
+
+/* left column */
+.as-eyebrow { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border: 1px solid color-mix(in srgb, var(--as-gold) 45%, transparent); border-radius: 999px; background: var(--as-chip-bg); color: var(--as-gold); font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.as-copy h2 { margin-top: 18px; font-size: clamp(2.25rem, 4.6vw, 3.5rem); line-height: 1.08; font-weight: 800; color: var(--as-ink); }
+.as-hl { position: relative; display: inline-block; color: var(--as-blue); }
+.as-hl::after { content: ""; position: absolute; left: 0; right: 0; bottom: -.08em; height: .16em; border-radius: 99px; background: linear-gradient(90deg, var(--as-gold-2), var(--as-blue)); opacity: .85; }
+.as-lead { margin-top: 18px; max-width: 34rem; font-size: 1.05rem; line-height: 1.65; color: var(--as-muted); }
+.as-meta { margin-top: 20px; display: flex; align-items: center; gap: 10px; font-size: .95rem; font-weight: 600; color: var(--as-ink); }
+.as-btn { margin-top: 26px; display: inline-flex; align-items: center; gap: 8px; padding: 14px 26px; border-radius: 999px; background: var(--as-blue); color: #fff; font-weight: 700; box-shadow: 0 14px 30px -14px rgba(22,119,232,.7); transition: transform .2s, box-shadow .2s; }
+.as-btn:hover { transform: translateY(-2px); box-shadow: 0 18px 34px -14px rgba(22,119,232,.8); }
+html[data-theme="dark"] .as-btn { color: #04101f; }
+
+/* medal */
+.as-medal { display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; color: var(--as-gold); background: var(--as-chip-bg); flex: none; }
+.as-medal svg { width: 20px; height: 20px; }
+.as-medal-lg { display: grid; margin: 0 auto; width: 76px; height: 76px; background: radial-gradient(circle at 35% 30%, #d3e5fc, #5da1f3 60%, #1a69c9); color: #093a76; box-shadow: 0 10px 24px -10px rgba(26,105,201,.8), inset 0 0 0 4px rgba(255,255,255,.5); }
+.as-medal-lg svg { width: 46px; height: 46px; }
+
+/* cards */
+.as-cards { display: grid; gap: 20px; }
+@media (min-width: 600px) { .as-cards { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); align-items: center; } }
+.as-side { display: grid; gap: 20px; }
+.as-card { position: relative; overflow: hidden; border: 1px solid var(--as-card-line); border-radius: 22px; background: var(--as-card); box-shadow: 0 24px 50px -30px rgba(11,31,68,.45); transition: transform .3s, box-shadow .3s; }
+.as-card:hover { transform: translateY(-4px); box-shadow: 0 30px 60px -30px rgba(11,31,68,.55); }
+.as-card-main { padding: 30px 28px 28px; text-align: center; background: linear-gradient(180deg, color-mix(in srgb, var(--as-gold-2) 10%, var(--as-card)), var(--as-card) 55%); }
+.as-card-sm { padding: 20px 22px; }
+.as-card h3 { margin-top: 6px; font-size: 1.15rem; font-weight: 800; line-height: 1.25; color: var(--as-ink); }
+.as-card-sm h3 { font-size: 1rem; }
+
+/* corner ribbon */
+.as-ribbon { position: absolute; top: 18px; right: -38px; width: 150px; padding: 5px 0; transform: rotate(40deg); background: linear-gradient(90deg, #1a69c9, #3e8ff1, #1a69c9); color: #041b36; font-size: 10px; font-weight: 800; letter-spacing: .1em; text-align: center; text-transform: uppercase; box-shadow: 0 4px 10px -4px rgba(0,0,0,.35); }
+.as-card-sm .as-ribbon { top: 14px; right: -44px; width: 140px; font-size: 9px; }
+
+.as-chip { display: inline-block; margin-top: 14px; padding: 4px 12px; border-radius: 999px; background: var(--as-chip-bg); color: var(--as-gold); font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.as-card-sm .as-chip { margin-top: 6px; }
+.as-stat { margin-top: 10px; font-family: var(--font-display); font-size: 3rem; font-weight: 800; line-height: 1; background: linear-gradient(90deg, #1a69c9, #3e8ff1); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.as-card-sm .as-stat { margin-top: 0; font-size: 1.9rem; }
+.as-stat-word { font-size: 2.2rem; letter-spacing: -.01em; }
+.as-card-sm .as-stat-word { font-size: 1.35rem; }
+.as-issuer { margin-top: 4px; font-size: .85rem; font-weight: 600; color: var(--as-muted); }
+.as-text { margin: 12px auto 0; max-width: 22rem; font-size: .9rem; line-height: 1.55; color: var(--as-muted); }
+.as-pill { margin-top: 18px; display: inline-flex; align-items: center; gap: 6px; padding: 9px 18px; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--as-gold) 50%, transparent); background: var(--as-chip-bg); color: var(--as-gold); font-size: .85rem; font-weight: 700; transition: background .2s; }
+.as-pill:hover { background: color-mix(in srgb, var(--as-gold-2) 25%, transparent); }
+.as-link { margin-top: 10px; display: inline-flex; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--as-card-line); color: var(--as-blue); font-size: .8rem; font-weight: 700; }
+.as-link:hover { border-color: var(--as-blue); }
+.as-btn:focus-visible, .as-pill:focus-visible, .as-link:focus-visible { outline: 3px solid var(--as-blue); outline-offset: 3px; }
+
+@media (prefers-reduced-motion: reduce) { .as-card, .as-btn { transition: none; } .as-card:hover, .as-btn:hover { transform: none; } }
+
+/* Closer match to the reference layout: gold "excellence", left-aligned warm main card, footer row on the side cards. */
+.as-copy h2 { font-size: clamp(2.1rem, 3.8vw, 3.1rem); letter-spacing: -.02em; }
+.as-hl { color: transparent; background: linear-gradient(90deg, #1375ed, #1170e5); -webkit-background-clip: text; background-clip: text; }
+.as-hl::after { background: linear-gradient(90deg, #1375ed, #1170e5); opacity: .9; height: .12em; bottom: -.06em; }
+html[data-theme="dark"] .as-hl { background-image: linear-gradient(90deg, #3086ef, #217dee); }
+
+.as-cards { gap: 18px; }
+@media (min-width: 600px) { .as-cards { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); } }
+.as-side { gap: 18px; }
+
+.as-card-main { text-align: left; padding: 30px 30px 28px; border-color: #b6d3f6;
+  background: radial-gradient(120% 70% at 0% 0%, rgba(255,255,255,.9), transparent 60%), linear-gradient(160deg, #f3f8fe 0%, #dfedfd 55%, #cbe1fb 100%);
+  box-shadow: 0 30px 60px -30px rgba(26,105,201,.55), 0 0 0 6px rgba(62,143,241,.08); }
+html[data-theme="dark"] .as-card-main { border-color: #203a5a; background: radial-gradient(120% 70% at 0% 0%, rgba(62,143,241,.16), transparent 60%), linear-gradient(160deg, #13253f 0%, #1a2a40 60%, #1f283e 100%); box-shadow: 0 30px 60px -30px rgba(0,0,0,.7), 0 0 0 6px rgba(62,143,241,.06); }
+.as-card-main .as-medal-lg { margin: 0; width: 64px; height: 64px; }
+.as-card-main .as-medal-lg svg { width: 38px; height: 38px; }
+.as-card-main .as-chip { margin-top: 16px; }
+.as-card-main .as-stat { margin-top: 12px; font-size: clamp(2.6rem, 4vw, 3.4rem); letter-spacing: -.02em; background: none; color: var(--as-ink); -webkit-text-fill-color: currentColor; }
+.as-card-main .as-stat-word { font-size: clamp(2.1rem, 3.2vw, 2.6rem); }
+.as-card-main h3 { margin-top: 8px; font-size: 1.25rem; }
+.as-card-main .as-text { margin: 12px 0 0; }
+
+.as-card-sm { display: flex; flex-direction: column; padding: 20px 22px 18px; }
+.as-card-sm .as-stat { font-size: 1.75rem; }
+.as-card-sm .as-chip { align-self: flex-start; margin-top: 8px; font-size: 10px; padding: 3px 10px; }
+.as-card-sm h3 { margin-top: 10px; }
+.as-foot { margin-top: 10px; display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; }
+.as-foot .as-issuer { margin-top: 0; font-size: .8rem; }
+.as-foot .as-link { margin-top: 0; flex: none; border: 0; padding: 4px 0; color: var(--as-gold); }
+.as-foot .as-link:hover { text-decoration: underline; }
+
+/* Light mode contrast: a deeper gold for small gold text on cream, a deeper blue behind white button text. */
+.as-band { --as-gold: #0b468f; --as-blue: #1268d3; }
+html[data-theme="dark"] .as-band { --as-gold: #3e8ff1; --as-blue: #4c9bf0; }
+/* Small cards: a slightly longer ribbon so "Verified · 2027" or "Winner" fits without clipping. */
+.as-card-sm .as-ribbon { top: 18px; right: -42px; width: 150px; }
+
+/* Hover: the card lifts and soft light rays sweep across it (used only on the award cards). */
+.as-card::after {
+  content: ""; position: absolute; inset: -40%; pointer-events: none; opacity: 0;
+  background: repeating-conic-gradient(from 200deg at 20% 0%, rgba(255,255,255,0) 0deg 9deg, rgba(40,126,232,.22) 10deg 13deg, rgba(255,255,255,0) 14deg 22deg);
+  -webkit-mask: linear-gradient(115deg, transparent 30%, #000 48%, #000 56%, transparent 72%); mask: linear-gradient(115deg, transparent 30%, #000 48%, #000 56%, transparent 72%);
+  -webkit-mask-size: 250% 100%; mask-size: 250% 100%; -webkit-mask-position: 100% 0; mask-position: 100% 0;
+  transition: opacity .35s, -webkit-mask-position .9s ease, mask-position .9s ease;
+}
+html[data-theme="dark"] .as-card::after { background: repeating-conic-gradient(from 200deg at 20% 0%, rgba(255,255,255,0) 0deg 9deg, rgba(145,191,247,.24) 10deg 13deg, rgba(255,255,255,0) 14deg 22deg); }
+.as-card:hover { transform: translateY(-6px); }
+.as-card:hover::after { opacity: 1; -webkit-mask-position: 0 0; mask-position: 0 0; }
+@media (prefers-reduced-motion: reduce) { .as-card::after { display: none; } .as-card:hover { transform: none; } }
+
+/* ---- Site theme for the section (left column and background). The award cards keep their own gold styling:
+   they read the --as-* variables above, which are left exactly as they were. ---- */
+.as-band { background: linear-gradient(180deg, #eaf1fb 0%, #f3f7fd 45%, var(--ice) 100%); }
+html[data-theme="dark"] .as-band { background: radial-gradient(1000px 520px at 78% 35%, #0e2240 0%, transparent 60%), linear-gradient(180deg, #08101f 0%, #070c16 55%, var(--ice) 100%); }
+.as-band::after { background: radial-gradient(closest-side, color-mix(in srgb, var(--accent) 12%, transparent), transparent); }
+/* the blue pill badge used across the site ("The Platform") */
+.as-eyebrow { padding: 6px 14px; border: 1px solid rgba(22,119,232,.22); background: #dae9fb; color: #195eae; font-size: 11.5px; font-weight: 800; letter-spacing: .08em; }
+html[data-theme="dark"] .as-eyebrow { background: #1f3b69; color: #8cc2ff; }
+.as-copy h2 { color: var(--ink); }
+.as-hl, html[data-theme="dark"] .as-hl { color: transparent; background-image: linear-gradient(90deg, var(--accent), #60a5fa); -webkit-background-clip: text; background-clip: text; }
+.as-hl::after { background: linear-gradient(90deg, var(--accent), #60a5fa); opacity: .85; }
+.as-lead { color: var(--muted); }
+.as-meta { color: var(--ink); }
+.as-meta .as-medal { color: var(--accent-2); background: color-mix(in srgb, var(--accent) 12%, transparent); }
+.as-btn, html[data-theme="dark"] .as-btn { color: #fff; background: linear-gradient(135deg, #1677e8, #125cb5); box-shadow: 0 14px 30px -14px rgba(22,119,232,.7); }
+/* card shadows that sit cleanly on the blue/slate background (cards themselves unchanged) */
+.as-card { box-shadow: 0 24px 50px -30px rgba(15,45,95,.38); }
+.as-card:hover { box-shadow: 0 30px 60px -30px rgba(15,45,95,.5); }
+html[data-theme="dark"] .as-card { box-shadow: 0 28px 56px -28px rgba(0,0,0,.85), 0 0 0 1px rgba(140,194,255,.04); }
+html[data-theme="dark"] .as-card:hover { box-shadow: 0 34px 64px -28px rgba(0,0,0,.9), 0 0 0 1px rgba(140,194,255,.08); }
+
+
+
+/* ---- Gold award cards (as in the reference): the cards, the eyebrow pill and the underline under "excellence" are
+   gold; the section background, heading and button stay in the site blues. An allowed exception to the blue palette,
+   like the footer recognition badge. ---- */
+.as-band {
+  --as-gold: #8a5f0e;          /* small gold text on cream: 5.6:1 */
+  --as-gold-2: #d9a521;
+  --as-gold-hi: #f5d26b;
+  --as-chip-bg: #fbf1d9;
+  --as-card: #ffffff;
+  --as-card-line: #ecdcb4;
+  --as-stat: linear-gradient(90deg, #b9790f, #e0a12c);
+}
+html[data-theme="dark"] .as-band {
+  --as-gold: #f0c35a;
+  --as-gold-2: #d9a521;
+  --as-gold-hi: #f5d26b;
+  --as-chip-bg: rgba(232,184,74,.14);
+  --as-card: #121a2b;
+  --as-card-line: #4a3a17;
+  --as-stat: linear-gradient(90deg, #f5d26b, #e8b84a);
+}
+.as-eyebrow, html[data-theme="dark"] .as-eyebrow { border-color: color-mix(in srgb, var(--as-gold-2) 55%, transparent); background: var(--as-chip-bg); color: var(--as-gold); }
+.as-hl::after { background: linear-gradient(90deg, var(--as-gold-hi), var(--as-gold-2)); }
+.as-meta .as-medal { color: var(--as-gold); background: var(--as-chip-bg); }
+
+.as-medal-lg { color: #5a3d05; background: radial-gradient(circle at 34% 28%, #fff4cc, #f5d26b 38%, #d9a521 68%, #a0700c); box-shadow: inset 0 0 0 3px rgba(255,241,196,.75), inset 0 -5px 10px rgba(120,78,6,.35), 0 0 0 4px rgba(217,165,33,.18), 0 12px 26px -10px rgba(160,112,12,.7); }
+
+.as-card { border-color: var(--as-card-line); }
+.as-card-main { border-color: #ead49c;
+  background: radial-gradient(120% 70% at 0% 0%, rgba(255,255,255,.95), transparent 60%), linear-gradient(160deg, #fffdf7 0%, #fdf4df 50%, #eef4fd 100%);
+  box-shadow: 0 30px 60px -30px rgba(160,112,12,.45), 0 0 0 6px rgba(217,165,33,.08); }
+html[data-theme="dark"] .as-card-main { border-color: #5a4518;
+  background: radial-gradient(120% 70% at 0% 0%, rgba(232,184,74,.14), transparent 60%), linear-gradient(160deg, #1b1a1f 0%, #15192a 55%, #111a2e 100%);
+  box-shadow: 0 30px 60px -30px rgba(0,0,0,.8), 0 0 0 6px rgba(232,184,74,.06); }
+.as-card-main .as-stat { color: #5c3f07; }
+html[data-theme="dark"] .as-card-main .as-stat { color: #f7dc8f; }
+.as-card-sm .as-stat { background: var(--as-stat); -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent; }
+
+.as-ribbon { background: linear-gradient(90deg, #c8901a, #f5d26b 50%, #c8901a); color: #4a3205; }
+.as-chip { background: var(--as-chip-bg); color: var(--as-gold); }
+.as-pill { border-color: color-mix(in srgb, var(--as-gold-2) 60%, transparent); background: var(--as-chip-bg); color: var(--as-gold); }
+.as-pill:hover { background: color-mix(in srgb, var(--as-gold-2) 24%, transparent); }
+.as-foot .as-link { color: var(--as-gold); }
+.as-pill:focus-visible, .as-link:focus-visible { outline-color: var(--as-gold-2); }
+.as-card::after { background: repeating-conic-gradient(from 200deg at 20% 0%, rgba(255,255,255,0) 0deg 9deg, rgba(217,165,33,.2) 10deg 13deg, rgba(255,255,255,0) 14deg 22deg); }
+html[data-theme="dark"] .as-card::after { background: repeating-conic-gradient(from 200deg at 20% 0%, rgba(255,255,255,0) 0deg 9deg, rgba(245,210,107,.16) 10deg 13deg, rgba(255,255,255,0) 14deg 22deg); }

@@ -1,4 +1,4 @@
-# Servexa page audit
+# Frubia page audit
 
 Base: http://localhost:3100  
 Pages in sitemap: 328  
@@ -31,11 +31,11 @@ Broken internal links: 0
 | /teams-and-roles/team-leaders | 200 | 496 | ok |
 | /teams-and-roles/team-members | 200 | 471 | ok |
 | /teams-and-roles/engineering | 200 | 468 | ok |
-| /company/about-servexa | 200 | 434 | ok |
+| /company/about-frubia | 200 | 434 | ok |
 | /company/contact-sales | 200 | 501 | ok |
 | /product-guide | 200 | 940 | ok |
-| /servexa | 200 | 919 | no JSON-LD |
-| /about-servexa/awards | 200 | 487 | ok |
+| /frubia | 200 | 919 | no JSON-LD |
+| /about-frubia/awards | 200 | 487 | ok |
 | /pricing/fair-price-guarantee | 200 | 2652 | ok |
 | /products | 200 | 399 | ok |
 | /solutions | 200 | 377 | ok |
@@ -185,7 +185,7 @@ Broken internal links: 0
 | /product-guide/integration-settings/routing | 200 | 431 | ok |
 | /product-guide/integration-settings/approve-or-reject | 200 | 449 | ok |
 | /product-guide/integration-settings/chat-availability | 200 | 488 | ok |
-| /product-guide/integration-settings/servexa-api-address | 200 | 461 | ok |
+| /product-guide/integration-settings/frubia-api-address | 200 | 461 | ok |
 | /product-guide/integration-settings/chat-widget-url | 200 | 479 | ok |
 | /product-guide/integration-settings/test-widget-url | 200 | 492 | ok |
 | /product-guide/integration-settings/save-or-remove | 200 | 461 | ok |
@@ -320,7 +320,7 @@ Broken internal links: 0
 | /product-guide/claude-plugin-guide/version-numbers-and-changelog | 200 | 470 | ok |
 | /product-guide/claude-plugin-guide/this-application-and-this-version | 200 | 497 | ok |
 | /product-guide/claude-plugin-guide/brief-and-download | 200 | 497 | ok |
-| /product-guide/claude-plugin-guide/this-application-in-servexa | 200 | 498 | ok |
+| /product-guide/claude-plugin-guide/this-application-in-frubia | 200 | 498 | ok |
 | /product-guide/claude-plugin-guide/status-and-notes | 200 | 474 | ok |
 | /product-guide/claude-plugin-guide/check-your-own-files | 200 | 428 | ok |
 | /product-guide/claude-plugin-guide/checklist | 200 | 380 | ok |

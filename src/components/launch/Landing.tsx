@@ -24,7 +24,7 @@ export function Orbit() {
     e.currentTarget.style.setProperty("--py", `${((e.clientY - b.top) / b.height - 0.5) * 24}px`);
   };
   return (
-    <div className="orbit" onPointerMove={move} role="img" aria-label="Illustration: requests from several products orbiting one Servexa workspace">
+    <div className="orbit" onPointerMove={move} role="img" aria-label="Illustration: requests from several products orbiting one Frubia workspace">
       <div className="orbit-scene">
         {["Tickets", "Live chat", "SLAs"].map((label, i) => (
           <div key={label} className="ring" style={{ inset: `${i * 16}%`, animationDuration: `${34 - i * 8}s` }}>
@@ -90,7 +90,7 @@ export function Demo() {
 
 const ENGINE = [
   { title: "Connect", text: "Each product is registered and connected with its own project API key.", rows: ["Product 01 · API key added", "Product 02 · API key added", "Chat widget ready"] },
-  { title: "Receive", text: "Tickets and feature ideas from your products land in Servexa automatically.", rows: ["Ticket · Payment issue", "Live chat · Can't sign in", "Feature idea · Bulk export"] },
+  { title: "Receive", text: "Tickets and feature ideas from your products land in Frubia automatically.", rows: ["Ticket · Payment issue", "Live chat · Can't sign in", "Feature idea · Bulk export"] },
   { title: "Route", text: "Requests flow from Manager to Team Leader to Member, so each one has an owner.", rows: ["Manager", "Team Leader", "Member · owner"] },
   { title: "Close", text: "Work is tracked to resolution, and the customer rates it.", rows: ["Resolved", "SLA met", "Rating requested"] },
 ];
@@ -141,7 +141,7 @@ export function HeroCards() {
       <div className="stage3d">
         <div className="layer-back"><Orbit /></div>
         <div className="hero-screen" aria-hidden="true">
-          <p className="flex justify-between border-b border-line px-4 py-3 text-xs font-bold text-muted"><span>● ● ●&nbsp; Servexa workspace</span><span>Illustrative</span></p>
+          <p className="flex justify-between border-b border-line px-4 py-3 text-xs font-bold text-muted"><span>● ● ●&nbsp; Frubia workspace</span><span>Illustrative</span></p>
           {[["Payment issue", "Assigned", 40], ["API error", "In progress", 65], ["Export delay", "Resolved", 100]].map(([name, state, done], i) => (
             <div key={name} className="px-4 py-3">
               <p className="flex justify-between text-sm font-semibold"><span>{name}</span><span className="text-accent2">{state}</span></p>
@@ -242,7 +242,7 @@ export function Compare() {
       <ul className="mt-3 space-y-3 text-sm">
         {items.map((x) => (
           <li key={x}>
-            <span aria-hidden="true" className={`mr-2 font-extrabold ${title === "With Servexa" ? "text-accent2" : "text-[#e5636b]"}`}>{title === "With Servexa" ? "✓" : "✕"}</span>
+            <span aria-hidden="true" className={`mr-2 font-extrabold ${title === "With Frubia" ? "text-accent2" : "text-[#639ee5]"}`}>{title === "With Frubia" ? "✓" : "✕"}</span>
             {x}
           </li>
         ))}
@@ -253,13 +253,13 @@ export function Compare() {
     <div className="mx-auto max-w-3xl">
       <div className="relative grid overflow-hidden rounded-3xl border border-line">
         <div className="col-start-1 row-start-1 bg-tint p-6 text-right [&_li]:ml-auto [&_li]:max-w-[45%] [&_p]:ml-auto [&_p]:max-w-[45%]">
-          {side("With Servexa", ["One workspace for every product", "An owner on each request", "SLA clocks on each ticket", "Work moves when someone is away"])}
+          {side("With Frubia", ["One workspace for every product", "An owner on each request", "SLA clocks on each ticket", "Work moves when someone is away"])}
         </div>
         <div className="nav-surface col-start-1 row-start-1 p-6 [&_li]:max-w-[45%] [&_p]:max-w-[45%]" style={{ clipPath: `inset(0 ${100 - at}% 0 0)` }}>
           {side("The manual way", ["Requests spread across inboxes", "Ownership agreed by message", "Deadlines checked by hand", "Work waits for people to return"])}
         </div>
       </div>
-      <input type="range" min={0} max={100} value={at} onChange={(e) => setAt(Number(e.target.value))} aria-label="Slide to compare the manual way with Servexa" className="mt-4 w-full accent-[#1677e8]" />
+      <input type="range" min={0} max={100} value={at} onChange={(e) => setAt(Number(e.target.value))} aria-label="Slide to compare the manual way with Frubia" className="mt-4 w-full accent-[#1677e8]" />
     </div>
   );
 }
@@ -267,6 +267,7 @@ export function Compare() {
 export function Popup() {
   const ref = useRef<HTMLDialogElement>(null);
   const close = () => ref.current?.close();
+  const last = useRef<HTMLElement | null>(null);
 
   useEffect(() => {
     const t = setTimeout(() => {
@@ -274,28 +275,42 @@ export function Popup() {
         if (sessionStorage.getItem("launch-popup")) return;
         sessionStorage.setItem("launch-popup", "1");
       } catch {}
+      last.current = document.activeElement as HTMLElement | null;
       ref.current?.showModal();
       document.body.style.overflow = "hidden";
     }, 700);
+    // Keep Tab and Shift+Tab inside the open popup (from the Design Kit's PromoPopup).
+    const trap = (e: KeyboardEvent) => {
+      const d = ref.current;
+      if (e.key !== "Tab" || !d?.open) return;
+      const items = d.querySelectorAll<HTMLElement>("a[href], button:not([disabled])");
+      if (!items.length) return;
+      const first = items[0], end = items[items.length - 1];
+      const at = document.activeElement;
+      if (e.shiftKey && (at === first || !d.contains(at))) { e.preventDefault(); end.focus(); }
+      else if (!e.shiftKey && (at === end || !d.contains(at))) { e.preventDefault(); first.focus(); }
+    };
+    document.addEventListener("keydown", trap);
     return () => {
       clearTimeout(t);
+      document.removeEventListener("keydown", trap);
       document.body.style.overflow = "";
     };
   }, []);
 
   return (
-    <dialog ref={ref} className="launch-dialog popup max-w-[980px]" aria-modal="true" aria-labelledby="popup-title" onClose={() => { document.body.style.overflow = ""; }} onClick={(e) => e.target === ref.current && close()}>
+    <dialog ref={ref} className="launch-dialog popup max-w-[980px]" aria-modal="true" aria-labelledby="popup-title" onClose={() => { document.body.style.overflow = ""; last.current?.focus?.({ preventScroll: true }); }} onClick={(e) => e.target === ref.current && close()}>
       <div className="relative grid md:grid-cols-[500px_1fr]">
         <button type="button" onClick={close} aria-label="Close" className="absolute right-4 top-4 z-10 grid h-10 w-10 place-items-center rounded-full border border-white/15 text-white">✕</button>
 
-        <div className="popup-art flex" role="img" aria-label="Illustration of a Servexa ticket list">
+        <div className="popup-art flex" role="img" aria-label="Illustration of a Frubia ticket list">
           <p className="popup-pill floaty self-start"><b>Tickets</b> · Live chat · SLAs</p>
           <div className="popup-window floaty">
             <p className="flex items-center gap-1.5 border-b border-white/10 px-4 py-3 text-xs text-[#a9b4c6]">
-              <i className="h-2.5 w-2.5 rounded-full bg-[#ff5f57]" /><i className="h-2.5 w-2.5 rounded-full bg-[#febc2e]" /><i className="h-2.5 w-2.5 rounded-full bg-[#28c840]" />
+              <i className="h-2.5 w-2.5 rounded-full bg-[#63a4f3]" /><i className="h-2.5 w-2.5 rounded-full bg-[#3c8df0]" /><i className="h-2.5 w-2.5 rounded-full bg-[#2870c8]" />
               <span className="ml-3">{SITE.name} · Tickets</span>
             </p>
-            <ul className="bg-white px-4 py-1 text-xs text-[#1f2933]">
+            <ul className="bg-[#ffffff] px-4 py-1 text-xs text-[#1b2337]">
               {[["Payment issue", "Assigned"], ["Login issue", "In progress"], ["API error", "Waiting"], ["Export delay", "Resolved"]].map(([t, s]) => (
                 <li key={t} className="flex justify-between border-b border-[#e1e6ee] py-3 last:border-0"><span className="font-semibold">{t}</span><span className="rounded-full bg-[#e8f2fd] px-2 py-0.5 text-[#125cb5]">{s}</span></li>
               ))}
@@ -339,7 +354,7 @@ export function StickyBar() {
   }, []);
   if (!on) return null;
   return (
-    <div className="nav-surface page-enter fixed inset-x-0 bottom-0 z-30 border-t border-line py-3 pl-4 pr-20">
+    <div data-float-avoid className="nav-surface page-enter fixed inset-x-0 bottom-0 z-30 border-t border-line py-3 pl-4 pr-20">
       <div className="flex items-center justify-center gap-4">
         <p className="hidden text-sm font-bold sm:block">Free 14-day trial. No card needed.</p>
         <a href={SITE.app.signup} className="btn btn-primary !py-2">Start free</a>

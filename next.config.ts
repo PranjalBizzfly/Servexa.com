@@ -10,12 +10,25 @@ const nextConfig: NextConfig = {
       const interim = `ecosystem/${to.split("/")[1]}`;
       if (from.startsWith("ecosystem/") && interim !== from) moved.push([interim, to]);
     }
-    moved.push(["recognition", "about-servexa/awards"], ["company/recognition", "about-servexa/awards"]);
+    moved.push(["recognition", "about-frubia/awards"], ["company/recognition", "about-frubia/awards"]);
+    // Deals & Offers now live inside Pricing (src/content/deals.ts). Old addresses of the deals that remain move to
+    // their new pages; the removed legacy deals (Black Friday, 11.11 and others) have no page and no redirect.
+    moved.push(["offers-and-deals", "pricing/deals_and_offers"], ["deals", "pricing/deals_and_offers"]);
+    for (const [old, slug] of [["christmas", "christmas_offer"], ["boxing-day", "boxing_day_offer"], ["year-end-clearance", "year_end_clearance_offer"], ["new-year", "new_year_offer"]]) {
+      moved.push([`deals/${old}`, `pricing/deals_and_offers/${slug}`], [`deals/${old}-offer`, `pricing/deals_and_offers/${slug}`]);
+    }
+    // Other names for the integrations directory.
+    moved.push(["integrations", "technology-ecosystem/integrations"], ["apps", "technology-ecosystem/integrations"], ["apps-directory", "technology-ecosystem/integrations"]);
     // Header-menu pages now live under their section name.
     const sectioned: [string, string][] = [
       ["platform", "platform/platform-overview"], ["platform-overview", "platform/platform-overview"],
       ["how-it-works", "platform/how-it-works"],
-      ["about", "company/about-servexa"], ["about-servexa", "company/about-servexa"],
+      ["about", "company/about-frubia"], ["about-frubia", "company/about-frubia"],
+      // Old Servexa-branded URLs.
+      ["servexa", "frubia"], ["about-servexa", "company/about-frubia"], ["company/about-servexa", "company/about-frubia"],
+      ["about-servexa/:path*", "about-frubia/:path*"],
+      ["product-guide/integration-settings/servexa-api-address", "product-guide/integration-settings/frubia-api-address"],
+      ["product-guide/claude-plugin-guide/this-application-in-servexa", "product-guide/claude-plugin-guide/this-application-in-frubia"],
       ["contact", "company/contact-sales"], ["contact-sales", "company/contact-sales"],
       ["roles", "teams-and-roles"], ["roles/:name", "teams-and-roles/:name"],
       ["roles/manager", "teams-and-roles/managers"], ["roles/team-leader", "teams-and-roles/team-leaders"], ["roles/team-member", "teams-and-roles/team-members"],

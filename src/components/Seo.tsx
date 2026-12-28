@@ -8,7 +8,13 @@ export function JsonLd({ data }: { data: object }) {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }} />;
 }
 
-export function Breadcrumbs({ items }: { items: Crumb[] }) {
+export const breadcrumbLd = (items: Crumb[]) => {
+  const all = [{ name: "Home", href: "/" }, ...items];
+  return { "@type": "BreadcrumbList", itemListElement: all.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.name, item: canonical(c.href) })) };
+};
+
+/** `ld={false}` when the page puts the BreadcrumbList in its own @graph. */
+export function Breadcrumbs({ items, ld = true }: { items: Crumb[]; ld?: boolean }) {
   const all = [{ name: "Home", href: "/" }, ...items];
   return (
     <>
@@ -22,13 +28,7 @@ export function Breadcrumbs({ items }: { items: Crumb[] }) {
           ))}
         </ol>
       </nav>
-      <JsonLd
-        data={{
-          "@context": "https://schema.org",
-          "@type": "BreadcrumbList",
-          itemListElement: all.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.name, item: canonical(c.href) })),
-        }}
-      />
+      {ld && <JsonLd data={{ "@context": "https://schema.org", ...breadcrumbLd(items) }} />}
     </>
   );
 }

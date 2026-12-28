@@ -2,11 +2,23 @@ import type { Metadata, Viewport } from "next";
 import { Geist, Inter } from "next/font/google";
 import "./globals.css";
 import "./depth.css";
+import "./flow.css";
+import "./card-motion.css";
+import "./cinematic.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import HideOnLanding from "@/components/HideOnLanding";
 import ScrollToggle from "@/components/ScrollToggle";
+import BookDemo from "@/components/BookDemo";
+import AskBot from "@/components/AskBot";
+import Toaster from "@/components/Toaster";
+import DealPopup from "@/components/offers/DealPopup";
+import { todayIn } from "@/lib/deals";
 import Motion3D from "@/components/Motion3D";
+import OwnMotion from "@/components/OwnMotion";
+import "@/components/art/showcase.css";
+// theme tokens and brand colour last, so they settle every section (light and dark)
+import "./theme.css";
 import SalesforgeTracking from "@/components/SalesforgeTracking";
 import { SITE } from "@/content/pages";
 
@@ -21,10 +33,10 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image" },
 };
 
-export const viewport: Viewport = { themeColor: "#07080b" };
+export const viewport: Viewport = { themeColor: "#06080c" };
 
 // Runs before first paint: saved choice first, otherwise the system setting.
-const THEME_SCRIPT = `try{document.documentElement.dataset.theme=localStorage.getItem("theme")||"dark"}catch(e){}`;
+const THEME_SCRIPT = `try{document.documentElement.dataset.theme=localStorage.getItem("theme")||"light"}catch(e){}`;
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
@@ -40,7 +52,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <main id="main" className="flex-1">{children}</main>
         <HideOnLanding><Footer /></HideOnLanding>
         <ScrollToggle />
+        <AskBot />
+        <Toaster />
+        <HideOnLanding><DealPopup buildDay={todayIn()} /></HideOnLanding>
+        <BookDemo />
         <Motion3D />
+        <OwnMotion />
         <SalesforgeTracking />
       </body>
     </html>

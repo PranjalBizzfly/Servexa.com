@@ -5,7 +5,7 @@
     {
      "h2": "How the knowledge base is organised",
      "body": [
-      "The Knowledge Base is where Servexa keeps written knowledge: guides, FAQs, release notes, root cause analyses and any categories you add yourself. Everyone can read and search it, while only the owning team and administrators add or change articles. The Knowledge Center tabs separate articles by kind, and Article types lets you switch between them, with a count shown on each tab.",
+      "The Knowledge Base is where Frubia keeps written knowledge: guides, FAQs, release notes, root cause analyses and any categories you add yourself. Everyone can read and search it, while only the owning team and administrators add or change articles. The Knowledge Center tabs separate articles by kind, and Article types lets you switch between them, with a count shown on each tab.",
       "Finding an article starts with Search, which accepts a title, a KB number or a tag. From there you can narrow the list with Application, Filters, Sort and Only mine, and each applied filter appears as a chip you can remove. Because your filters stay in the address, you can share the link with a colleague."
      ]
     },
@@ -69,7 +69,7 @@
     {
      "h2": "From a file to a draft",
      "body": [
-      "Import a document converts an existing file into a draft article. It accepts Word, PDF, Markdown or text files, so material that already exists outside Servexa does not have to be retyped from scratch.",
+      "Import a document converts an existing file into a draft article. It accepts Word, PDF, Markdown or text files, so material that already exists outside Frubia does not have to be retyped from scratch.",
       "The result is a draft, not a published article. Like a draft you wrote yourself, it is something you continue working on, and it only moves forward when you submit it."
      ]
     },
@@ -674,7 +674,7 @@
     {
      "h2": "From setup to integration",
      "body": [
-      "The Claude plugin guide is for developers who connect an application to Servexa with the Servexa Claude plugin, against the active version. Integrate with the Claude plugin describes the whole path. One-time setup and Regular use cover the commands, and Good to know lists the habits to keep. The plugin reads the live contract, so nothing is downloaded or replaced by hand.",
+      "The Claude plugin guide is for developers who connect an application to Frubia with the Frubia Claude plugin, against the active version. Integrate with the Claude plugin describes the whole path. One-time setup and Regular use cover the commands, and Good to know lists the habits to keep. The plugin reads the live contract, so nothing is downloaded or replaced by hand.",
       "Because the guide changes between releases, the rest of the module is about knowing which version is active and what changed in it."
      ]
     },
@@ -688,7 +688,7 @@
     {
      "h2": "Comparing and reviewing",
      "body": [
-      "A comparison starts with From and To and shows a Summary, Affected areas and guidance, The changed lines and the folded Version numbers and changelog. For one application, This application and this version states what changed since its last integrated version, Brief and download hands it to developers, and This application in Servexa, Status and notes, Check your own files and Checklist help record and verify the work."
+      "A comparison starts with From and To and shows a Summary, Affected areas and guidance, The changed lines and the folded Version numbers and changelog. For one application, This application and this version states what changed since its last integrated version, Brief and download hands it to developers, and This application in Frubia, Status and notes, Check your own files and Checklist help record and verify the work."
      ]
     }
    ],
@@ -699,7 +699,7 @@
     {
      "h2": "What it is for",
      "body": [
-      "This topic describes how a developer connects an application to Servexa with the Servexa Claude plugin, against the active version. The audience is developers, and the connection is made through the plugin rather than by copying files around.",
+      "This topic describes how a developer connects an application to Frubia with the Frubia Claude plugin, against the active version. The audience is developers, and the connection is made through the plugin rather than by copying files around.",
       "The plugin reads the live contract. Nothing is downloaded or replaced by hand."
      ]
     },
@@ -721,7 +721,7 @@
    "faq": [
     {
      "q": "Who is this for?",
-     "a": "Developers connecting an application to Servexa."
+     "a": "Developers connecting an application to Frubia."
     },
     {
      "q": "Do I download and replace files by hand?",
@@ -753,7 +753,7 @@
      "h2": "Handing over",
      "body": [
       "If someone else will do the work, Brief and download lets you copy a brief or download Markdown to give to the application's developers or their coding agent.",
-      "This application in Servexa shows whether a guide token is set for the application."
+      "This application in Frubia shows whether a guide token is set for the application."
      ]
     }
    ],
@@ -815,7 +815,7 @@
     {
      "h2": "Related topics",
      "body": [
-      "This application in Servexa shows whether a guide token is set for the application. One-time setup is where the plugin is connected.",
+      "This application in Frubia shows whether a guide token is set for the application. One-time setup is where the plugin is connected.",
       "Regular use also relies on those files being in your repository."
      ]
     },
@@ -1158,7 +1158,7 @@
     {
      "h2": "Derived from the guide",
      "body": [
-      "This is derived from the guide's changes only. Servexa cannot see your application's code, so it cannot say whether a change is needed there.",
+      "This is derived from the guide's changes only. Frubia cannot see your application's code, so it cannot say whether a change is needed there.",
       "Treat it as a pointer to where to look."
      ]
     },
@@ -1179,7 +1179,7 @@
    ],
    "faq": [
     {
-     "q": "Can Servexa see my application's code?",
+     "q": "Can Frubia see my application's code?",
      "a": "No."
     },
     {
@@ -1270,7 +1270,7 @@
     {
      "h2": "Related topics",
      "body": [
-      "Brief and download shares the result. Status and notes records progress, and Checklist lists the items. This application in Servexa shows its status.",
+      "Brief and download shares the result. Status and notes records progress, and Checklist lists the items. This application in Frubia shows its status.",
       "Choose the application with the Application selector."
      ]
     },
@@ -1328,7 +1328,7 @@
     }
    ]
   },
-  "this-application-in-servexa": {
+  "this-application-in-frubia": {
    "sections": [
     {
      "h2": "Its record",
@@ -1347,7 +1347,7 @@
     {
      "h2": "What to know",
      "body": [
-      "Servexa does not verify the code, so the status reflects what was recorded.",
+      "Frubia does not verify the code, so the status reflects what was recorded.",
       "See Status and notes."
      ]
     }
@@ -1358,7 +1358,7 @@
      "a": "Integration status, whether a webhook, public issue code and guide token are set, and the last version marked integrated."
     },
     {
-     "q": "Does Servexa verify the integration?",
+     "q": "Does Frubia verify the integration?",
      "a": "No. It records what a person confirmed."
     }
    ]
@@ -1375,21 +1375,21 @@
     {
      "h2": "A caution",
      "body": [
-      "Marking it integrated records what a person confirmed; Servexa does not verify it.",
+      "Marking it integrated records what a person confirmed; Frubia does not verify it.",
       "It is a record, not a check."
      ]
     },
     {
      "h2": "Related topics",
      "body": [
-      "Checklist gives items to tick off, and This application in Servexa shows the current status.",
+      "Checklist gives items to tick off, and This application in Frubia shows the current status.",
       "Earlier versions are kept read-only."
      ]
     }
    ],
    "faq": [
     {
-     "q": "Does Servexa verify that the application is integrated?",
+     "q": "Does Frubia verify that the application is integrated?",
      "a": "No. It records what a person confirmed."
     },
     {
@@ -1417,7 +1417,7 @@
     {
      "h2": "Related topics",
      "body": [
-      "Affected areas and guidance explains why Servexa cannot see your code, and Checklist tracks the work.",
+      "Affected areas and guidance explains why Frubia cannot see your code, and Checklist tracks the work.",
       "Use it after reading the Summary."
      ]
     }

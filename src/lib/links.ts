@@ -4,7 +4,8 @@ export type Link = { href: string; label: string; blurb?: string };
 
 /** Resolve a short related-slug ("sla-management", "features", "manager") to a link. */
 export function resolve(s: string): Link | null {
-  if (s === "product") return { href: "/product-guide", label: "Product guide", blurb: "Browse every Servexa module and control, explained in the product's own words." };
+  if (s === "integrations") return { href: "/technology-ecosystem/integrations", label: "Integrations directory", blurb: "Every way Frubia connects: project API keys, the chat widget, webhooks, SMTP email, the Claude plugin and more." };
+  if (s === "product") return { href: "/product-guide", label: "Product guide", blurb: "Browse every Frubia module and control, explained in the product's own words." };
   if (s in HUBS) return { href: `/${hubPath(s)}`, label: s === "features" ? "All features" : "Teams & roles", blurb: HUBS[s].description };
   const p = PAGES.find((x) => x.key === s || x.key.endsWith(`/${s}`));
   return p ? { href: `/${p.slug}`, label: p.label, blurb: p.description } : null;

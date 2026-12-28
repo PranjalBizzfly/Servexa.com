@@ -4,11 +4,14 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { MODULES, MODULE_CORE, getModule, firstSentence, topicTitle, trim } from "@/lib/guide";
 import { Hero, Related, Cta } from "@/components/PageView";
+import { DIRECTORY } from "@/content/integrations-directory";
 import { JsonLd, pageMeta } from "@/components/Seo";
 import { SITE } from "@/content/pages";
 import Icon from "@/components/Icon";
 import Extra from "@/components/Extra";
+import { Rows, Sec } from "@/components/Flow";
 import { enrichedTopic } from "@/lib/enriched";
+import GuideMotion from "@/components/signature/GuideMotion";
 
 export const dynamicParams = false;
 export const generateStaticParams = () => MODULES.flatMap((m) => m.topics.map((t) => ({ module: m.slug, topic: t.slug })));
@@ -46,40 +49,48 @@ export default async function TopicPage({ params }: PageProps<"/product-guide/[m
         icon="info"
         crumbs={[{ name: "Product guide", href: "/product-guide" }, { name: m.name, href: `/product-guide/${m.slug}` }, { name: t.title, href: path }]}
       />
-      <div className="bands">
-        <section aria-labelledby="what">
-          <h2 id="what">What {T(t.title)} Does</h2>
-          <p className="mt-4 text-lg leading-relaxed">{t.text}</p>
-          <p className="mt-4 text-muted">
-            This is part of the <Link className="font-semibold text-accent2 underline" href={`/product-guide/${m.slug}`}>{m.name}</Link> module of Servexa, the centralized support management platform that connects multiple software products with their support teams.
-          </p>
-        </section>
+      {/* Documentation layout: the module's topics beside the article on large screens. */}
+      <div className="flow guide-layout">
+        <aside className="guide-side" aria-label={`Topics in ${m.name}`}>
+          <p className="guide-side-title"><Link href={`/product-guide/${m.slug}`}>{T(m.name)}</Link></p>
+          <ol>
+            {m.topics.map((x) => (
+              <li key={x.slug}>
+                <Link href={`/product-guide/${m.slug}/${x.slug}`} aria-current={x.slug === t.slug ? "page" : undefined}>{T(x.title)}</Link>
+              </li>
+            ))}
+          </ol>
+        </aside>
 
-        <Extra entry={{ sections: enrichedTopic(m.slug, t.slug)?.sections }} />
+        <div className="min-w-0">
+          <Sec id="what" title={`What ${t.title} Does`} kicker={m.name}>
+            {/* The topic summary is a documentation callout: highlighted line by line as it comes into view (GuideMotion). */}
+            <div className="fl-prose guide-callout"><p className="fl-lead"><span className="gm-mark">{t.text}</span></p></div>
+            <p className="mt-5 text-muted">
+              This is part of the <Link className="font-semibold text-accent2 underline" href={`/product-guide/${m.slug}`}>{m.name}</Link> module of Frubia, the centralized support management platform that connects multiple software products with their support teams.
+            </p>
+          </Sec>
 
-        {near.length > 0 && (
-          <section aria-labelledby="around">
-            <h2 id="around">Around {T(t.title)} In {T(m.name)}</h2>
-            <p>{firstSentence(t.text, 160)} These neighbouring parts of the same screen work alongside it.</p>
-            <div className="grid gap-4 md:grid-cols-2">
-              {near.map((x) => (
-                <Link key={x.slug} href={`/product-guide/${m.slug}/${x.slug}`} className="card p-6">
-                  <h3 className="font-semibold text-navy">{T(x.title)}</h3>
-                  <p className="mt-2 text-sm text-muted">{x.text}</p>
-                </Link>
-              ))}
-            </div>
-          </section>
-        )}
+          <Extra entry={{ sections: enrichedTopic(m.slug, t.slug)?.sections }} start={1} />
 
-        <nav aria-label="Previous and next topic" className="flex flex-wrap justify-between gap-4">
-          {prev ? <Link className="btn btn-ghost" href={`/product-guide/${m.slug}/${prev.slug}`}><Icon name="arrow" className="h-4 w-4 rotate-180" /> {T(prev.title)}</Link> : <span />}
-          {next ? <Link className="btn btn-ghost" href={`/product-guide/${m.slug}/${next.slug}`}>{T(next.title)} <Icon name="arrow" className="h-4 w-4" /></Link> : <span />}
-        </nav>
-        <Extra entry={{ faq: enrichedTopic(m.slug, t.slug)?.faq }} />
-        <Related slugs={["product", ...(MODULE_CORE[m.slug] ?? ["platform"])]} />
+          {near.length > 0 && (
+            <Sec id="around" title={`Around ${t.title} In ${m.name}`} intro={`${firstSentence(t.text, 160)} These neighbouring parts of the same screen work alongside it.`}>
+              <Rows items={near.map((x) => ({ title: x.title, text: x.text, href: `/product-guide/${m.slug}/${x.slug}` }))} />
+            </Sec>
+          )}
+
+          <nav aria-label="Previous and next topic" className="guide-pager">
+            {prev ? <Link href={`/product-guide/${m.slug}/${prev.slug}`}><span>Previous</span><strong><Icon name="arrow" className="h-4 w-4 rotate-180" /> {T(prev.title)}</strong></Link> : <span />}
+            {next ? <Link href={`/product-guide/${m.slug}/${next.slug}`} className="is-next"><span>Next</span><strong>{T(next.title)} <Icon name="arrow" className="h-4 w-4" /></strong></Link> : <span />}
+          </nav>
+          <Extra entry={{ faq: enrichedTopic(m.slug, t.slug)?.faq }} />
+        </div>
+      </div>
+      <div className="flow pt-0">
+        <Related slugs={["product", ...(MODULE_CORE[m.slug] ?? ["platform"]), ...(DIRECTORY.some((i) => i.href.startsWith(`/product-guide/${m.slug}`)) ? ["integrations"] : [])]} />
       </div>
       <Cta />
+      <GuideMotion />
       <JsonLd data={{ "@context": "https://schema.org", "@type": "TechArticle", headline: `${t.title} in ${m.name}`, description: trim(t.text, 200), url: `${SITE.url}${path}`, isPartOf: { "@type": "WebSite", name: SITE.name, url: SITE.url } }} />
     </>
   );

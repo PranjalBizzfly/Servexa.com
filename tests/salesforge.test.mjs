@@ -8,7 +8,7 @@ import { sendLeadToSalesforge, toInternationalPhone } from "../src/lib/salesforg
 const URL_ = "https://sf.example/default";
 const SECRET = `whsec_${Buffer.from("default-secret-default-secret").toString("base64")}`;
 const ROUTE_SECRET = `whsec_${Buffer.from("route-secret-route-secret-123").toString("base64")}`;
-const lead = { name: "Asha Rao", phone: "9800000000", email: "asha@example.com", message: "Please call me back", company: "Acme", website: "acme.com", country: "IN" };
+const lead = { name: "Asha Rao", phone: "9800000000", email: "asha@example.com", message: "Please call me back", company: "Acme", website: "acme.com", country: "IN", topic: "Sales Inquiry", consent: true };
 
 function harness(env = { SALESFORGE_INBOUND_URL: URL_ }, answers = [201]) {
   const calls = [];
@@ -47,7 +47,7 @@ test("contact form builds the standard body and calls the listener once", async 
   assert.equal(h.calls[0].headers["webhook-id"], `lead_${external_id}`);
   assert.deepEqual(body, {
     name: "Asha Rao", phone: "+919800000000", email: "asha@example.com", notes: "Please call me back",
-    company: "Acme", website: "acme.com", country: "IN",
+    company: "Acme", website: "acme.com", country: "IN", topic: "Sales Inquiry",
     form: { id: "contact", name: "Send A Message" },
     page: { url: "https://site.example/company/contact-sales", title: "Contact" }, utm: { source: "google" },
   });
@@ -155,4 +155,51 @@ test("phone rules", () => {
   assert.equal(toInternationalPhone("0091 98765 43210", "+91"), "+919876543210");
   assert.equal(toInternationalPhone("919876543210", "+91"), "+919876543210");
   assert.equal(toInternationalPhone("98765 43210"), "98765 43210");
+});
+
+test("contact form checks the topic and the Other topic field", async () => {
+  const h = harness();
+  const missing = await submit(h, { topic: "" });
+  assert.equal(missing.status, 422);
+  assert.ok((await missing.json()).errors.topic);
+  const unknown = await submit(h, { topic: "Free Money" });
+  assert.equal(unknown.status, 422);
+  const noOther = await submit(h, { topic: "Other", topicOther: "" });
+  assert.equal(noOther.status, 422);
+  assert.ok((await noOther.json()).errors.topicOther);
+  assert.equal(h.calls.length, 0);
+
+  const other = await submit(h, { topic: "Other", topicOther: "Data export" });
+  assert.equal(other.status, 200);
+  assert.equal(h.calls[0].json.topic, "Other");
+  assert.equal(h.calls[0].json.topicOther, "Data export");
+
+  // An Other topic sent with another topic is dropped, not stored or sent.
+  const saved = [];
+  const h2 = harness();
+  await submit(h2, { topic: "Billing", topicOther: "leftover" }, async (line) => { saved.push(JSON.parse(line)); });
+  assert.equal(saved[0].topicOther, "");
+  assert.equal(h2.calls[0].json.topicOther, undefined);
+});
+
+test("contact form without consent is refused and nothing is sent or saved", async () => {
+  for (const consent of [false, undefined, "true"]) {
+    const h = harness();
+    let saved = 0;
+    const response = await submit(h, { consent }, async () => { saved++; });
+    assert.equal(response.status, 422);
+    assert.match((await response.json()).errors.consent, /agree to the Terms/);
+    assert.equal(h.calls.length, 0);
+    assert.equal(saved, 0);
+  }
+});
+
+test("consent is stored with the message but not sent to Salesforge", async () => {
+  const h = harness();
+  let line = "";
+  await submit(h, {}, async (l) => { line = l; });
+  const row = JSON.parse(line);
+  assert.equal(row.consent, true);
+  assert.equal(row.consentAt, row.receivedAt);
+  assert.equal("consent" in h.calls[0].json, false);
 });

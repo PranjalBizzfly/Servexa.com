@@ -14,13 +14,25 @@ export default function ThemeToggle() {
   const pathname = usePathname();
   useEffect(syncHome, [pathname]);
 
-  function toggle() {
+  function apply() {
     const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
     document.documentElement.dataset.theme = next;
     try {
       localStorage.setItem("theme", next);
     } catch {}
     syncHome();
+  }
+
+  // The new theme grows as a circle from the toggle (luxe-global.css), where the browser supports view transitions.
+  function toggle(event: React.MouseEvent<HTMLButtonElement>) {
+    const root = document.documentElement;
+    if (!document.startViewTransition || matchMedia("(prefers-reduced-motion: reduce)").matches) return apply();
+    const box = event.currentTarget.getBoundingClientRect();
+    const x = box.left + box.width / 2, y = box.top + box.height / 2;
+    root.style.setProperty("--tx", `${x}px`);
+    root.style.setProperty("--ty", `${y}px`);
+    root.style.setProperty("--tr", `${Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y))}px`);
+    document.startViewTransition(apply);
   }
 
   return (

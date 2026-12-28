@@ -1,5 +1,4 @@
 import { toTitleCase as T } from "@/lib/title";
-import Link from "next/link";
 import { GROUPS, SITE, type Page, PAGES, HUBS } from "@/content/pages";
 import { resolve } from "@/lib/links";
 import { Breadcrumbs, JsonLd } from "./Seo";
@@ -9,9 +8,17 @@ import Scene3D from "./Scene3D";
 import SplitWords from "./SplitWords";
 import ContactForm from "./ContactForm";
 import HeroMockup from "./HeroMockup";
+import { RoleArt } from "./art/Art";
 import { enrichedMarketing } from "@/lib/enriched";
+import PricingPlans from "./PricingPlans";
+import { ContentSections, IconList, Onward, Sec } from "./Flow";
+import AboutTimeline from "./signature/AboutTimeline";
+import PlatformStack from "./signature/PlatformStack";
+import FeatureCards from "./signature/FeatureCards";
+import RoleOrbit from "./signature/RoleOrbit";
+import FeatureDemo from "./signature/FeatureDemo";
 
-export function Cta({ title = "See Servexa in action", text = "Book A Call to see how Servexa can bring every product's requests into one tracked workspace." }) {
+export function Cta({ title = "See Frubia in action", text = "Book A Call to see how Frubia can bring every product's requests into one tracked workspace." }) {
   return (
     <section className="wrap pb-12">
       <div className="flex flex-col items-center justify-between gap-6 rounded-2xl bg-linear-to-r from-[#0a2f5c] to-[#0f172a] p-8 text-white md:flex-row">
@@ -30,20 +37,7 @@ export function Cta({ title = "See Servexa in action", text = "Book A Call to se
 
 export function Related({ slugs }: { slugs: string[] }) {
   const links = slugs.map(resolve).filter(Boolean) as NonNullable<ReturnType<typeof resolve>>[];
-  if (!links.length) return null;
-  return (
-    <section aria-labelledby="related">
-      <h2 id="related">Related Pages</h2>
-      <div className="grid gap-4 md:grid-cols-3">
-        {links.map((l) => (
-          <Link key={l.href} href={l.href} className="card p-5">
-            <h3 className="font-semibold text-navy">{T(l.label)}</h3>
-            <p className="mt-1 line-clamp-3 text-sm text-muted">{l.blurb}</p>
-          </Link>
-        ))}
-      </div>
-    </section>
-  );
+  return <Onward title="Related Pages" links={links} />;
 }
 
 export function Hero({ eyebrow, h1, lead, icon, crumbs, items }: { items: string[]; eyebrow: string; h1: string; lead: string; icon: string; crumbs: { name: string; href: string }[] }) {
@@ -82,37 +76,16 @@ export default function PageView({ page }: { page: Page }) {
   return (
     <>
       <Hero eyebrow={GROUPS[page.group].label} h1={page.h1} lead={page.lead} icon={page.icon} crumbs={crumbs} items={page.sections.flatMap((s) => (s.cards ?? s.steps)?.map((c) => c.title) ?? [s.h2])} />
-      <div className="bands">
-        {page.key === "contact" && <ContactForm />}
-        {page.sections.map((s) => (
-          <section key={s.h2} className="reveal-scroll" aria-labelledby={`h-${s.h2.length}-${s.h2.charCodeAt(0)}`}>
-            <h2 id={`h-${s.h2.length}-${s.h2.charCodeAt(0)}`}>{T(s.h2)}</h2>
-            {s.intro && <p>{s.intro}</p>}
-            {s.body?.map((b) => <p key={b} className="mt-4 text-lg leading-relaxed">{b}</p>)}
-            {s.cards && (
-              <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-                {s.cards.map((c) => (
-                  <div key={c.title} className="card p-6">
-                    <h3 className="font-semibold text-navy">{T(c.title)}</h3>
-                    <p className="mt-2 text-sm text-muted">{c.text}</p>
-                  </div>
-                ))}
-              </div>
-            )}
-            {s.steps && (
-              <ol className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-                {s.steps.map((st, i) => (
-                  <li key={st.title} className="card relative p-6 pl-16">
-                    <span className="absolute left-5 top-6 grid h-8 w-8 place-items-center rounded-full bg-navy text-sm font-bold text-white">{i + 1}</span>
-                    <h3 className="font-semibold text-navy">{T(st.title)}</h3>
-                    <p className="mt-1 text-sm text-muted">{st.text}</p>
-                  </li>
-                ))}
-              </ol>
-            )}
-          </section>
-        ))}
-        <Extra entry={enrichedMarketing(page.key)} />
+      <div className="flow">
+        {page.key === "contact" && <ContactForm kind="inquiry" />}
+        {/* Each page family has its own signature section (src/components/signature). */}
+        {page.key === "about" && <AboutTimeline />}
+        {page.key === "platform" && <PlatformStack />}
+        {/* The contact form's side panel already covers the contact page's own sections. */}
+        <ContentSections sections={page.key === "contact" ? [] : page.sections} />
+        {/* Plans follow the page's own content, before the longer explanations and FAQs. */}
+        <PricingPlans />
+        <Extra entry={enrichedMarketing(page.key)} start={page.sections.length} />
         <Related slugs={page.related} />
       </div>
       <Cta />
@@ -127,19 +100,14 @@ export function HubView({ hubKey }: { hubKey: "features" | "roles" }) {
   return (
     <>
       <Hero items={items.map((p) => p.label)} eyebrow={GROUPS[hub.group].label} h1={hub.h1} lead={hub.lead} icon={hubKey === "features" ? "layers" : "users"} crumbs={[{ name: hubKey === "features" ? "Features" : "Teams & roles", href: hubKey === "features" ? "/features" : "/teams-and-roles" }]} />
-      <div className="bands">
-      <section aria-label={`${GROUPS[hub.group].label} list`}>
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {items.map((p) => (
-            <Link key={p.slug} href={`/${p.slug}`} className="card group p-6">
-              <span className="grid h-11 w-11 place-items-center rounded-xl bg-navy/10 text-navy transition group-hover:bg-navy group-hover:text-white"><Icon name={p.icon} /></span>
-              <h2 className="mt-4 text-lg font-bold text-navy">{T(p.label)}</h2>
-              <p className="mt-2 text-sm text-muted">{p.lead}</p>
-              <span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-accent2">Learn More <Icon name="arrow" className="h-4 w-4" /></span>
-            </Link>
-          ))}
-        </div>
-      </section>
+      <div className="flow">
+      {hubKey === "roles" && <RoleOrbit />}
+      <Sec title={`Browse ${GROUPS[hub.group].label}`} intro={GROUPS[hub.group].blurb}>
+        {hubKey === "features"
+          ? <><FeatureCards items={items} /><FeatureDemo /></>
+          : <IconList cols={3} items={items.map((p) => ({ title: p.label, text: p.lead, href: `/${p.slug}`, icon: p.icon, art: <RoleArt slug={p.slug} /> }))} />}
+      </Sec>
+      <PricingPlans />
       <Extra entry={enrichedMarketing(hubKey)} />
       <Related slugs={hub.related} />
       </div>

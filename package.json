@@ -1,5 +1,5 @@
 {
-  "name": "servexa-site",
+  "name": "frubia-site",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -11,6 +11,7 @@
     "salesforge:test": "node --env-file-if-exists=.env --env-file-if-exists=.env.local scripts/salesforge-test.mjs"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.23.0",
     "next": "16.4.6",
     "react": "19.3.0",
     "react-dom": "19.3.0",

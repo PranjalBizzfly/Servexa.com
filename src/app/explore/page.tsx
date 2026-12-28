@@ -4,7 +4,7 @@ import Directory from "@/components/Directory";
 import { pageMeta } from "@/components/Seo";
 import { SECTIONS, PAGE_COUNT } from "@/lib/directory";
 
-export const metadata = pageMeta("/explore", "Explore All Pages | Servexa", "Every Servexa page in one place. Filter by section or type to find a page by name.");
+export const metadata = pageMeta("/explore", "Explore All Pages | Frubia", "Every Frubia page in one place. Filter by section or type to find a page by name.");
 
 export default function Explore() {
   return (

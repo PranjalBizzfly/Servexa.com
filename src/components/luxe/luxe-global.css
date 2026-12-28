@@ -1,0 +1,65 @@
+/*
+ * Site-wide luxury layer, loaded with Motion3D.
+ *  - Cards: Motion3D adds .lxc to the card under the pointer and drives --rx/--ry through a damped spring.
+ *    The card tilts slightly in perspective, lifts 6px with a layered shadow, a light follows
+ *    the pointer around its border and a glass sheen sweeps across once on hover (.lxc-fx overlay).
+ *    Mouse only: touch screens keep their plain cards, so scrolling stays smooth.
+ *  - Buttons: a slow moving gradient inside primary buttons and an arrow that slides 4px on hover.
+ *  - Inner page heroes: the subtitle and actions glide up from a soft blur.
+ *  - Theme switch: a circular reveal from the toggle (ThemeToggle, View Transitions API).
+ * Only transform, opacity and filter animate. Reduced motion turns all of it off.
+ */
+@property --lift { syntax: "<length>"; inherits: false; initial-value: 0px; }
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .lxc {
+    transform: perspective(1200px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(var(--lift)) !important;
+    transition: --lift .5s cubic-bezier(.2, .8, .2, 1), box-shadow .45s ease, translate .35s cubic-bezier(.2, .8, .2, 1), border-color .25s, background-color .3s !important;
+  }
+  .lxc.is-hot {
+    --lift: -6px;
+    box-shadow: 0 1px 2px rgb(15 23 42 / .06), 0 8px 18px -8px rgb(15 23 42 / .14), 0 28px 50px -24px rgb(18 92 181 / .42) !important;
+  }
+  html[data-theme="dark"] .lxc.is-hot { box-shadow: 0 1px 2px rgb(0 0 0 / .4), 0 10px 22px -10px rgb(0 0 0 / .6), 0 30px 56px -26px rgb(47 140 255 / .4) !important; }
+
+  .lxc-fx { position: absolute; inset: 0; z-index: 4; border-radius: inherit; overflow: hidden; pointer-events: none; opacity: 0; transition: opacity .35s ease; }
+  .lxc.is-hot .lxc-fx { opacity: 1; }
+  /* the light on the border */
+  .lxc-fx::before {
+    content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1.5px;
+    background: radial-gradient(220px circle at var(--mx, 50%) var(--my, 50%), #5aa9ff, rgb(90 169 255 / .3) 42%, transparent 70%);
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor;
+    mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  }
+  .lxc-fx.no-spot::before { display: none; }
+  /* the glass sheen: one swift diagonal sweep each time the pointer arrives */
+  .lxc-fx::after {
+    content: ""; position: absolute; top: -20%; bottom: -20%; left: 0; width: 60%;
+    background: linear-gradient(105deg, transparent 20%, rgb(255 255 255 / .42) 46%, rgb(255 255 255 / .08) 58%, transparent 75%);
+    translate: -140% 0; skew: -12deg 0;
+  }
+  html[data-theme="dark"] .lxc-fx::after { background: linear-gradient(105deg, transparent 20%, rgb(255 255 255 / .14) 46%, rgb(255 255 255 / .03) 58%, transparent 75%); }
+  .lxc.is-hot .lxc-fx::after { translate: 240% 0; transition: translate .85s cubic-bezier(.3, .6, .2, 1); }
+
+  /* primary buttons: a slow gradient drifting inside, the arrow slides on hover */
+  #main .btn-primary, .site-footer .btn-primary {
+    background-image: linear-gradient(110deg, #1268d0 0%, #2f8cff 30%, #1268d0 55%, #0e57b0 80%, #1268d0 100%);
+    background-size: 220% 100%; animation: lxg-btn 9s ease-in-out infinite;
+  }
+  .btn svg:last-child, .nav-cta svg:last-child { transition: transform .3s cubic-bezier(.2, .8, .2, 1); }
+  .btn:hover svg:last-child, .nav-cta:hover svg:last-child { transform: translateX(4px); }
+}
+@keyframes lxg-btn { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+
+@media (prefers-reduced-motion: no-preference) {
+  /* inner page heroes: subtitle, buttons and chips glide up from a soft blur after the heading */
+  .page-hero .reveal > :not(h1) { animation-name: lxg-glide !important; animation-duration: .9s !important; animation-timing-function: cubic-bezier(.16, 1, .3, 1) !important; }
+  /* accent words: a very slow metallic blue-cyan shimmer */
+  .hero-accent .split-word { background-image: linear-gradient(90deg, #4c9bf0, #9dbcf5 22%, #2563eb 40%, #1f7fe8 60%, #9dbcf5 80%, #4c9bf0) !important; background-size: 300% 100% !important; animation: word-in .8s cubic-bezier(.2, .8, .2, 1) both, sx-shimmer 14s ease-in-out infinite !important; }
+}
+@keyframes lxg-glide { from { opacity: 0; translate: 0 24px; filter: blur(4px); } }
+
+/* Theme switch: the new theme grows as a circle from the toggle (ThemeToggle sets --tx/--ty/--tr). */
+::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+::view-transition-new(root) { animation: lxg-theme .62s cubic-bezier(.4, 0, .2, 1) both; }
+@keyframes lxg-theme { from { clip-path: circle(0 at var(--tx, 50%) var(--ty, 0)); } to { clip-path: circle(var(--tr, 150vmax) at var(--tx, 50%) var(--ty, 0)); } }

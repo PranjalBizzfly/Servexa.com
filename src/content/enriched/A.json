@@ -5,7 +5,7 @@
     {
      "h2": "What the Applications module covers",
      "body": [
-      "The Applications module is where you work with external applications connected to Servexa. My applications lists the ones you have development access to, and Register application adds a new one, generating its code and ticket prefix and showing its one-time integration key.",
+      "The Applications module is where you work with external applications connected to Frubia. My applications lists the ones you have development access to, and Register application adds a new one, generating its code and ticket prefix and showing its one-time integration key.",
       "Once you open an application, The application shows its identity and status, Numbers and actions gives counts and the menu, and Application sections lists the tabs you may open."
      ]
     },
@@ -28,7 +28,7 @@
     {
      "h2": "The applications you can reach",
      "body": [
-      "My applications lists the applications you have development access to. It is the starting point when you work as a developer: instead of showing every application Servexa knows about, it narrows the view to the ones you have been given access to. If an application you expect is missing, that tells you something about your access rather than about the application itself."
+      "My applications lists the applications you have development access to. It is the starting point when you work as a developer: instead of showing every application Frubia knows about, it narrows the view to the ones you have been given access to. If an application you expect is missing, that tells you something about your access rather than about the application itself."
      ]
     },
     {
@@ -40,7 +40,7 @@
     {
      "h2": "What to know before you rely on it",
      "body": [
-      "Treat this list as a reflection of your permissions. If you need to work on an application that is not shown, ask your administrator. If you need to add a brand new external application, that is a separate action described in Register application. Keeping the two ideas apart helps: this page is about applications you can already work on, and registration is about bringing a new one into Servexa."
+      "Treat this list as a reflection of your permissions. If you need to work on an application that is not shown, ask your administrator. If you need to add a brand new external application, that is a separate action described in Register application. Keeping the two ideas apart helps: this page is about applications you can already work on, and registration is about bringing a new one into Frubia."
      ]
     }
    ],
@@ -60,13 +60,13 @@
     {
      "h2": "Adding an external application",
      "body": [
-      "Register application is how you add a new external application to Servexa. Once you register it, Servexa generates two identifiers for you: the application's code and its ticket prefix. You do not have to invent either of them by hand, which keeps naming consistent across everything that is later raised against the application."
+      "Register application is how you add a new external application to Frubia. Once you register it, Frubia generates two identifiers for you: the application's code and its ticket prefix. You do not have to invent either of them by hand, which keeps naming consistent across everything that is later raised against the application."
      ]
     },
     {
      "h2": "The one-time integration key",
      "body": [
-      "Right after registration, Servexa shows the application's integration key. It is shown one time only, so copy it and store it safely at that moment. If you lose it later, the Integration credential topic explains that the key can be regenerated, but the original value will not be shown again. The key belongs to the connection described in Connection status and Integration credential."
+      "Right after registration, Frubia shows the application's integration key. It is shown one time only, so copy it and store it safely at that moment. If you lose it later, the Integration credential topic explains that the key can be regenerated, but the original value will not be shown again. The key belongs to the connection described in Connection status and Integration credential."
      ]
     },
     {
@@ -78,7 +78,7 @@
    ],
    "faq": [
     {
-     "q": "What does Servexa generate when I register an application?",
+     "q": "What does Frubia generate when I register an application?",
      "a": "It generates the application's code and ticket prefix, and shows its one-time integration key right after."
     },
     {
@@ -98,7 +98,7 @@
     {
      "h2": "Two status pills",
      "body": [
-      "Beside those identifiers sit two status pills. One is the application's own status. The other shows whether its integration is connected. They answer different questions: the first is about the application as a record in Servexa, and the second is about the live connection, which is explained in Connection status and Integration lifecycle."
+      "Beside those identifiers sit two status pills. One is the application's own status. The other shows whether its integration is connected. They answer different questions: the first is about the application as a record in Frubia, and the second is about the live connection, which is explained in Connection status and Integration lifecycle."
      ]
     },
     {
@@ -298,7 +298,7 @@
     {
      "h2": "Click through to the list",
      "body": [
-      "Click a count and Servexa opens the Support tickets tab already filtered to that status. You skip the step of choosing the filter yourself. When you arrive, the Status filter topic explains that you can clear it to see everything again."
+      "Click a count and Frubia opens the Support tickets tab already filtered to that status. You skip the step of choosing the filter yourself. When you arrive, the Status filter topic explains that you can clear it to see everything again."
      ]
     },
     {
@@ -324,13 +324,13 @@
     {
      "h2": "Three parts of the Integration tab",
      "body": [
-      "The Integration tab is organised around three ideas: Credential, Lifecycle and Webhook. Credential is the connection and its key. Lifecycle is the steps the connection went through. Webhook is the address Servexa calls when a ticket or suggestion changes."
+      "The Integration tab is organised around three ideas: Credential, Lifecycle and Webhook. Credential is the connection and its key. Lifecycle is the steps the connection went through. Webhook is the address Frubia calls when a ticket or suggestion changes."
      ]
     },
     {
      "h2": "How the three relate",
      "body": [
-      "Credential is about what lets the application talk to Servexa, covered by Connection status and Integration credential. Lifecycle records how the connection progressed, covered by Integration lifecycle. Webhook works in the other direction, as Servexa notifying the application, covered by Outbound webhook and Signing secret."
+      "Credential is about what lets the application talk to Frubia, covered by Connection status and Integration credential. Lifecycle records how the connection progressed, covered by Integration lifecycle. Webhook works in the other direction, as Frubia notifying the application, covered by Outbound webhook and Signing secret."
      ]
     },
     {
@@ -351,7 +351,7 @@
     },
     {
      "q": "What is Webhook?",
-     "a": "The address Servexa calls when a ticket or suggestion changes."
+     "a": "The address Frubia calls when a ticket or suggestion changes."
     }
    ]
   },
@@ -392,7 +392,7 @@
     {
      "h2": "Permissions of an active connection",
      "body": [
-      "What is enabled states what the application gains once its connection is active: it may submit Support tickets and Feature suggestions. Those are the two things it can send into Servexa."
+      "What is enabled states what the application gains once its connection is active: it may submit Support tickets and Feature suggestions. Those are the two things it can send into Frubia."
      ]
     },
     {
@@ -614,9 +614,9 @@
   "outbound-webhook": {
    "sections": [
     {
-     "h2": "Servexa calls your address",
+     "h2": "Frubia calls your address",
      "body": [
-      "Outbound webhook is the address Servexa calls with an event whenever a ticket or feature suggestion from this application changes status. You save the address here."
+      "Outbound webhook is the address Frubia calls with an event whenever a ticket or feature suggestion from this application changes status. You save the address here."
      ]
     },
     {
@@ -628,13 +628,13 @@
     {
      "h2": "Place in the tab",
      "body": [
-      "It is the Webhook part of Credential, Lifecycle, Webhook. Unlike the credential, it points from Servexa to the application."
+      "It is the Webhook part of Credential, Lifecycle, Webhook. Unlike the credential, it points from Frubia to the application."
      ]
     }
    ],
    "faq": [
     {
-     "q": "When does Servexa call the webhook?",
+     "q": "When does Frubia call the webhook?",
      "a": "Whenever a ticket or feature suggestion from the application changes status."
     },
     {
@@ -648,7 +648,7 @@
     {
      "h2": "Proving where deliveries come from",
      "body": [
-      "Every delivery is signed with the signing secret so the application can check it really came from Servexa."
+      "Every delivery is signed with the signing secret so the application can check it really came from Frubia."
      ]
     },
     {
@@ -667,7 +667,7 @@
    "faq": [
     {
      "q": "What does the signing secret do?",
-     "a": "It signs every delivery so the application can verify it came from Servexa."
+     "a": "It signs every delivery so the application can verify it came from Frubia."
     },
     {
      "q": "What happens to the old secret on rotation?",

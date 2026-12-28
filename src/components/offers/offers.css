@@ -1,0 +1,167 @@
+/* Offers & Deals: pricing section, claim banner, plan highlight the home page offer popup and the Offers & Deals page. Site tokens, so both themes follow. */
+.of-sec { padding-block: 56px; }
+.of-head { text-align: center; max-width: 40rem; margin-inline: auto; }
+.of-kicker { display: inline-flex; align-items: center; gap: 6px; padding: 5px 14px; border-radius: 999px; background: linear-gradient(90deg, #d9e9fc, #c6defb); color: #0d56b0; font-size: 12px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+html[data-theme="dark"] .of-kicker { background: rgba(19,117,237,.14); color: #3086ef; }
+.of-head h1, .of-head h2 { margin-top: 14px; font-size: clamp(1.7rem, 1.2rem + 1.6vw, 2.5rem); font-weight: 800; letter-spacing: -.02em; color: var(--ink); }
+.of-head p { margin-top: 10px; font-size: 1.05rem; color: var(--muted); }
+
+/* offer as a ticket: benefit stub | details | action, with a perforated edge */
+.of-list { margin-top: 36px; display: grid; gap: 20px; }
+.of-ticket { position: relative; display: grid; overflow: hidden; border-radius: 22px; border: 1px solid color-mix(in srgb, #1375ed 35%, var(--line)); background: var(--ice, #fff); box-shadow: 0 24px 50px -34px rgba(13,86,176,.55); animation: of-in .5s ease both; }
+@media (min-width: 768px) { .of-ticket { grid-template-columns: 220px minmax(0, 1fr) auto; align-items: stretch; } }
+.of-stub { position: relative; display: flex; flex-direction: column; justify-content: center; gap: 8px; padding: 24px; color: #fff; background: radial-gradient(120% 90% at 0% 0%, #549bf2, transparent 60%), linear-gradient(135deg, #217dee, #2778db); }
+@media (min-width: 768px) { .of-stub::after { content: ""; position: absolute; top: 10px; bottom: 10px; right: -1px; border-right: 2px dashed rgba(255,255,255,.75); } }
+.of-benefit { font-size: 1.5rem; font-weight: 800; line-height: 1.15; letter-spacing: -.01em; }
+.of-plan { font-size: .8rem; font-weight: 700; opacity: .9; text-transform: uppercase; letter-spacing: .08em; }
+.of-live { display: inline-flex; align-items: center; gap: 6px; align-self: flex-start; padding: 3px 10px; border-radius: 999px; background: rgba(255,255,255,.2); font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.of-live i { width: 7px; height: 7px; border-radius: 50%; background: #4a8dde; box-shadow: 0 0 0 0 rgba(74,141,222,.7); animation: of-pulse 1.8s infinite; }
+.of-body { padding: 22px 24px; min-width: 0; }
+.of-body h3 { font-size: 1.2rem; font-weight: 800; color: var(--ink); }
+.of-body > p { margin-top: 6px; line-height: 1.6; color: var(--muted); }
+.of-facts { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 10px 24px; font-size: .9rem; }
+.of-facts dt { font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.of-facts dd { margin-top: 2px; font-weight: 700; color: var(--ink); }
+.of-code { font-family: ui-monospace, monospace; padding: 1px 8px; border-radius: 6px; border: 1px dashed currentColor; }
+.of-terms { margin-top: 10px; font-size: .82rem; color: var(--muted); }
+.of-cta { display: flex; align-items: center; padding: 0 24px 24px; }
+@media (min-width: 768px) { .of-cta { padding: 24px 28px 24px 0; } }
+
+/* empty state */
+.of-empty { margin: 36px auto 0; max-width: 760px; display: flex; gap: 18px; align-items: flex-start; padding: 28px clamp(20px, 4vw, 36px); border: 2px dashed color-mix(in srgb, #1375ed 45%, var(--line)); border-radius: 22px; background: color-mix(in srgb, #1375ed 5%, transparent); }
+.of-empty-ic { flex: none; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 14px; color: #fff; background: linear-gradient(135deg, #217dee, #2778db); }
+.of-empty h3 { font-size: 1.15rem; font-weight: 800; color: var(--ink); }
+.of-empty p { margin-top: 6px; line-height: 1.6; color: var(--muted); }
+.of-empty-links { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 10px; }
+@media (max-width: 559px) { .of-empty { flex-direction: column; } }
+
+/* claim banner above the plans, and the claimed plan */
+.of-claim { margin-top: 20px; display: flex; align-items: flex-start; gap: 12px; padding: 14px 16px; border-radius: 16px; border: 1px solid #86b5ef; background: #f0f6fd; color: #143053; animation: of-in .4s ease both; }
+.of-claim p { flex: 1; min-width: 0; line-height: 1.55; }
+.of-claim.is-ended { border-color: #579df2; background: #ecf4fe; color: #0f3e78; }
+html[data-theme="dark"] .of-claim { border-color: #163a65; background: rgba(22,58,101,.18); color: #bbd6f7; }
+html[data-theme="dark"] .of-claim.is-ended { border-color: #0e4992; background: rgba(14,73,146,.18); color: #90bef7; }
+.of-claim-x { flex: none; display: grid; place-items: center; width: 32px; height: 32px; margin: -6px -6px 0 0; border-radius: 8px; }
+.of-claim-x:hover { background: rgba(0,0,0,.06); }
+[id^="plan-card-"] > article { outline: 3px solid transparent; outline-offset: 4px; transition: outline-color .6s ease, box-shadow .6s ease, transform .25s ease-out, border-color .25s ease-out; }
+li.is-claimed > article { outline-color: #1375ed; box-shadow: 0 0 0 10px rgba(19,117,237,.12); animation: of-glow 1.4s ease 2; }
+html[data-theme="dark"] li.is-claimed > article { outline-color: #3086ef; box-shadow: 0 0 0 10px rgba(48,134,239,.14), 0 0 40px -6px rgba(48,134,239,.35); }
+[id^="plan-card-"] { scroll-margin-top: 120px; }
+
+/* card surface shared by the modal and the deal cards */
+.of-modal, .of-card { --of-surface: #fff; --of-soft: #eef5fe; --of-orange: #0e5ec0; }
+html[data-theme="dark"] .of-modal, html[data-theme="dark"] .of-card { --of-surface: #0d1b30; --of-soft: rgba(33,125,238,.12); --of-orange: #7cb2f5; }
+.of-discount { display: inline-flex; align-items: center; padding: 6px 14px; border-radius: 999px; font-size: 1rem; font-weight: 800; letter-spacing: .02em; color: #fff; background: linear-gradient(135deg, #217dee, #2778db); box-shadow: 0 10px 22px -12px rgba(39,120,219,.8); }
+.of-valid { display: flex; align-items: center; gap: 6px; font-size: .85rem; font-weight: 600; color: var(--muted); }
+.of-valid svg { flex: none; color: var(--of-orange); }
+
+/* promo code with Copy */
+.of-code-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; padding: 10px 10px 10px 14px; border: 1.5px dashed color-mix(in srgb, #217dee 55%, var(--line)); border-radius: 14px; background: var(--of-soft); }
+.of-code-label { width: 100%; font-size: 11px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--of-orange); }
+.of-code-val { flex: 1; min-width: 0; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 1.15rem; font-weight: 800; letter-spacing: .08em; color: var(--ink); overflow-wrap: anywhere; }
+.of-copy { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; border-radius: 10px; font-size: .9rem; font-weight: 700; color: #fff; background: var(--navy); transition: background-color .2s, transform .15s; }
+.of-copy:hover { background: var(--navy-deep); }
+.of-copy:active { transform: scale(.97); }
+.of-copy.is-copied { background: #154580; }
+.of-copy:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+html[data-theme="dark"] .of-copy { background: #1677e8; }
+html[data-theme="dark"] .of-copy:hover { background: #3b8ff0; }
+html[data-theme="dark"] .of-copy.is-copied { background: #1655a3; }
+
+/* home page popup: centred modal over a dimmed page */
+.of-overlay { position: fixed; inset: 0; z-index: 70; display: grid; place-items: center; padding: 16px; background: rgba(5,12,24,.55); backdrop-filter: blur(3px); animation: of-fade .25s ease both; }
+.of-modal { position: relative; width: min(440px, 100%); max-height: calc(100dvh - 32px); overflow-y: auto; border-radius: 24px; border: 1px solid var(--line); background: var(--of-surface); color: var(--ink); box-shadow: 0 40px 80px -30px rgba(0,0,0,.55); animation: of-pop .4s cubic-bezier(.2,.9,.3,1.2) both; }
+.of-modal-top { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 26px 56px 22px 24px; background: radial-gradient(120% 120% at 0% 0%, rgba(84,155,242,.35), transparent 60%), linear-gradient(135deg, color-mix(in srgb, #217dee 14%, var(--of-surface)), color-mix(in srgb, #2778db 12%, var(--of-surface))); border-bottom: 1px solid var(--line); }
+.of-modal-top .of-live { background: color-mix(in srgb, #1655a3 14%, transparent); color: #154580; }
+html[data-theme="dark"] .of-modal-top .of-live { color: #86b5ef; }
+.of-modal-body { display: grid; gap: 14px; padding: 22px 24px 24px; }
+.of-modal-body h2 { font-size: 1.45rem; font-weight: 800; line-height: 1.2; letter-spacing: -.01em; color: var(--ink); }
+.of-modal-body > p:not(.of-valid) { margin-top: -6px; line-height: 1.6; color: var(--muted); }
+.of-modal-btns { display: flex; flex-wrap: wrap; gap: 10px; }
+.of-modal-btns .btn { flex: 1 1 auto; justify-content: center; }
+.of-modal-x { position: absolute; top: 14px; right: 14px; z-index: 1; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 10px; color: var(--ink); background: color-mix(in srgb, var(--ink) 8%, transparent); transition: background-color .2s; }
+.of-modal-x:hover { background: color-mix(in srgb, var(--ink) 16%, transparent); }
+.of-modal-x:focus-visible, .of-modal a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+/* Offers & Deals page */
+.of-page { padding-block: 28px 72px; }
+.of-page .of-head { margin-top: 28px; }
+.of-page .of-head h1 { font-size: clamp(2rem, 1.4rem + 2vw, 3rem); }
+.of-group { margin-top: 44px; }
+.of-group-h { display: flex; align-items: center; gap: 10px; font-size: 1.2rem; font-weight: 800; color: var(--ink); }
+.of-group-h span { display: grid; place-items: center; min-width: 26px; height: 26px; padding: 0 8px; border-radius: 999px; font-size: .8rem; background: var(--tint); color: var(--muted); }
+.of-grid { margin-top: 18px; display: grid; gap: 20px; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+.of-card { display: flex; flex-direction: column; gap: 14px; padding: 24px; border-radius: 22px; border: 1px solid var(--line); background: var(--of-surface); box-shadow: 0 20px 44px -32px rgba(15,23,42,.45); transition: transform .2s, box-shadow .2s, border-color .2s; animation: of-in .5s ease both; }
+.of-card:hover { transform: translateY(-3px); border-color: color-mix(in srgb, #217dee 45%, var(--line)); box-shadow: 0 26px 50px -30px rgba(14,94,192,.45); }
+.of-card.is-upcoming .of-discount { background: linear-gradient(135deg, #64748b, #475569); box-shadow: none; }
+.of-card-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.of-card h3 { font-size: 1.2rem; font-weight: 800; color: var(--ink); }
+.of-card > p:not(.of-valid):not(.of-code-later) { margin-top: -6px; line-height: 1.6; color: var(--muted); }
+.of-card .of-valid { margin-top: auto; }
+.of-card-cta { align-self: flex-start; }
+.of-chip { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 999px; font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; background: var(--tint); color: var(--muted); }
+.of-chip.is-live { background: color-mix(in srgb, #1655a3 14%, transparent); color: #154580; }
+.of-chip.is-live i { width: 7px; height: 7px; border-radius: 50%; background: #226bc5; animation: of-pulse 1.8s infinite; }
+html[data-theme="dark"] .of-chip.is-live { color: #86b5ef; }
+.of-code-later { padding: 12px 14px; border-radius: 14px; border: 1.5px dashed var(--line); font-size: .88rem; font-weight: 600; color: var(--muted); }
+.of-page .of-empty h2 { font-size: 1.15rem; font-weight: 800; color: var(--ink); }
+
+@keyframes of-in { from { opacity: 0; transform: translateY(10px); } }
+@keyframes of-pop { from { opacity: 0; transform: translateY(24px) scale(.96); } }
+@keyframes of-fade { from { opacity: 0; } }
+@keyframes of-pulse { 70% { box-shadow: 0 0 0 8px rgba(74,141,222,0); } 100% { box-shadow: 0 0 0 0 rgba(74,141,222,0); } }
+@keyframes of-glow { 50% { box-shadow: 0 0 0 16px rgba(19,117,237,.22); } }
+@media (prefers-reduced-motion: reduce) { .of-ticket, .of-claim, .of-overlay, .of-modal, .of-card, li.is-claimed > article { animation: none; } .of-live i, .of-chip i { animation: none; } .of-card:hover { transform: none; } }
+
+/* phones: smaller paddings, buttons stacked */
+@media (max-width: 479px) {
+  .of-modal-top { padding: 20px 52px 18px 18px; }
+  .of-modal-body { padding: 18px; gap: 12px; }
+  .of-modal-body h2 { font-size: 1.25rem; }
+  .of-modal-btns { flex-direction: column; }
+  .of-card { padding: 20px; }
+  .of-grid { grid-template-columns: 1fr; }
+}
+
+/* floating Offers button, bottom left: reopens the active offer (DealPopup). Clear of the right-hand buttons. */
+:root { --of-fab-gap: 12px; }
+@media (min-width: 640px) { :root { --of-fab-gap: 20px; } }
+.of-fab { position: fixed; left: 12px; z-index: 40; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 999px; color: #fff; background: linear-gradient(135deg, #217dee, #2778db 70%, #3385ea); box-shadow: 0 12px 26px -10px rgba(39,120,219,.75), inset 0 0 0 1px rgba(255,255,255,.22); transition: transform .25s cubic-bezier(.2,.7,.2,1), box-shadow .25s, bottom .2s; animation: of-fab-in .45s cubic-bezier(.2,.9,.3,1.2) both; }
+@media (min-width: 640px) { .of-fab { left: 20px; width: 56px; height: 56px; } }
+.of-fab[hidden] { display: none; }
+.of-fab:hover { transform: translateY(-2px) scale(1.08); box-shadow: 0 16px 34px -10px rgba(39,120,219,.85), 0 0 0 6px rgba(33,125,238,.16), inset 0 0 0 1px rgba(255,255,255,.3); }
+.of-fab:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.of-fab-ic { width: 26px; height: 26px; overflow: visible; filter: drop-shadow(0 2px 3px rgba(6, 40, 90, .35)); }
+@media (min-width: 640px) { .of-fab-ic { width: 30px; height: 30px; } }
+.of-g-lid { fill: #fff; }
+.of-g-box { fill: rgba(255, 255, 255, .78); }
+.of-g-bow { fill: none; stroke: #fff; stroke-width: 2.2; stroke-linejoin: round; }
+.of-g-rib { fill: #1565c8; }
+.of-fab:hover .of-g-bow { animation: of-g-bow .6s ease-in-out; transform-origin: 16px 10px; }
+@keyframes of-g-bow { 30% { transform: scale(1.15) rotate(-6deg); } 60% { transform: scale(1.05) rotate(4deg); } }
+.of-fab-dot { position: absolute; top: -5px; right: -7px; display: grid; place-items: center; min-width: 20px; height: 20px; padding: 0 4px; border-radius: 999px; font-size: 11px; font-weight: 900; line-height: 1; color: #1c63b9; background: #fff; box-shadow: 0 0 0 2px #2778db; animation: of-fab-dot 2.4s ease-in-out infinite; }
+html[data-theme="dark"] .of-fab-dot { background: #eef5fe; }
+.of-fab-dot::after { content: ""; position: absolute; inset: -2px; border-radius: inherit; box-shadow: 0 0 0 0 rgba(33,125,238,.6); animation: of-fab-ping 2.4s ease-out infinite; }
+/* tooltip to the right, in the site's surface colours */
+.of-fab-tip { position: absolute; left: calc(100% + 10px); top: 50%; translate: -4px -50%; white-space: nowrap; padding: 6px 12px; border-radius: 999px; font-size: 13px; font-weight: 700; color: var(--ink); background: #fff; border: 1px solid var(--line); box-shadow: 0 8px 20px -10px rgba(15,23,42,.35); opacity: 0; pointer-events: none; transition: opacity .2s, translate .2s; }
+html[data-theme="dark"] .of-fab-tip { background: #0d1b30; color: #e8f1fc; border-color: #1d3253; box-shadow: 0 8px 20px -10px rgba(0,0,0,.7); }
+.of-fab:hover .of-fab-tip, .of-fab:focus-visible .of-fab-tip { opacity: 1; translate: 0 -50%; }
+@media (hover: none) { .of-fab-tip { display: none; } }
+@keyframes of-fab-in { from { opacity: 0; transform: translateY(16px) scale(.8); } }
+@keyframes of-fab-dot { 0%, 100% { transform: translateY(0); } 15% { transform: translateY(-3px); } 30% { transform: translateY(0); } }
+@keyframes of-fab-ping { 0% { box-shadow: 0 0 0 0 rgba(33,125,238,.55); } 70%, 100% { box-shadow: 0 0 0 8px rgba(33,125,238,0); } }
+@media (prefers-reduced-motion: reduce) { .of-fab, .of-fab-dot, .of-fab-dot::after, .of-fab:hover .of-g-bow { animation: none; } .of-fab { transition: none; } .of-fab:hover { transform: none; } }
+@media print { .of-fab { display: none; } }
+
+/* Active deal card: a soft shimmer passes across it now and then (the only shimmer of its kind on the site). */
+.of-card:not(.is-upcoming) { position: relative; overflow: hidden; isolation: isolate; }
+.of-card:not(.is-upcoming)::after {
+  content: ""; position: absolute; inset: -20% auto -20% -60%; width: 45%; z-index: -1; pointer-events: none;
+  background: linear-gradient(100deg, transparent, rgba(33,125,238,.10) 35%, rgba(255,255,255,.55) 50%, rgba(33,125,238,.10) 65%, transparent);
+  transform: skewX(-18deg); opacity: 0;
+}
+html[data-theme="dark"] .of-card:not(.is-upcoming)::after { background: linear-gradient(100deg, transparent, rgba(124,178,245,.08) 35%, rgba(124,178,245,.22) 50%, rgba(124,178,245,.08) 65%, transparent); }
+@media (prefers-reduced-motion: no-preference) { .of-card:not(.is-upcoming)::after { animation: of-shimmer 5s 1s ease-in-out infinite; } }
+@keyframes of-shimmer { 0% { left: -60%; opacity: 0; } 8% { opacity: 1; } 38% { left: 120%; opacity: 1; } 39%, 100% { left: 120%; opacity: 0; } }
+
+

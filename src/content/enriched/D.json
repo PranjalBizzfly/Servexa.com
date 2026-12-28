@@ -5,7 +5,7 @@
     {
      "h2": "What the Email delivery module covers",
      "body": [
-      "Email delivery is where you control how Servexa sends email. It brings together the SMTP accounts that outgoing mail goes through, the failover policy that decides what happens when an account fails, the sender customers see on support email, and the monitoring and history that show what actually happened. Up to four SMTP accounts can be used, in order, and if one fails the next takes over.",
+      "Email delivery is where you control how Frubia sends email. It brings together the SMTP accounts that outgoing mail goes through, the failover policy that decides what happens when an account fails, the sender customers see on support email, and the monitoring and history that show what actually happened. Up to four SMTP accounts can be used, in order, and if one fails the next takes over.",
       "The page opens with Status at a glance, a quick read on how many accounts are enabled, whether the Primary connects, the last delivery and failure, and whether failover is protecting you."
      ]
     },
@@ -65,8 +65,8 @@
     {
      "h2": "Adding an SMTP account",
      "body": [
-      "Add account is how you give Servexa another SMTP account to send through. You fill in the host, port, security, login, sender address and name. These are the details of the mail server the account belongs to, plus how the email will appear to recipients.",
-      "The password is stored encrypted and never shown again. Keep the original somewhere safe, because Servexa will not display it back to you after saving."
+      "Add account is how you give Frubia another SMTP account to send through. You fill in the host, port, security, login, sender address and name. These are the details of the mail server the account belongs to, plus how the email will appear to recipients.",
+      "The password is stored encrypted and never shown again. Keep the original somewhere safe, because Frubia will not display it back to you after saving."
      ]
     },
     {
@@ -209,7 +209,7 @@
     {
      "h2": "The rules in short",
      "body": [
-      "How sending works is a panel you open to read the rules Servexa follows when it sends email. Three are stated: accounts are tried in order, a refused recipient is never retried elsewhere, and a message whose delivery is uncertain is never sent twice.",
+      "How sending works is a panel you open to read the rules Frubia follows when it sends email. Three are stated: accounts are tried in order, a refused recipient is never retried elsewhere, and a message whose delivery is uncertain is never sent twice.",
       "Knowing these rules helps you read the numbers and events elsewhere in the module."
      ]
     },
@@ -217,7 +217,7 @@
      "h2": "Connecting the rules to the page",
      "body": [
       "Accounts are tried in the order set in Your accounts and changed with Move up or down. The refused-recipient rule means a recipient that was refused is not tried again through another account. The uncertain rule is the same one shown in Failover policy and counted in Emails, delivered, failed, uncertain.",
-      "Together these rules describe how Servexa behaves when an account cannot take a message."
+      "Together these rules describe how Frubia behaves when an account cannot take a message."
      ]
     },
     {
@@ -364,7 +364,7 @@
     {
      "h2": "How they shape behaviour",
      "body": [
-      "Timeouts and the time budget limit how long Servexa works on an email. The failure count decides when an account is marked unhealthy, which you can see as health in Your accounts. The cooldown is the period tied to an unhealthy account.",
+      "Timeouts and the time budget limit how long Frubia works on an email. The failure count decides when an account is marked unhealthy, which you can see as health in Your accounts. The cooldown is the period tied to an unhealthy account.",
       "These settings sit beside Failover policy, which says when a failure moves to the next account."
      ]
     },
@@ -392,7 +392,7 @@
     {
      "h2": "An extra final attempt",
      "body": [
-      "Server environment as a last resort tells Servexa what to do after every account has failed. When on, it tries the server's own SMTP settings once. By default, it is off.",
+      "Server environment as a last resort tells Frubia what to do after every account has failed. When on, it tries the server's own SMTP settings once. By default, it is off.",
       "It is separate from the accounts you add with Add account. It uses the server's own settings rather than one of your four accounts."
      ]
     },
@@ -568,7 +568,7 @@
      "h2": "Reading a line",
      "body": [
       "The events are the lines in Configuration history. Each one shows when it happened, what it was and who did it, or System for automatic events.",
-      "This makes it possible to tell a person's change from something Servexa did on its own."
+      "This makes it possible to tell a person's change from something Frubia did on its own."
      ]
     },
     {
@@ -600,7 +600,7 @@
     {
      "h2": "How scheduled reports work",
      "body": [
-      "Scheduled reports send Servexa reports by email on a schedule you set. You can build a custom report or start from a ready-made one, and each email covers the closed period before it. The module has two sides: the list where you manage what exists, and the builder where you create or change a report.",
+      "Scheduled reports send Frubia reports by email on a schedule you set. You can build a custom report or start from a ready-made one, and each email covers the closed period before it. The module has two sides: the list where you manage what exists, and the builder where you create or change a report.",
       "The list side is made up of Your scheduled reports, which shows each report's schedule, contents, recipients, next send and last result, and Sent history, which records what actually went out. New schedule starts a report and sits with the sub-tabs on every one of them."
      ]
     },
@@ -1242,7 +1242,7 @@
      "h2": "What the daily report includes",
      "body": [
       "Application status report is the setting for what the daily status report includes.",
-      "Every date comes from Servexa's records."
+      "Every date comes from Frubia's records."
      ]
     },
     {
@@ -1263,11 +1263,11 @@
    "faq": [
     {
      "q": "Where do the dates come from?",
-     "a": "Servexa's records."
+     "a": "Frubia's records."
     },
     {
      "q": "What does Not recorded mean?",
-     "a": "A date Servexa never recorded."
+     "a": "A date Frubia never recorded."
     }
    ]
   },

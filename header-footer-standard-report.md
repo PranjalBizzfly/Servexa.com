@@ -1,60 +1,58 @@
-# Header & footer standard report: Servexa
+# Header & footer standard report: Frubia
 
-Standard v1.0.7 · run 2026-12-14
+Standard v1.0.9 · run 2026-12-18 · checked in headless Chrome on a production build, at 1440, 1280, 900 and 390px, light and dark
 
 ## Summary
 
 ```
-Header:        3 moved · 2 fixed · 3 missing · 1 extra
-Footer s1:     4 fixed · 1 moved · 2 missing · 1 not measured
-Footer s2:     15 moved · 3 fixed · 2 missing
-Bottom bar:    6 fixed · 3 moved · 3 removed
-Spelling:      0 words
-Not working:   not checked in a browser (see note)
+Header:        4 fixed · 1 removed
+Footer s1:     11 fixed · 1 moved · 2 removed · 4 missing · 1 extra
+Footer s2:     2 fixed
+Bottom bar:    3 fixed · 1 kept as is
+Spelling:      0 misspelt words (UK and US spellings are mixed, see row 31)
+Not working:   0
+Links:         211 internal header and footer links, all return 200; 4 external (mengo.si, sign-in, sign-up, book-a-call)
 ```
 
 ## Table
 
 | # | Area | Item | Result | Detail | What the developer should do |
 |---|---|---|---|---|---|
-| 1 | Header | About tab | Moved | The "Company" dropdown (holds About Servexa) counts as About. It was after Teams & roles and is now right after Home | — |
-| 2 | Header | Contact | Moved | Was after the theme toggle. Now a normal tab right after Pricing | — |
-| 3 | Header | Sign In | Moved | Now after Search and the toggle, styled as plain text (it was an outlined pill) | — |
-| 4 | Header | Search | Fixed | Widened to 200px, with "/" at the right end | — |
-| 5 | Header | Sign In style | Fixed | Outlined pill → plain text | — |
-| 6 | Header | Book a Demo | Missing | — | Add an outlined accent pill between Contact and Search |
-| 7 | Header | Get Started | Missing | — | Add a filled accent pill after Sign In |
-| 8 | Header | Contact at 1440px | Missing | Hidden below 1536px (unchanged) so the header doesn't wrap | Make room so Contact shows at 1440 |
-| 9 | Header | Talk To Sales | Extra | Filled pill at the end of the header. Kept | Consider replacing it with Get Started |
-| 10 | Footer s1 | Group headings, incl. Why Servexa | Fixed | 13px extra-bold, 32px accent → 11px bold, 24px accent | — |
-| 11 | Footer s1 | Link size | Fixed | 14px, pitch ~29px → 13px, pitch 21px | — |
-| 12 | Footer s1 | "All N Pages" pills | Fixed | 13px bold → 11px semibold, all 28px tall, 12px above | — |
-| 13 | Footer s1 | Group to group gap | Fixed | 48px → 32px | — |
-| 14 | Footer s1 | Pricing group | Moved | Section 2 → middle grid, its own group at the end (s1 has no Company group). Fair Price Guarantee from the bottom bar joined it | — |
-| 15 | Footer s1 | Column balance | Not measured | No browser this run. Estimates from the CSS: left ~830px, grid ~680px (row 3 holds only Pricing), right ~640px. The two product-guide groups stay under the side columns' fixed items, because moving either one into the grid made the columns less level | Measure at 1440px. Columns must end within ~80px of each other, with ~40px to the divider |
-| 16 | Footer s1 | Company group | Missing | Company pages sit in the "Platform" column | Add a Company group and move Pricing into it. Existing pages: /about, /about-servexa/awards, /pricing, /pricing/free-plan, /pricing/fair-price-guarantee |
-| 17 | Footer s1 | Use Cases group | Missing | No page on the site | Add a Use Cases group |
-| 18 | Footer s1 | Landing Page link | Missing | Landing page is "/" | Link it in section 1 |
-| 19 | Footer s1 | Recognition badge position | Missing | Above Follow Us, not under it. Not moved, per §2.2 | Place it under Follow Us |
-| 20 | Footer s2 | All groups | Moved | Auto-balanced stacks → standard order in 5 columns (each column holds 22–25 links) | — |
-| 21 | Footer s2 | Group/link style | Fixed | 11px headings, 24px accent, 13px links at 21px pitch, 32px group gap | — |
-| 22 | Footer s2 | Live Deals order | Fixed | 4 deals reordered to the standard order | — |
-| 23 | Footer s2 | Bottom space | Fixed | ~64px → 48px. Top gap 56px → 40px | — |
-| 24 | Footer s2 | About Us → About | Missing | Page exists at /about, not linked | Add it first in About |
-| 25 | Footer s2 | Contact group | Missing | Its links (Sales, Media, Partners, Locations) are in "Support and contact". No main Contact link | Split into Support and Contact. Contact page exists at /company/contact-sales |
-| 26 | Bottom bar | Layout | Fixed | Row 1: WE ACCEPT and the cards alone, centred. Row 2 (3-column grid): copyright left, Made with mengo.si centred, the four links right. On narrow screens each row stacks centred: links, then copyright, then mengo.si | — |
-| 26a | Bottom bar | Row spacing | Fixed | Row 1: 16px → 14px above and below. Row 2: 20px → 14px | — |
-| 27 | Bottom bar | Privacy Policy | Fixed | Added, linking /legal/privacy-policy | — |
-| 28 | Bottom bar | Terms and Conditions | Fixed | Added, linking /legal/terms-and-conditions | — |
-| 29 | Bottom bar | API Integration | Fixed | Added, linking /technology-ecosystem/api | — |
-| 30 | Bottom bar | Made with mengo.si | Fixed | "Made With" → "Made with" | — |
-| 31 | Bottom bar | Sitemap | Moved | Moved to the right-hand link group, linking /sitemap.xml | — |
-| 32 | Bottom bar | Fair Price Guarantee | Moved | → Footer s1 → Pricing group | — |
-| 33 | Bottom bar | Privacy, Terms, Cookies (old links) | Moved | Dropped from the old bar. All three are in section 2 → Legal | — |
-| 34 | Bottom bar | Explore All Pages | Removed | Not part of the bottom bar | — |
-| 35 | Bottom bar | Servexa Overview | Removed | Not part of the bottom bar | — |
-| 36 | Bottom bar | Sign In | Removed | Not part of the bottom bar. Still in the header and section 1 | — |
+| 1 | Header | Book a Demo | Fixed | Outlined accent pill between Contact and Search, linking the existing booking page (SITE.app.bookCall). Shown from 1024px; also in the mobile menu | — |
+| 2 | Header | Get Started | Fixed | Filled accent pill after Sign In, linking the existing sign-up page (SITE.app.signup); also in the mobile menu | — |
+| 3 | Header | Contact at 1440px | Fixed | Now always shown in the desktop tabs (was hidden below 1536px) | — |
+| 4 | Header | Talk To Sales | Removed | Replaced by Get Started; both did not fit at 1440px. Contact Sales stays reachable from the Contact tab and the mobile menu | — |
+| 5 | Header | Width | Fixed | Was 134px past the screen at 1280px, and past its 1520px container at every width. The full tab bar now shows from 1440px with tighter spacing (7px tab padding, 8px gaps, 140px search); below 1440px the tabs move into the menu. Measured: no overflow at 1920, 1440, 1280, 900 and 390px; at 1440px the last button ends at 1420px | — |
+| 6 | Footer s1 | Talk To Sales button | Removed | Was under Why Frubia (§2.2) | — |
+| 7 | Footer s1 | Sign In button | Removed | Already removed earlier at the owner's request (§2.2) | — |
+| 8 | Footer s1 | Column flow | Fixed | Fixed blocks with groups underneath → one continuous flow (§2.3), split in the browser from measured heights. A heading keeps at least 3 links, a button at least 2. **1440px:** left 300 + 3 × 227 + right 220px, column ends 821/858/821/846/844 (spread 37px), 40px to the divider. **1280px:** 300 + 3 × 173 + 220px, spread 37px, 40px to the divider. **900px:** 2 equal columns, spread 18px, 40px to the divider. **390px:** 1 column, 40px to the divider | — |
+| 9 | Footer s1 | Group to group gap | Fixed | 32px → 36px | — |
+| 10 | Footer s1 | Product-guide groups at the sides | Moved | The module groups that sat under the left and right fixed items now join the flow, so they continue across columns like the rest | — |
+| 11 | Footer s1 | Headings and links | Fixed | Already 11px headings and 13px links at a 21px pitch; checked in the browser | — |
+| 12 | Footer s1 | Group buttons | Fixed | "All N Pages" → "All {Section name}" (e.g. "All Features"). Max 200px, longer text ends in "…", title and aria-label carry the full text. Only "All Claude Plugin Integration Guide" is shortened | — |
+| 13 | Footer s1 | Social icons | Fixed | Order Facebook, Instagram, LinkedIn, X, then Email. 44px tiles, 10px corners, brand colours, no shadow or ring. X has a 1px rgba(255,255,255,.18) border. Instagram uses the standard gradient | — |
+| 14 | Footer s1 | Social hover | Fixed | Lifts 2px and brightens; motion is off for reduced-motion users | — |
+| 15 | Footer s1 | FOLLOW US heading | Fixed | 11px bold, 14px above the icons | — |
+| 16 | Footer s1 | Landing, Pricing and Fair Price links | Fixed | In the new Company group: Frubia Overview (/frubia), Pricing, Free Plan, Fair Price Guarantee (§2.2) | — |
+| 17 | Footer s1 | YouTube | Missing | Removed earlier at the owner's request; no channel URL is known | Add it fifth, after X, once a channel URL exists |
+| 18 | Footer s1 | Email tile | Extra | Added earlier at the owner's request, placed after the five networks | — |
+| 19 | Footer s1 | Social URLs | Missing | No profile URL or email address is known, so the tiles are icons, not links | Put the real URLs (and a mailto: address) in SOCIALS in src/components/Footer.tsx; the tiles become links automatically |
+| 20 | Footer s1 | Company group | Fixed | New group: About Frubia, Contact Sales, Awards And Recognition, Frubia Overview, Pricing, Free Plan, Fair Price Guarantee. About and Contact moved out of Platform; the separate Pricing group is gone | — |
+| 21 | Footer s1 | Use Cases group | Missing | No such page on the site | Add a Use Cases group once the pages exist |
+| 22 | Footer s1 | Recognition badge position | Fixed | Moved under the Follow Us icons | — |
+| 23 | Footer s1 | Brand logo | Missing | Removed earlier at the owner's request | Put it back at the top of the left column if the standard is to be met |
+| 24 | Footer s1 | Long links at 1280px | Fixed | Middle columns are 173px at 1280px, so 6 long links end in "…"; a title on every link shows the full text | — |
+| 25 | Footer s2 | Groups and order | — | Unchanged in this run (standard order, 5 columns, set in the v1.0.7 run) | — |
+| 26 | Footer s2 | About | Fixed | "About" (the About Frubia page) added first in the About group | — |
+| 27 | Footer s2 | Support / Contact groups | Fixed | "Support and contact" split into Support (Support, Help Centre, Support FAQ, Contact Support) and Contact (Contact, Sales, Media and Partnership Enquiries, Office Contacts), in the same column | — |
+| 28 | Bottom bar | Divider above row 1 | Fixed | Removed (§4) | — |
+| 29 | Bottom bar | Link separators | Fixed | "Privacy Policy · Terms & Conditions · API Integration · Sitemap", separated by · | — |
+| 30 | Bottom bar | Floating button | Fixed | Row 2 has 96px side padding from 1024px, so the scroll-to-top button no longer covers the links (checked at 1440, 900 and 390px; links end at 1344px, button starts at 1372px) | — |
+| 30a | Bottom bar | "Terms & Conditions" | Kept as is | The standard writes "Terms and Conditions". Same meaning; the owner asked for this wording | Change the label if the exact words are required |
+| 31 | Spelling | UK/US mix | — | No misspelt words. UK and US spellings are mixed: Centre, Licences, Programme, Enquiries vs Center, Centralized. Content was not changed | Pick one spelling style and update the page names |
 
-Already OK: header tab spacing (24px between labels, 12px in the right-hand group); brand name has no domain; Home first, Pricing last among the tabs; theme toggle; "WE ACCEPT" label and all 6 cards in the standard order; year generated from the date; no stray numbers; section 2 columns already level.
+Already OK: section 1 headings 11px and links 13px at a 21px pitch; WE ACCEPT and all 6 cards centred; copyright left, "Made with mengo.si" centre, links right; ~14px padding in both bar rows; light and dark themes match (the footer is always dark); no sideways scroll caused by the footer at any width.
 
-**Note:** this run checked the code only. Project isolation blocks the system browser, so links, buttons, column heights, and the 1440/900/390px light and dark views were not checked. Measure row 15 and confirm the header doesn't wrap at 1440px before you sign off.
+**Second run:** measured twice; the split and every number above came out the same, so a second run changes nothing.
+
+**Files changed:** src/components/Header.tsx, src/components/Footer.tsx, src/components/FooterFlow.tsx (new), src/app/globals.css (social hover, Book a Demo pill, header spacing from 1440px). Nothing was committed, pushed or deployed.

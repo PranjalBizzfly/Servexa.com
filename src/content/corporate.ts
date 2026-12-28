@@ -1,7 +1,7 @@
 /**
  * Pages from "Master Website & Subdomain Architecture - SaaS" (sections 1-5 and 7; section 6 excluded).
  * Row: path | label | topics the page covers (from the document's Purpose column) | what is true today | related pages.
- * An empty "today" means Servexa has published nothing for this page yet: the page says so, is marked
+ * An empty "today" means Frubia has published nothing for this page yet: the page says so, is marked
  * noindex and is left out of the sitemap. Do not fill these with invented facts.
  * Subdomains are served as /<section>-ecosystem/<name> until real subdomains exist (see renames.json;
  * the "ecosystem/..." values below are stable keys for the page copy, not URLs).
@@ -16,8 +16,8 @@ type Row = [slug: string, label: string, covers: string, today?: string, related
 const build = (group: string, related: string, rows: Row[]): CorpPage[] =>
   rows.map(([slug, label, covers, today = "", rel]) => ({ key: slug, slug: (RENAMES as Record<string, string>)[slug] ?? slug, label, group, covers: covers.split(";"), today, related: (rel ?? related).split(",") }));
 
-const WHAT = "Servexa is a centralized support management platform that connects multiple software products with their support teams.";
-const CALL = "Enquiries are handled through Servexa's booking page, where you can choose an available time to talk to the team.";
+const WHAT = "Frubia is a centralized support management platform that connects multiple software products with their support teams.";
+const CALL = "Enquiries are handled through Frubia's booking page, where you can choose an available time to talk to the team.";
 
 export const CORP_GROUPS: CorpPage[][] = [
   build("About", "about,platform,how-it-works", [
@@ -32,7 +32,7 @@ export const CORP_GROUPS: CorpPage[][] = [
   build("Offerings", "platform,features,how-it-works", [
     ["products", "Products", "the software platform;product features;use cases;enquiry options", `${WHAT} It brings tickets, live chat, SLAs and routing into one tracked workspace. You can start with a free 14-day trial or book a call.`],
     ["services", "Services", "consulting and implementation;support services;scope;business value"],
-    ["solutions", "Solutions", "customer problems;business requirements;operational challenges;use cases", "Servexa addresses support spread across several products: every product's tickets and feature requests arrive in one workspace, are routed from Manager to Team Leader to Member, and are tracked to a customer rating.", "how-it-works,smart-assignment,feature-suggestions"],
+    ["solutions", "Solutions", "customer problems;business requirements;operational challenges;use cases", "Frubia addresses support spread across several products: every product's tickets and feature requests arrive in one workspace, are routed from Manager to Team Leader to Member, and are tracked to a customer rating.", "how-it-works,smart-assignment,feature-suggestions"],
     ["industries", "Industries", "market segments;industry challenges;relevant workflows;solutions"],
   ]),
   build("Customers", "about,customer-ratings,contact", [
@@ -42,10 +42,10 @@ export const CORP_GROUPS: CorpPage[][] = [
     ["success-stories", "Success stories", "customer success;implementations;business improvements;documented outcomes"],
   ]),
   build("Resources", "product,features,how-it-works", [
-    ["resources", "Resource library", "guides;documentation;educational content;product information", "The Servexa product guide is the resource library today. It explains each module screen by screen, alongside the feature and role pages on this site."],
+    ["resources", "Resource library", "guides;documentation;educational content;product information", "The Frubia product guide is the resource library today. It explains each module screen by screen, alongside the feature and role pages on this site."],
     ["blog", "Blog", "articles;tutorials;product updates;industry news"],
     ["insights", "Insights", "expert perspectives;industry analysis;technology trends;strategic observations"],
-    ["guides", "Guides", "practical guides;instructions;checklists;educational resources", "Practical, module-by-module guides are available now in the Servexa product guide, covering the knowledge base, applications, reports, email delivery, clients, release notes and more."],
+    ["guides", "Guides", "practical guides;instructions;checklists;educational resources", "Practical, module-by-module guides are available now in the Frubia product guide, covering the knowledge base, applications, reports, email delivery, clients, release notes and more."],
     ["reports", "Research reports", "research reports;industry studies;survey findings;analytical publications", "", "reports-analytics,product,about"],
     ["whitepapers", "Whitepapers", "technical whitepapers;business topics;technologies;challenges"],
     ["webinars", "Webinars", "online presentations;product demonstrations;educational sessions;expert discussions", `No webinar is scheduled. For a live walkthrough, book a call. ${CALL}`, "contact,platform,how-it-works"],
@@ -64,8 +64,8 @@ export const CORP_GROUPS: CorpPage[][] = [
     ["affiliates/terms", "Affiliate terms", "programme conditions;commission rules;referral requirements;restrictions"],
   ]),
   build("Pricing", "platform,features,contact", [
-    ["pricing", "Pricing", "plans;prices;what is included;billing terms"],
-    ["pricing/free-plan", "Free plan", "what is included;usage limits;eligibility;how to start"],
+    ["pricing", "Pricing", "plans;prices;what is included;billing terms", "Frubia has three plans: Free, Pro and Customised. Prices, usage limits and what each plan includes have not been published yet; the Customised plan is priced on request."],
+    ["pricing/free-plan", "Free plan", "what is included;usage limits;eligibility;how to start", "The Free plan is one of Frubia's three plans (Free, Pro and Customised). What it includes, its usage limits and who is eligible have not been published yet."],
   ]),
   build("Corporate", "about,contact,platform", [
     ["careers", "Careers", "job vacancies;company culture;employee benefits;recruitment"],
@@ -79,14 +79,14 @@ export const CORP_GROUPS: CorpPage[][] = [
   ]),
   build("Trust and security", "account-security,role-based-access,audit-trail", [
     ["trust", "Trust centre", "security;privacy;compliance;responsible disclosure", "Product security features are documented today: two-factor authentication with recovery codes, session management, role-based access and an exportable audit trail. Formal policies and certifications have not been published."],
-    ["trust/security", "Security", "access controls;account protection;monitoring;security processes", "Servexa offers two-factor authentication with recovery codes, one-time codes for password changes, review and sign-out of sessions, role-based page permissions, audit logs and a scheduled maintenance mode."],
+    ["trust/security", "Security", "access controls;account protection;monitoring;security processes", "Frubia offers two-factor authentication with recovery codes, one-time codes for password changes, review and sign-out of sessions, role-based page permissions, audit logs and a scheduled maintenance mode."],
     ["trust/privacy", "Privacy practices", "personal information handling;data protection;privacy measures;rights"],
     ["trust/compliance", "Compliance", "compliance programmes;regulatory obligations;standards;policies"],
     ["trust/certifications", "Certifications", "verified certifications;accredited standards;credentials;audits"],
     ["trust/responsible-disclosure", "Responsible disclosure", "reporting guidelines;reporting channel;security researchers;vulnerabilities"],
   ]),
   build("Feedback and reporting", "contact,feature-suggestions,customer-ratings", [
-    ["feedback", "Feedback", "suggestions;product ideas;customer experiences;improvement requests", "Inside a connected product, users can raise feature suggestions, which flow into Servexa for validation and manager approval. Customers also rate every closed ticket and chat."],
+    ["feedback", "Feedback", "suggestions;product ideas;customer experiences;improvement requests", "Inside a connected product, users can raise feature suggestions, which flow into Frubia for validation and manager approval. Customers also rate every closed ticket and chat."],
     ["feedback/complaints", "Complaints", "service complaints;operational issues;customer experience;formal channel"],
     ["speak-up", "Speak up", "ethical concerns;misconduct;workplace issues;fraud"],
     ["speak-up/anonymous-report", "Anonymous report", "anonymous submission;confidentiality;procedure;eligibility"],
@@ -95,10 +95,10 @@ export const CORP_GROUPS: CorpPage[][] = [
     ["speak-up/whistleblower", "Whistleblowing", "reporting procedure;confidentiality;protections;channels"],
   ]),
   build("Support and contact", "contact,ticket-workflow,live-chat", [
-    ["support", "Support", "help resources;support channels;ticketing;customer assistance", "Customers of a connected product can raise a ticket or chat from inside that product. Staff and customers can sign in to Servexa, and the product guide explains each module."],
-    ["support/help-centre", "Help centre", "help articles;troubleshooting;user guides;self-service", "The Servexa product guide is the self-service help available on this site, organised by module and topic."],
+    ["support", "Support", "help resources;support channels;ticketing;customer assistance", "Customers of a connected product can raise a ticket or chat from inside that product. Staff and customers can sign in to Frubia, and the product guide explains each module."],
+    ["support/help-centre", "Help centre", "help articles;troubleshooting;user guides;self-service", "The Frubia product guide is the self-service help available on this site, organised by module and topic."],
     ["support/faq", "Support FAQ", "products;accounts;operations;customer support", "Register each product with its own project API key. Tickets and feature ideas then arrive automatically, are routed to an owner, and are rated by the customer after closing. When someone is away, their work moves using the mode the team picks."],
-    ["support/contact", "Contact support", "support requests;escalation;assistance procedure;channels", "Raise issues from inside your connected product, or sign in to Servexa to follow your tickets. A ticket can be followed after verifying your email address."],
+    ["support/contact", "Contact support", "support requests;escalation;assistance procedure;channels", "Raise issues from inside your connected product, or sign in to Frubia to follow your tickets. A ticket can be followed after verifying your email address."],
     ["contact/sales", "Sales enquiries", "consultations;quotation requests;product enquiries;next steps", CALL],
     ["contact/media", "Media enquiries", "journalists;publishers;communications;enquiry channel"],
     ["contact/partners", "Partnership enquiries", "partnership proposals;collaboration;business information;next steps"],
@@ -116,14 +116,14 @@ export const CORP_GROUPS: CorpPage[][] = [
     ["legal/dpa", "Data processing agreement", "processing responsibilities;protection requirements;contract terms;parties"],
   ]),
   build("Customer ecosystem", "platform,features,contact", [
-    ["ecosystem/account", "Account", "registration and login;profile management;password recovery;account security", "Sign up and sign in are available in the Servexa app, with password recovery, two-factor authentication and session management.", "account-security,role-based-access,platform"],
-    ["ecosystem/portal", "Customer portal", "tickets and requests;activity;notifications;customer workflows", "Servexa has a customer portal sign-in, where customers can follow their tickets and chat with the support team.", "ticket-workflow,live-chat,platform"],
-    ["ecosystem/support", "Support desk", "support tickets;communication history;attachments;ticket status", "This is what the Servexa platform does: every ticket moves through clear stages with an owner, a full timeline and SLA clocks.", "ticket-workflow,sla-management,canned-replies"],
+    ["ecosystem/account", "Account", "registration and login;profile management;password recovery;account security", "Sign up and sign in are available in the Frubia app, with password recovery, two-factor authentication and session management.", "account-security,role-based-access,platform"],
+    ["ecosystem/portal", "Customer portal", "tickets and requests;activity;notifications;customer workflows", "Frubia has a customer portal sign-in, where customers can follow their tickets and chat with the support team.", "ticket-workflow,live-chat,platform"],
+    ["ecosystem/support", "Support desk", "support tickets;communication history;attachments;ticket status", "This is what the Frubia platform does: every ticket moves through clear stages with an owner, a full timeline and SLA clocks.", "ticket-workflow,sla-management,canned-replies"],
     ["ecosystem/community", "Community", "discussion forums;knowledge sharing;questions and answers;groups"],
     ["ecosystem/academy", "Academy", "courses;training programmes;assessments;learner progress"],
     ["ecosystem/billing", "Billing", "subscriptions;invoices;payments;renewals"],
     ["ecosystem/onboarding", "Onboarding", "registration;configuration;onboarding checklist;activation", "Onboarding starts by signing up, registering each product and connecting it with its own project API key. Tickets and feature ideas then arrive automatically.", "how-it-works,project-connections,platform"],
-    ["ecosystem/feedback", "Product feedback", "feature requests;suggestions;improvement ideas;structured input", "Feature suggestions are raised inside connected products and flow into Servexa for validation, approval and development.", "feature-suggestions,engineering-handoff,manager"],
+    ["ecosystem/feedback", "Product feedback", "feature requests;suggestions;improvement ideas;structured input", "Feature suggestions are raised inside connected products and flow into Frubia for validation, approval and development.", "feature-suggestions,engineering-handoff,manager"],
   ]),
   build("Business ecosystem", "contact,platform,about", [
     ["ecosystem/partners", "Partner portal", "partner onboarding;profiles;collaboration programmes;partner resources"],
@@ -134,14 +134,14 @@ export const CORP_GROUPS: CorpPage[][] = [
     ["ecosystem/procurement", "Procurement", "purchasing requests;purchase orders;supplier selection;approvals"],
   ]),
   build("Technology ecosystem", "project-connections,platform,how-it-works", [
-    ["ecosystem/developers", "Developers", "integration resources;API access;implementation guidance;tools", "A product connects with its own project API key, and is given the Servexa API address and chat widget URL. The product guide documents the Claude plugin integration guide."],
-    ["ecosystem/docs", "Documentation", "user guides;configuration;tutorials;troubleshooting", "User-facing documentation is available in the Servexa product guide. A separate API reference has not been published."],
+    ["ecosystem/developers", "Developers", "integration resources;API access;implementation guidance;tools", "A product connects with its own project API key, and is given the Frubia API address and chat widget URL. The product guide documents the Claude plugin integration guide."],
+    ["ecosystem/docs", "Documentation", "user guides;configuration;tutorials;troubleshooting", "User-facing documentation is available in the Frubia product guide. A separate API reference has not been published."],
     ["ecosystem/api", "API", "application endpoints;authentication;data exchange;API documentation", "Connected products use a project API key, and approved central data platforms can read data through a gateway with their own keys. Public API reference documentation has not been published."],
     ["ecosystem/status", "System status", "service availability;incidents;scheduled maintenance;resolution updates", "No public status feed is published here. Inside the app, administrators have a platform health view, and maintenance windows are announced with warnings and updates.", "account-security,audit-trail,platform"],
-    ["ecosystem/integrations", "Integrations", "connected applications;setup;connection management;third-party connectivity", "Your own products connect to Servexa with a project API key and chat widget. Connection requests are approved or rejected by an administrator. Third-party integrations have not been listed."],
+    ["ecosystem/integrations", "Integrations", "connected applications;setup;connection management;third-party connectivity", "Your own products connect to Frubia with a project API key and chat widget. Connection requests are approved or rejected by an administrator. The integrations directory lists every connection the product guide documents."],
     ["ecosystem/sandbox", "Sandbox", "isolated testing;API testing;configuration changes;workflow testing"],
     ["ecosystem/labs", "Labs", "experimental features;beta access;prototypes;research"],
-    ["ecosystem/changelog", "Changelog", "releases;new features;bug fixes;release history", "Servexa includes release notes for managing and publishing application releases. A public changelog for Servexa itself has not been published.", "engineering-handoff,feature-suggestions,platform"],
+    ["ecosystem/changelog", "Changelog", "releases;new features;bug fixes;release history", "Frubia includes release notes for managing and publishing application releases. A public changelog for Frubia itself has not been published.", "engineering-handoff,feature-suggestions,platform"],
   ]),
   build("Corporate ecosystem", "about,contact,platform", [
     ["ecosystem/careers", "Careers portal", "vacancies;candidate applications;company culture;career development"],
@@ -150,16 +150,6 @@ export const CORP_GROUPS: CorpPage[][] = [
     ["ecosystem/investors", "Investor portal", "financial reports;announcements;presentations;governance documents"],
     ["ecosystem/sustainability", "Sustainability portal", "environmental commitments;activities;responsible practices;progress"],
   ]),
-  build(
-    "Deals and offers",
-    "platform,features,contact",
-    [
-      ["black-friday", "Black Friday"], ["cyber-monday", "Cyber Monday"], ["11-11-singles-day", "11.11 Singles' Day"], ["christmas", "Christmas"], ["new-year", "New Year"],
-      ["boxing-day", "Boxing Day"], ["year-end-clearance", "Year-end clearance"], ["easter", "Easter"], ["valentines-day", "Valentine's Day"], ["summer-sale", "Summer sale"],
-      ["back-to-business", "Back to business"], ["spring-sale", "Spring sale"], ["anniversary", "Anniversary"], ["founders-day", "Founders' Day"], ["flash-sale", "Flash sale"],
-      ["lifetime-deal", "Lifetime deal"], ["startup-small-business", "Startups and small business"], ["world-productivity-day", "World Productivity Day"], ["halloween", "Halloween"], ["secret-deal", "Invitation-only"],
-    ].map(([s, l]): Row => [`deals/${s}`, `${l} offer`, `${l} campaign;pricing and discounts;eligibility;access conditions`]),
-  ),
 ];
 
 export const CORP: CorpPage[] = CORP_GROUPS.flat();

@@ -1,4 +1,5 @@
 import Icon from "./Icon";
+import "./art/art.css";
 
 /**
  * Decorative product-window mockup for inner page heroes. It shows only the page's own
@@ -12,9 +13,12 @@ export default function HeroMockup({ title, path, icon, items }: { title: string
   const dot = "grid h-6 w-6 shrink-0 place-items-center rounded-full bg-accent text-[11px] font-bold text-white";
 
   return (
-    <div className="reveal hidden w-80 overflow-hidden rounded-2xl border border-white/15 bg-[#0b1730]/80 shadow-2xl backdrop-blur-md lg:block xl:w-[26rem]" aria-hidden="true">
+    // reveal on the outside, float in the middle, tilt on hover inside: each layer owns its own transform
+    <div className="reveal hidden lg:block" aria-hidden="true">
+    <div className="art-float">
+    <div className="art-tilt w-80 overflow-hidden rounded-2xl border border-white/15 bg-[#0b1730]/80 shadow-2xl backdrop-blur-md xl:w-[26rem]">
       <div className="flex items-center gap-1.5 border-b border-white/10 px-4 py-2.5">
-        {["#f87171", "#fbbf24", "#34d399"].map((c) => <span key={c} className="h-2.5 w-2.5 rounded-full" style={{ background: c }} />)}
+        {["#74aef5", "#3086ef", "#347cd3"].map((c) => <span key={c} className="h-2.5 w-2.5 rounded-full" style={{ background: c }} />)}
         <span className="ml-2 truncate text-[11px] text-slate-400">{path}</span>
       </div>
       <div className="p-5">
@@ -45,6 +49,8 @@ export default function HeroMockup({ title, path, icon, items }: { title: string
           <div className="mt-4 divide-y divide-white/10 rounded-xl border border-white/10">{list.map((t) => <div key={t} className="flex items-center justify-between gap-3 px-3 py-3 text-xs font-semibold">{t}<span className="flex h-5 w-9 shrink-0 justify-end rounded-full bg-accent p-0.5"><span className="h-4 w-4 rounded-full bg-white" /></span></div>)}</div>
         )}
       </div>
+    </div>
+    </div>
     </div>
   );
 }

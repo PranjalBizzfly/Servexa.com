@@ -10,7 +10,7 @@ import { trim } from "@/lib/guide";
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return [...PAGES.map((p) => ({ slug: p.slug.split("/") })), ...Object.keys(HUBS).map((k) => ({ slug: [hubPath(k)] })), ...CORP.filter((p) => p.key !== "about/awards").map((p) => ({ slug: p.slug.split("/") }))];
+  return [...PAGES.map((p) => ({ slug: p.slug.split("/") })), ...Object.keys(HUBS).map((k) => ({ slug: [hubPath(k)] })), ...CORP.filter((p) => p.key !== "about/awards" && p.key !== "ecosystem/integrations" && p.key !== "ecosystem/api").map((p) => ({ slug: p.slug.split("/") }))];
 }
 
 export async function generateMetadata({ params }: PageProps<"/[...slug]">): Promise<Metadata> {
@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: PageProps<"/[...slug]">): Pro
   const page = PAGES.find((p) => p.slug === key);
   const corp = corpBySlug(key);
   if (corp) {
-    const meta = pageMeta(`/${key}`, `${corp.label} | Servexa`, trim(`${corp.label}: ${corpLead(corp)}`, 155));
+    const meta = pageMeta(`/${key}`, `${corp.label} | Frubia`, trim(`${corp.label}: ${corpLead(corp)}`, 155));
     return corp.today ? meta : { ...meta, robots: { index: false, follow: true } };
   }
   if (!page) return {};

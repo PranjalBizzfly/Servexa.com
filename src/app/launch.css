@@ -27,12 +27,12 @@
 @starting-style { .launch-dialog[open] { opacity: 0; transform: translateY(20px) scale(.95); } }
 .launch-dialog::backdrop { background: rgba(3, 8, 18, .65); backdrop-filter: blur(4px); }
 /* The popup is a dark card in both themes. */
-.popup { background: #0e1318; color: #f3f6fb; border-color: rgba(125, 185, 255, .35); }
+.popup { background: #0d1019; color: #f3f6fb; border-color: rgba(125, 185, 255, .35); }
 .popup-art { flex-direction: column; justify-content: space-between; gap: 24px; min-height: 586px; padding: 20px; border-right: 1px solid rgba(255, 255, 255, .08); background: radial-gradient(380px circle at 30% 18%, rgba(125, 170, 240, .4), transparent 70%), radial-gradient(360px circle at 90% 90%, rgba(76, 100, 200, .35), transparent 70%), #121a26; }
-.popup-pill { padding: 9px 15px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, .1); background: #10151d; color: #fff; font-size: 13px; }
-.popup-window { margin-inline: 18px; overflow: hidden; border-radius: 14px; border: 1px solid rgba(255, 255, 255, .12); background: #151b23; box-shadow: 0 30px 60px -20px rgba(0, 0, 0, .7); }
+.popup-pill { padding: 9px 15px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, .1); background: #0f131e; color: #fff; font-size: 13px; }
+.popup-window { margin-inline: 18px; overflow: hidden; border-radius: 14px; border: 1px solid rgba(255, 255, 255, .12); background: #121826; box-shadow: 0 30px 60px -20px rgba(0, 0, 0, .7); }
 
-.medal { position: relative; overflow: hidden; display: grid; place-items: center; width: 200px; height: 200px; border-radius: 50%; color: #5c3b00; font-size: 72px; background: radial-gradient(circle at 35% 30%, #fff3c4, #f2c14e 55%, #b7800f); box-shadow: 0 0 60px rgba(242, 193, 78, .45), inset 0 0 0 10px rgba(255, 255, 255, .3); }
+.medal { position: relative; overflow: hidden; display: grid; place-items: center; width: 200px; height: 200px; border-radius: 50%; color: #062a56; font-size: 72px; background: radial-gradient(circle at 35% 30%, #c8dffb, #4e98f2 55%, #0f5bb7); box-shadow: 0 0 60px rgba(78, 152, 242, .45), inset 0 0 0 10px rgba(255, 255, 255, .3); }
 .medal-small { display: inline-grid; width: 64px; height: 64px; font-size: 16px; font-weight: 800; box-shadow: none; }
 .medal::after, .shimmer::after { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 35%, rgba(255, 255, 255, .55) 50%, transparent 65%); transform: translateX(-100%); animation: sweep 3.5s ease-in-out infinite; pointer-events: none; }
 .shimmer { position: relative; overflow: hidden; }
@@ -48,7 +48,7 @@
 /* no overflow:hidden here, it would stop the pinned scroll panel from sticking */
 .landing3d { overflow-x: clip; }
 .landing3d .launch-hero { isolation: isolate; }
-.landing3d .launch-hero::before { content: ""; position: absolute; inset: -30%; z-index: -1; pointer-events: none; background: conic-gradient(from 0deg, transparent, color-mix(in srgb, var(--accent) 28%, transparent), transparent 30%, rgba(129, 110, 255, .22), transparent 65%); filter: blur(60px); animation: spin 22s linear infinite; }
+.landing3d .launch-hero::before { content: ""; position: absolute; inset: -30%; z-index: -1; pointer-events: none; background: conic-gradient(from 0deg, transparent, color-mix(in srgb, var(--accent) 28%, transparent), transparent 30%, rgba(120, 176, 245, .22), transparent 65%); filter: blur(60px); animation: spin 22s linear infinite; }
 .landing3d .launch-hero::after { content: ""; position: absolute; left: -25%; right: -25%; bottom: 0; height: 42%; z-index: -1; pointer-events: none; background: linear-gradient(rgba(76, 155, 255, .4) 1px, transparent 1px) 0 0 / 100% 48px, linear-gradient(90deg, rgba(76, 155, 255, .4) 1px, transparent 1px) 0 0 / 64px 100%; mask-image: linear-gradient(transparent, #000); transform: perspective(420px) rotateX(60deg); transform-origin: 50% 100%; animation: floor 3s linear infinite; }
 @keyframes floor { to { background-position: 0 48px, 0 0; } }
 .landing3d h1 .text-accent { text-shadow: 0 0 28px color-mix(in srgb, var(--accent) 65%, transparent); }
@@ -81,7 +81,7 @@
 .faq-item[open] .faq-plus { transform: rotate(45deg); }
 
 /* ---- Depth in every section: thick slabs that sit above the page ---- */
-.landing3d section.wrap .card, .landing3d .faq-item, .landing3d section.wrap .rounded-3xl.border, .landing3d footer nav {
+.landing3d section.wrap .card, .landing3d .faq-item, .landing3d section.wrap .rounded-3xl.border, .landing3d footer:not(.ftr) nav {
   box-shadow: 1px 1px 0 var(--line), 2px 2px 0 var(--line), 3px 3px 0 var(--line), 4px 4px 0 var(--line), 5px 5px 0 color-mix(in srgb, var(--accent) 45%, var(--line)), 0 34px 50px -22px rgba(0, 0, 0, .6);
 }
 /* card contents float above their card when it tilts */
@@ -127,7 +127,7 @@
   .landing3d section.wrap:nth-of-type(7) .grid > .card:nth-child(3) { animation-delay: .8s; }
   .landing3d section.wrap:nth-of-type(7) .grid > .card:nth-child(4) { animation-delay: 1.2s; }
   .landing3d .faq-item[open] p { animation: flip-x .45s ease-out both; }
-  .landing3d footer nav { animation: bob 6s ease-in-out infinite; }
+  .landing3d footer:not(.ftr) nav { animation: bob 6s ease-in-out infinite; }
 
   @supports (animation-timeline: view()) {
     /* integration cards and FAQ rows turn into place as you scroll to them */
@@ -172,7 +172,7 @@
 /* Popup: tilted screen and gradient words; on phones the visual stacks above the text. */
 .popup-art { perspective: 1100px; }
 .popup-window { rotate: y 10deg; }
-.popup-grad { background: linear-gradient(100deg, #7db9ff, #a99bff 55%, #67e8f9); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.popup-grad { background: linear-gradient(100deg, #7db9ff, #a2c9f8 55%, #6ca9f4); -webkit-background-clip: text; background-clip: text; color: transparent; }
 @media (max-width: 767px) {
   .popup-art { min-height: 0; gap: 14px; padding: 68px 14px 16px; border-right: 0; border-bottom: 1px solid rgba(255, 255, 255, .08); }
   .popup-window { margin-inline: 6px; rotate: y 5deg; }
@@ -183,3 +183,5 @@
   #main:has(.pointer-glow) .card:hover { background-image: radial-gradient(260px circle at var(--gx, 50%) var(--gy, 50%), color-mix(in srgb, var(--accent) 22%, transparent), transparent 70%); }
 }
 @media (prefers-reduced-motion: reduce) { .popup-window { rotate: none; } }
+
+

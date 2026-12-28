@@ -1,0 +1,94 @@
+/* Frubia illustrations (src/components/art). Inline SVG coloured by these variables, so both themes follow,
+   plus the shared motion: scroll reveal, gentle float, hover lift with shine, and a light tilt. */
+.art {
+  --a-blue: #1677e8; --a-blue-2: #125cb5; --a-sky: #60a5fa; --a-ice: #dbeafe;
+  --a-slate: #64748b; --a-slate-2: #94a3b8;
+  --a-surface: #ffffff; --a-panel: #f1f6fd; --a-side: #d6e3f5; --a-side-2: #c3d4ec; --a-line: #cfdcec;
+  --a-ink: #1b2337; --a-ok: #1655a3; --a-warm: #1375ed;
+  --a-glow: rgba(22,119,232,.28); --a-shadow: rgba(15,40,80,.16);
+}
+html[data-theme="dark"] .art {
+  --a-blue: #3b8ff0; --a-blue-2: #1d6fd6; --a-sky: #8cc2ff; --a-ice: #17345a;
+  --a-slate: #8fa3bf; --a-slate-2: #5d7393;
+  --a-surface: #10233f; --a-panel: #0d1d35; --a-side: #0b1a30; --a-side-2: #081427; --a-line: #24426b;
+  --a-ink: #e8f1fc; --a-ok: #4a8dde; --a-warm: #3086ef;
+  --a-glow: rgba(76,155,255,.38); --a-shadow: rgba(0,0,0,.55);
+}
+
+/* fills and strokes used inside the SVGs */
+.art .f-surface { fill: var(--a-surface); } .art .f-panel { fill: var(--a-panel); }
+.art .f-side { fill: var(--a-side); } .art .f-side-2 { fill: var(--a-side-2); }
+.art .f-blue { fill: var(--a-blue); } .art .f-blue-2 { fill: var(--a-blue-2); } .art .f-sky { fill: var(--a-sky); }
+.art .f-ice { fill: var(--a-ice); } .art .f-slate { fill: var(--a-slate); } .art .f-slate-2 { fill: var(--a-slate-2); }
+.art .f-line { fill: var(--a-line); } .art .f-ok { fill: var(--a-ok); } .art .f-warm { fill: var(--a-warm); } .art .f-ink { fill: var(--a-ink); }
+.art .s-line { stroke: var(--a-line); } .art .s-blue { stroke: var(--a-blue); } .art .s-sky { stroke: var(--a-sky); }
+.art .s-slate { stroke: var(--a-slate-2); } .art .s-surface { stroke: var(--a-surface); } .art .s-ok { stroke: var(--a-ok); }
+.art .stop-a { stop-color: var(--a-sky); } .art .stop-b { stop-color: var(--a-blue-2); }
+.art text { font-family: var(--font-display, system-ui), sans-serif; }
+
+/* scroll reveal: fade in and slide up as it enters the viewport (scroll-driven, no script).
+   Browsers without scroll timelines simply show it. */
+@keyframes art-rise { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: none; } }
+@supports (animation-timeline: view()) {
+  .art-reveal { animation: art-rise linear both; animation-timeline: view(); animation-range: entry 5% entry 70%; }
+}
+
+/* gentle continuous float (on an inner element, so it never fights the reveal) */
+@keyframes art-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+.art-float { animation: art-float 6s ease-in-out infinite; transform-box: fill-box; }
+.art-float.d1 { animation-delay: -1.5s; } .art-float.d2 { animation-delay: -3s; } .art-float.d3 { animation-delay: -4.5s; }
+
+/* hover: lift, scale 1.03, soft glow and a shine sweep */
+.art-hover { position: relative; isolation: isolate; overflow: hidden; transition: transform .35s cubic-bezier(.2,.7,.2,1), box-shadow .35s, border-color .35s; }
+.art-hover::after { content: ""; position: absolute; inset: 0; z-index: 2; pointer-events: none; background: linear-gradient(115deg, transparent 35%, rgba(255,255,255,.45) 50%, transparent 65%); transform: translateX(-120%); transition: transform .8s ease; }
+html[data-theme="dark"] .art-hover::after { background: linear-gradient(115deg, transparent 35%, rgba(140,194,255,.18) 50%, transparent 65%); }
+.art-hover:hover, :is(a, li):hover > .art-hover { transform: translateY(-3px) scale(1.03); box-shadow: 0 18px 40px -18px var(--a-glow), 0 0 0 1px color-mix(in srgb, var(--a-blue) 35%, transparent); }
+.art-hover:hover::after, :is(a, li):hover > .art-hover::after { transform: translateX(120%); }
+
+/* light tilt for dashboard mockups */
+.art-tilt { transition: transform .5s cubic-bezier(.2,.7,.2,1), box-shadow .5s; transform: perspective(1100px) rotateX(0) rotateY(0); }
+.art-tilt:hover { transform: perspective(1100px) rotateX(3deg) rotateY(-5deg) translateY(-4px); box-shadow: 0 40px 80px -30px rgba(0,0,0,.6), 0 0 0 1px rgba(140,194,255,.25); }
+
+/* moving parts */
+@keyframes art-dash { to { stroke-dashoffset: -28; } }
+.art-dash { stroke-dasharray: 8 6; animation: art-dash 1.4s linear infinite; }
+@keyframes art-travel { 0% { transform: translateX(0); opacity: 0; } 6% { opacity: 1; } 94% { opacity: 1; } 100% { transform: translateX(var(--travel, 720px)); opacity: 0; } }
+.art-travel { animation: art-travel 7s cubic-bezier(.45,.05,.55,.95) infinite; }
+@keyframes art-pulse { 0%, 100% { opacity: .35; } 50% { opacity: .9; } }
+.art-pulse { animation: art-pulse 2.4s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .art-reveal, .art-float, .art-dash, .art-travel, .art-pulse { animation: none !important; }
+  .art-hover, .art-hover::after, .art-tilt { transition: none; }
+  .art-hover:hover, :is(a, li):hover > .art-hover, .art-tilt:hover { transform: none; }
+}
+
+/* ---- placements ---- */
+/* How It Works: the line illustration above its steps */
+.art-flow { display: none; margin: 0 auto 40px; max-width: 980px; padding: 18px 20px 6px; border-radius: 24px; border: 1px solid var(--a-line); background: radial-gradient(70% 90% at 50% 0%, color-mix(in srgb, var(--a-blue) 10%, transparent), transparent 70%), var(--a-surface); box-shadow: 0 24px 60px -40px var(--a-shadow); }
+.art-flow svg { display: block; width: 100%; height: auto; aspect-ratio: 960 / 270; }
+@media (min-width: 640px) { .art-flow { display: block; } }
+
+/* steps: a spot illustration above each step */
+.fl-step-art { display: block; width: 100%; max-width: 220px; height: 150px; margin-bottom: 18px; border-radius: 18px; border: 1px solid var(--a-line); background: var(--a-panel); box-shadow: 0 14px 30px -24px var(--a-shadow); }
+.fl-step-art svg { display: block; width: 100%; height: 100%; }
+.fl-steps.is-down .fl-step-art { max-width: 200px; }
+/* the line between the numbers starts below the illustration (150px card + 18px gap) */
+@media (min-width: 1024px) { .fl-steps.is-across.has-art li:not(:last-child)::after { top: calc(150px + 18px + 19px); } }
+
+/* roles: an avatar instead of the small icon */
+.fl-ic.has-art { width: 56px; height: 56px; padding: 0; border-radius: 18px; background: transparent; overflow: visible; }
+.fl-ic.has-art svg { width: 56px; height: 56px; }
+.fl-icon-row.is-link:hover .fl-ic.has-art { background: transparent; }
+.fl-icon-row .art-hover { border-radius: 18px; }
+
+/* offer popup and empty states */
+.of-art { margin-left: auto; width: 92px; height: 70px; flex: none; }
+.of-art svg { width: 100%; height: 100%; overflow: visible; }
+@media (max-width: 399px) { .of-art { display: none; } }
+.of-empty .art-empty { flex: none; width: 120px; height: 96px; }
+.of-empty .art-empty svg { width: 100%; height: 100%; }
+.of-modal-tags { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; min-width: 0; }
+.of-modal-top:has(.of-art) { flex-wrap: nowrap; align-items: center; }
+
+

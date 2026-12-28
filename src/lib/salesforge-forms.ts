@@ -17,6 +17,6 @@ export const SALESFORGE_FORMS: Record<string, FormEntry> = {
   contact: {
     name: "Send A Message",
     fields: { name: "name", phone: "phone", email: "email", notes: "message" },
-    extras: ["company", "website", "country"],
+    extras: ["company", "website", "country", "topic", "topicOther"],
   },
 };

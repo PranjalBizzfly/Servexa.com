@@ -1,0 +1,52 @@
+/*
+ * Site header, every page. Frosted glass with one static 1px bottom border and no progress line or coloured strip.
+ * The blur sits on ::before rather than on the header itself: an element with backdrop-filter becomes the
+ * "backdrop root" for its children, and the glass dropdowns inside the header would then blur nothing.
+ */
+html .site-header, html[data-theme="dark"] .site-header { background: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: none; }
+html .site-header::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background: color-mix(in srgb, #fff 72%, transparent); -webkit-backdrop-filter: blur(20px) saturate(160%); backdrop-filter: blur(20px) saturate(160%);
+}
+html[data-theme="dark"] .site-header::before { background: rgba(8, 12, 28, .62); }
+html[data-theme="dark"] .site-header { border-bottom-color: rgba(255, 255, 255, .08); }
+
+/* logo: a slow glow breathes around the mark */
+.site-header a[aria-label="Frubia home"] img { box-shadow: 0 0 0 0 rgba(37, 99, 235, 0); }
+
+/* liquid underline (NavInk): one bar whose two edges spring separately, so it stretches as it travels */
+.site-header nav[aria-label="Main"] { position: relative; }
+.nav-ink {
+  position: absolute; left: 0; bottom: 1px; width: 100px; height: 2px; border-radius: 2px; pointer-events: none; opacity: 0; transform-origin: 0 50%; will-change: transform;
+  background: linear-gradient(90deg, #2563eb, #1677e8 50%, #8b7bff); box-shadow: 0 0 10px rgba(37, 99, 235, .55); transition: opacity .3s;
+}
+.nav-ink.on { opacity: 1; }
+.site-header nav[aria-label="Main"] > .nav-ink { animation: none; }   /* the nav entrance (globals.css) must not hold its transform */
+.site-header nav.has-ink .nav-link[aria-current]::after { display: none; }
+
+/* dropdowns: glass panels that spring open and blur the page behind them */
+.site-header .mega-panel .mega-card {
+  background: color-mix(in srgb, #fff 80%, transparent); -webkit-backdrop-filter: blur(24px) saturate(170%); backdrop-filter: blur(24px) saturate(170%);
+  box-shadow: 0 30px 70px -30px rgba(15, 30, 90, .45), inset 0 1px 0 rgba(255, 255, 255, .6); transform-origin: 50% 0;
+}
+html[data-theme="dark"] .site-header .mega-panel .mega-card { background: rgba(12, 18, 44, .78); border-color: rgba(255, 255, 255, .12); box-shadow: 0 30px 80px -30px rgba(0, 0, 0, .8), inset 0 1px 0 rgba(255, 255, 255, .06); }
+
+/* Get Started: the gradient is a 300%-wide layer sliding slowly sideways, with a sheen passing now and then */
+.site-header .nav-cta { position: relative; isolation: isolate; overflow: hidden; background: #1677e8; }
+.site-header .nav-cta::before {
+  content: ""; position: absolute; top: 0; bottom: 0; left: 0; width: 300%; z-index: -2; will-change: transform;
+  background: linear-gradient(90deg, #1356c4 0%, #1677e8 12.5%, #1d63dc 25%, #174fb0 37.5%, #1356c4 50%, #1677e8 62.5%, #1d63dc 75%, #174fb0 87.5%, #1356c4 100%);
+}
+.site-header .nav-cta::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(105deg, transparent 35%, rgba(255, 255, 255, .32) 50%, transparent 65%); transform: translateX(-120%); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .site-header a[aria-label="Frubia home"] img { animation: lx-logo-glow 4.5s ease-in-out infinite; }
+  .site-header .mega-panel .mega-card { transform-origin: 50% 0; animation: lx-dd .5s cubic-bezier(.16, 1, .3, 1) both; }
+  .site-header .nav-cta::before { animation: lx-cta-shift 10s linear infinite; }
+  .site-header .nav-cta::after { animation: lx-cta-sheen 5.5s cubic-bezier(.22, 1, .36, 1) infinite; }
+}
+@keyframes lx-logo-glow { 50% { box-shadow: 0 0 16px 2px rgba(37, 99, 235, .55), 0 0 0 1px rgba(37, 99, 235, .35); } }
+/* dropdowns: a 3D perspective drop (rotateX -8deg → 0, scale .96 → 1) */
+@keyframes lx-dd { from { opacity: 0; transform: perspective(900px) rotateX(-8deg) scale(.96); } }
+@keyframes lx-cta-shift { to { transform: translateX(-50%); } }
+@keyframes lx-cta-sheen { 0%, 55% { transform: translateX(-120%); } 100% { transform: translateX(120%); } }
